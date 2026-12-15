@@ -1,0 +1,295 @@
+id: 1.10
+title: Inbound Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Inbound sales means working with people who contacted you first: a website form, a missed call, an ad click, a chat or a referral. They already have some interest, so speed and relevance decide the outcome.
+obj: Explain speed-to-lead and why it matters; Qualify an inbound enquiry in a short call; Track conversion by inbound source
+expl: **Inbound lead sources:** website forms, ads (Google, Instagram), WhatsApp enquiries, calls to a sales number, event sign-ups, referrals.
+**Inbound workflow:**
+1. Lead arrives in the CRM with source and form details.
+2. Respond fast (a common target is within minutes during working hours).
+3. Read what they asked before calling.
+4. Open with context: "You asked about our course on our website."
+5. Qualify: need, timeline, who decides, budget range.
+6. Agree a next step (demo, call with family, quotation).
+7. Log everything and set the follow-up.
+**Not every enquiry is a buyer:** students researching, competitors, wrong fit. Qualify politely and close the file when needed.
+**Measure:** response time, contact rate, enquiry-to-meeting, enquiry-to-customer by source.
+why: Marketing spends money to produce inbound leads; slow or careless responses waste that spend and lose easy wins.
+ex: Coaching institutes and online-learning platforms run ads, and counsellors call each enquiry quickly; teams often track response time as a daily KPI.
+demo: Form submitted 11:02 for a data-analytics course. BDA reads it, calls at 11:08: "Hello Ms Rao, this is Meera from DataPath. You asked about our analytics course on our website. Is this a good time?" ... "What made you look at it?" ... "Let us set up a counselling call with your parents on Saturday at 11."
+pro: "Thank you for your enquiry; what are you hoping to achieve?"|"I will send the syllabus now and call you on Saturday at 11, if that works."
+mist: Calling hours later; Not reading the form first; Reading a long script; Forgetting to log the call
+best: Set a response-time rule; Prepare in 30 seconds; Ask one good question; Log and schedule follow-up before the next call
+B: What is an inbound lead? => A prospect who contacted the company first.
+B: Name two inbound sources. => Website form, ad click, WhatsApp enquiry, call, referral.
+B: What is speed-to-lead? => How quickly you respond after a lead arrives.
+B: Does every inbound lead buy? => No, qualification is still needed.
+B: Why read the form before calling? => To make the call relevant.
+I: Why does interest fade quickly? => People compare options and move on if no one replies.
+I: Give a good first question on an inbound call. => "What made you enquire?"
+I: How do you handle a wrong-fit enquiry? => Politely explain, suggest alternatives if any, and close it in CRM.
+I: Which metrics apply? => Response time, contact rate, meetings, conversion by source.
+I: What if the lead does not answer? => Retry at different times, send a message and log attempts.
+A: Set a response-time rule for a team of five handling 100 leads a day. => Round-robin assignment, target of a few minutes in office hours, alerts for unanswered leads, daily review.
+A: Marketing sends many low-quality leads. What do you do? => Share data by source and form field, suggest better targeting or qualifying questions on the form.
+A: How would you nurture enquirers who are not ready? => Add to a follow-up cadence with useful content and a dated task.
+A: Compare inbound and outbound economics. => Inbound has ad cost but higher intent; outbound costs time but reaches unaware prospects; compare cost per customer.
+A: Handle weekend enquiries. => Auto-reply with expectations and a Monday-first priority.
+iv: How do you handle inbound leads?|What is speed-to-lead and why does it matter?
+asg: Draft a first-call script, a WhatsApp follow-up and a three-step follow-up plan for inbound leads of a course.
+sol: A good answer opens with context from the form, asks one or two qualifying questions, proposes a dated next step and contains consent-aware follow-ups.
+====
+id: 1.11
+title: Outbound Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Outbound sales means you start the conversation. You choose targets, research them and reach out by call, email or LinkedIn. It requires persistence and respect.
+obj: Build an outbound target list; Plan a multi-touch cadence; Measure outbound results and improve them
+expl: **Outbound loop:** define ICP → build list → research → outreach cadence → qualify → hand over or close → log and learn.
+**Cadence example (10 days):** Day 1 call and email; Day 2 LinkedIn request; Day 4 call; Day 6 value email; Day 8 WhatsApp (if permitted); Day 10 closing message.
+**Metrics:** dials, connect rate, replies, meetings per 100 contacts, cost per meeting.
+**Typical numbers vary a lot by industry;** track your own baseline for four weeks before setting targets.
+**Compliance:** honour do-not-call and opt-out requests; identify yourself; follow company policy.
+**Resilience:** most contacts will not respond; learn from patterns.
+why: When inbound is not enough, outbound fills the pipeline and opens new markets.
+ex: SaaS BDRs target accounts that match their ICP and book intro meetings for account executives.
+demo: Week plan: Monday build 50 leads; Tuesday call 30; Wednesday email 50; Thursday follow-ups; Friday review: 15 connects, 3 replies, 2 meetings.
+pro: "I noticed you opened a new branch, so I wanted to share a simple idea."|"If this is not relevant, please tell me and I will stop."
+mist: Generic blast emails; Ignoring opt-outs; Giving up after one try; No record of touches
+best: Research first; Mix channels; Space touches; Log every touch; Review weekly
+B: What is outbound sales? => You initiate contact with prospects.
+B: Name two outbound channels. => Calls and emails (also LinkedIn).
+B: What is a cadence? => A planned sequence of touches.
+B: Why research before outreach? => To personalise and be relevant.
+B: What is the main challenge? => Rejection and low response rates.
+I: Compute meetings per 100 contacts: 6 meetings from 150 contacts. => 4 meetings per 100.
+I: Why vary channels? => People prefer different channels.
+I: What should you do if someone says stop? => Stop and mark in CRM.
+I: How many touches are typical? => Several over one to two weeks; follow company rules.
+I: Name a value-add touch. => A checklist, case study or helpful tip.
+A: Reply rate is 1 percent. Diagnose. => Check list quality, message relevance, timing and offer.
+A: Design a 10-day cadence for senior executives. => Fewer, more personalised touches.
+A: Handle gatekeepers. => Polite and honest; ask who handles the topic.
+A: Compare list buying vs building. => Bought lists are fast but risky; built lists are accurate but slow.
+A: Evaluate ethics of automation. => Avoid spammy bulk messages; personalise.
+iv: Do you prefer inbound or outbound?|How do you handle rejection in outbound?
+asg: Create a 10-day outbound cadence with message drafts for a product of your choice.
+sol: Cadence mixes channels, personalises the first line, adds value mid-sequence and ends with a polite closing message.
+====
+id: 1.12
+title: Lead Generation
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Lead generation is the continuous creation of people or companies who may buy. It starts with choosing channels and ends with clean records in the CRM.
+obj: List and compare lead sources; Calculate leads needed for a target; Record leads lawfully with source and consent
+expl: **Sources:** referrals, website and content, ads, events, directories, LinkedIn, partners, existing customers, webinars.
+**Comparison table (illustrative):**
+| Source | Volume | Quality | Cost |
+|---|---|---|---|
+| Referral | Low | High | Low |
+| LinkedIn | Medium | Medium | Time |
+| Directory | High | Low | Low |
+| Ads | High | Medium | Money |
+**Calculating needed leads:** deals needed ÷ lead-to-customer rate. 6 deals at 3 percent = 200 leads.
+**Records:** name, role, company, contact, source, date, consent notes.
+**Compliance (awareness):** privacy law, DND rules and platform terms matter; use consented or lawful sources.
+why: Without leads there is no pipeline; without records you cannot learn what works.
+ex: Online-education firms run webinars to collect sign-ups; real-estate firms use portals and referrals.
+demo: Target 6 deals. Referral conversion 20 percent, LinkedIn 7.5 percent, directory 3 percent. Plan: 10 referral leads (2 deals), 40 LinkedIn leads (3 deals), 33 directory leads (1 deal).
+pro: "Most of my wins come from referrals, so I ask for introductions after each success."|"I log the source of every lead."
+mist: Buying random lists; No source tracking; One channel only; Ignoring consent
+best: Mix 3-4 sources; Track conversion by source; Ask for referrals; Clean data weekly
+B: What is lead generation? => Creating potential customers.
+B: Name two sources. => Referrals and LinkedIn.
+B: What do you record about a lead? => Contact, role, source, date.
+B: Why track the source? => To see which channel works.
+B: Is every lead qualified? => No.
+I: Leads needed for 12 deals at 4 percent. => 300.
+I: Why are referrals strong? => Trust transfers from the referrer.
+I: Cost per lead for 30,000 spend and 60 leads. => 500.
+I: Why use several sources? => To reduce dependence on one.
+I: What is consent in lead generation? => Permission to contact.
+A: Evaluate a source: 30,000 for 40 leads and 2 deals. => 750 per lead, 15,000 per deal.
+A: Design a referral ask. => Thank, be specific, make it easy.
+A: What would you do if a source produces many unqualified leads? => Tighten targeting or add qualifying questions.
+A: Build a lead-source plan for a new coaching app. => Referrals, local ads, schools, social.
+A: How do you handle scraped data concerns? => Avoid; follow privacy rules and platform terms.
+iv: How do you generate leads?|Which channel do you believe works best and why?
+asg: Create a lead source plan with channels, weekly targets and a tracking sheet layout.
+sol: Plan has numbers per channel, ratio assumptions and recorded fields including source and consent.
+====
+id: 1.13
+title: Lead Qualification
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Qualification decides whether a lead deserves more of your time, using clear criteria rather than gut feeling.
+obj: Use BANT and ICP fit to qualify; Score leads; Choose the next action for hot, warm and cold leads
+expl: **BANT:** Budget, Authority, Need, Timeline.
+**Add ICP fit and intent** for a fuller picture.
+**Scorecard (0-10):** fit 0-3; need 0-3; authority access 0-2; timeline 0-2.
+- 8-10 hot: book meeting within 48 hours.
+- 5-7 warm: send relevant info and follow up in a week.
+- 0-4 cold: nurture or close.
+**Conversation tips:** weave questions in naturally; explain why you ask; paraphrase; record answers.
+**Disqualify politely:** keep goodwill.
+why: Time is limited; qualification focuses it on likely buyers.
+ex: SaaS teams pass only qualified leads to account executives.
+demo: Lead needs software (need 3), fits ICP (3), speaks to owner (2), wants to start next month (2) = 10, hot. Book a demo.
+pro: "To suggest the right plan, may I ask about timing and who else is involved?"|"Based on what you shared, this looks like a fit."
+mist: Interrogating; Skipping authority; Qualifying only on budget; Not recording
+best: Natural flow; Same criteria for all; Revisit; Record
+B: What does BANT stand for? => Budget, Authority, Need, Timeline.
+B: What is a hot lead? => Strong fit and near-term intent.
+B: Where do you record qualification? => CRM.
+B: Who is the authority? => The decision-maker.
+B: Why qualify? => To focus effort.
+I: Score: fit 2, need 1, access 1, timeline 0. => 4, cold.
+I: How do you ask about budget politely? => Ask for a range and explain why.
+I: What if the lead has a need but no authority? => Find or involve the decision-maker.
+I: How do you disqualify politely? => Thank them and offer to reconnect.
+I: What if the timeline is vague? => Treat as warm and nurture.
+A: Build a scorecard for a school-software product. => Weights per student count, need, role, timing.
+A: A warm lead keeps delaying. What do you do? => Identify the blocker and propose a small next step.
+A: How do you validate your scorecard? => Compare scores against won and lost deals.
+A: How do you qualify enterprise leads? => Use MEDDIC-style questions to find metrics, the economic buyer, decision criteria and process, the pain and a champion before moving a deal forward.
+A: How do you avoid bias in qualification? => Use written criteria, apply the same scorecard to every lead and review scores against outcomes to catch patterns of bias.
+iv: How do you qualify a lead?|BANT or another framework?
+asg: Qualify five fictional leads with a scorecard and write the next action for each.
+sol: Scores sum correctly and actions match hot, warm or cold.
+====
+id: 1.14
+title: Prospecting
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Prospecting is the daily habit of finding and contacting new potential customers who fit your target.
+obj: Build and rank a prospect list; Protect daily prospecting time; Measure prospecting activity and results
+expl: **Daily prospecting block (60-90 minutes):** research 10 accounts, find decision-makers, send 10 personalised messages, make calls.
+**Ranking:** fit (ICP) + trigger + access = priority.
+**Social selling:** share useful content on LinkedIn, comment thoughtfully, connect without pitching.
+**Quality rule:** each prospect has a name, role, company, contact method and reason.
+**Metrics:** prospects added, contacts attempted, replies, meetings.
+why: Pipeline health depends on constant prospecting; stopping creates gaps weeks later.
+ex: Insurance and mutual-fund advisors prospect daily through networks and referrals.
+demo: Prospect list of 20 coaching centres in Jaipur with owner names, student counts, source and reason (new branch).
+pro: "I spend the first hour of each day prospecting."|"I rank accounts by fit and trigger."
+mist: Prospecting only when quiet; Dirty data; Generic outreach; No criteria
+best: Time-block daily; Use criteria; Update CRM; Review weekly
+B: What is prospecting? => Actively finding and contacting potential customers.
+B: When should you prospect? => Daily.
+B: What goes in a prospect record? => Name, role, company, contact, reason.
+B: Name a research source. => LinkedIn.
+B: Why time-block? => To avoid skipping.
+I: Difference between prospecting and lead generation. => Prospecting is your active search; lead generation is the wider flow.
+I: How do you rank prospects? => Fit, trigger, access.
+I: What is social selling? => Building relationships by sharing helpful content online.
+I: How many prospects per day is reasonable? => Depends on role; set from your ratios.
+I: Why keep data clean? => To avoid duplicate or wrong contacts.
+A: Pipeline is thin. What do you change? => Increase prospecting blocks and refine targeting.
+A: How do you prospect without spamming? => Relevance, consent and respectful frequency.
+A: Plan a week of prospecting for 100 contacts. => Spread 100 contacts over five days in batches of 20, research and message them in the morning, call in the afternoon and review replies on Friday.
+A: Use partners to prospect. => Ask complementary businesses for introductions.
+A: Evaluate your prospecting. => Compare replies per channel.
+iv: How do you prospect?|How much time do you spend on it daily?
+asg: Create a ranked prospect list of 20 companies with fit reasons and next steps.
+sol: Each row includes role, source, reason and rank.
+====
+id: 1.15
+title: Customer Acquisition
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Customer acquisition is everything that leads to a new paying customer: marketing, prospecting, selling and onboarding.
+obj: Describe acquisition channels and stages; Calculate CAC; Improve acquisition efficiency
+expl: **Stages:** awareness → interest → qualified lead → opportunity → purchase → onboarding.
+**Channels:** inbound marketing, outbound sales, referrals, partnerships, events.
+**CAC:** total sales and marketing spend in a period ÷ new customers in that period.
+**Efficiency levers:** better targeting, faster response, stronger qualification, referrals, shorter sales cycle.
+**Quality matters:** customers who fit the ICP are cheaper to serve and stay longer.
+why: Growth targets are usually new-customer targets; CAC shows if growth is affordable.
+ex: Subscription apps use trials and offers to acquire users and then monitor retention.
+demo: Spend 2,00,000; new customers 40; CAC 5,000. If a new referral programme brings 10 customers at 20,000 spend, CAC for referrals is 2,000.
+pro: "I focus on fit customers because they stay longer."|"I track conversion at each stage."
+mist: Discounting heavily; Ignoring fit; No handover to onboarding
+best: Target ICP; Track CAC by channel; Smooth handover
+B: What is customer acquisition? => Winning new customers.
+B: Name one channel. => Referrals.
+B: What does CAC stand for? => Customer acquisition cost.
+B: Why does fit matter? => Fit customers stay longer.
+B: Who is involved? => Marketing, sales and onboarding.
+I: CAC for 90,000 spend and 30 customers. => 3,000.
+I: Name two ways to lower CAC. => Referrals, better qualification.
+I: Why compare CAC by channel? => To invest in efficient channels.
+I: What is an acquisition funnel? => Stages from awareness to purchase.
+I: Why is onboarding part of acquisition? => It secures the customer's first success.
+A: Channel A: 1,50,000 for 25 customers; channel B: 1,00,000 for 10. Compare. => Channel A costs ₹1,50,000 ÷ 25 = ₹6,000 per customer and channel B costs ₹1,00,000 ÷ 10 = ₹10,000, so A is cheaper if customer quality is similar.
+A: A discount campaign raised customers but churn rose. Evaluate. => CAC may look good but CLV falls.
+A: Fix a leaky funnel. => Find the biggest drop and target it.
+A: How do you coordinate marketing and sales? => Shared definitions of qualified leads.
+A: Plan acquisition for a new product. => Test channels with small budgets.
+iv: How do you acquire customers?|What is CAC and why does it matter?
+asg: Compute CAC for three channels from sample data and recommend a budget shift.
+sol: Correct CAC calculations and a recommendation to move spend to the best-quality channel.
+====
+id: 1.16
+title: Customer Retention
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Retention means keeping customers satisfied and buying. It is usually cheaper than acquiring new customers and drives referrals.
+obj: Define retention and churn; Plan check-ins and renewals; Spot at-risk customers
+expl: **Churn rate** = customers lost ÷ customers at start × 100. **Retention rate** = 100 − churn.
+**Retention actions:** onboarding, regular check-ins, value reviews, fast support, renewal reminders, feedback.
+**At-risk signals:** low usage, complaints, late payments, key contact leaving.
+**90-day plan:** day 7 first-use check; day 30 review; day 60 usage review; day 80 renewal conversation.
+**Handing off:** BDAs pass notes to onboarding and account teams.
+why: A small improvement in retention can raise revenue strongly over time.
+ex: Telecom, OTT and SaaS firms offer plans and support to reduce churn.
+demo: 100 customers at start, 5 lost: churn 5 percent, retention 95 percent. If average customer pays ₹2,000 a month, losing 5 loses ₹10,000 monthly.
+pro: "How is it working for you?"|"Here is what you achieved this quarter."
+mist: Contact only to sell; Ignoring complaints; Late renewal outreach
+best: Calendar of touches; Fast fixes; Share results; Ask feedback
+B: What is retention? => Keeping customers.
+B: What is churn? => Customers lost in a period.
+B: Name one retention action. => Check-in call.
+B: Is retention cheaper than acquisition? => Usually yes.
+B: Name an at-risk signal. => Low usage.
+I: Compute churn: 4 lost of 80. => 5 percent.
+I: When should renewal talks start? => 60-90 days before expiry.
+I: Why share results? => It shows value.
+I: What should you do after a complaint? => Fix it and follow up.
+I: Who owns retention? => Usually account or success teams, supported by sales.
+A: 5 of 100 churn each month. Impact over a year? => About 54 percent of the original customers remain after 12 months (0.95^12 ≈ 0.54), so roughly 46 percent are lost.
+A: Plan to win back a lost customer. => Ask why, fix, offer a fitting option.
+A: Build a retention scorecard. => Usage, support, payments, satisfaction.
+A: Balance upsell with trust. => Offer only relevant add-ons.
+A: Create a renewal playbook. => Create a timeline starting 90 days before expiry, assign owners, prepare messages for each step and include usage reviews and offers within policy.
+iv: Why is retention important?|How do you keep customers happy?
+asg: Create a 90-day retention calendar for a new customer with owners and messages.
+sol: Dated touches with purpose, plus at-risk triggers.
+====
+id: 1.17
+title: Revenue Generation
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Revenue is the money a company earns from sales. Understanding what drives it lets you see how your daily work affects the number.
+obj: Break revenue into drivers; Use growth levers; Separate one-time from recurring revenue
+expl: **Basic formula:** revenue = number of customers × average revenue per customer.
+**Levers:** more customers (acquisition), higher average value (upsell, packages, price), more purchases per customer (repeat), lower churn (retention).
+**Recurring vs one-time:** subscriptions repeat; courses or machines are one-time.
+**Revenue mix:** share from new customers vs existing customers.
+**Forecasting:** weighted pipeline = value × probability by stage.
+why: Targets are revenue numbers; knowing the levers helps you choose actions.
+ex: A coaching centre grows revenue with new batches, online courses and referrals.
+demo: 40 customers × ₹5,000 = ₹2,00,000. Add 10 customers: ₹2,50,000. Raise average to ₹6,000 with a bundle: ₹3,00,000 with 50 customers.
+pro: "I contribute by creating qualified pipeline and supporting closing."|"I track revenue by source."
+mist: Chasing revenue with heavy discounts; Ignoring repeat revenue
+best: Track by segment; Grow value ethically; Retain customers
+B: What is revenue? => Income from sales.
+B: Basic formula? => Customers × average revenue.
+B: Name one lever. => More customers.
+B: What is recurring revenue? => Repeating subscription income.
+B: What is one-time revenue? => A single purchase.
+I: 50 customers at ₹4,000 equals? => ₹2,00,000.
+I: What is upsell? => Selling a higher-value plan.
+I: What is cross-sell? => Selling an additional product.
+I: Why track revenue by source? => To find the best channels.
+I: What is seasonality? => Regular changes in demand over the year.
+A: Raise revenue 20 percent from ₹5,00,000. => Target ₹6,00,000 via customers or value.
+A: Price versus volume trade-off. => Test how demand changes when price or volume changes; a higher price with fewer customers can earn more or less, so measure before deciding.
+A: Analyse revenue mix. => New vs repeat share.
+A: Forecast revenue. => Multiply each open deal's value by its stage probability and add them up, then compare the total with the target.
+A: Evaluate revenue quality. => Recurring, low churn is better.
+iv: How do you contribute to revenue?|What drives revenue growth?
+asg: Make a growth plan for a business with three levers and numbers.
+sol: Plan quantifies each lever and sums to the target.

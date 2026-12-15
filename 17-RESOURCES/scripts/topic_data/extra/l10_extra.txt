@@ -1,0 +1,112 @@
+id: 10.01
+extra: **Worked example – lead quality by source (practice dataset: 200 leads, 16 won).**
+| Source | Leads | Won | Conversion |
+|---|---|---|---|
+| Website | 35 | 4 | 11.4% |
+| Cold Call | 29 | 3 | 10.3% |
+| Event | 30 | 3 | 10.0% |
+| Ads | 30 | 3 | 10.0% |
+| LinkedIn | 27 | 2 | 7.4% |
+| Directory | 21 | 1 | 4.8% |
+| Referral | 28 | 0 | 0.0% |
+**Reading it:** Website has the most leads and the best conversion; Directory is weakest among sources with wins; Referral shows zero wins from 28 leads, which is unusual and worth investigating (follow-up discipline, how referral leads were recorded, or a small-sample effect) before drawing a conclusion.
+**Weekly lead target logic:** to win 12 deals at the overall 8 percent rate you need about 150 leads (12 ÷ 0.08).
+**Reporting habit:** always show leads, wins and conversion together, plus the date range and definition.
+====
+id: 10.02
+extra: **Worked example – planning calls from a deal target.**
+Target: 12 deals this month. Meeting-to-deal 25 percent → 48 meetings. Meetings per call 3 percent (36 meetings from 1,200 calls in Case 1) → 1,600 calls. Over 22 working days that is about 73 calls a day.
+If you raise meetings per call from 3 to 4 percent by better discovery, you need 1,200 calls: about 55 a day. Quality improvements can reduce the number of calls you need.
+**Comparing BDAs fairly (Sep-Nov practice data):** all six BDAs made between 3,794 and 3,941 calls, so call volume was similar. Meetings ranged from 83 to 126 and revenue from ₹187,000 to ₹957,000, so differences came from quality, not effort.
+**Practical rule:** set a minimum activity floor and judge the rest by outcomes.
+====
+id: 10.03
+extra: **Worked example – testing the best time to call (illustrative).**
+| Time slot | Calls | Connected | Connect rate |
+|---|---|---|---|
+| 10-11 am | 200 | 70 | 35% |
+| 12-1 pm | 200 | 44 | 22% |
+| 4-5 pm | 200 | 76 | 38% |
+Insight: lunch hour is weakest; late afternoon is strongest. Move high-value lists to 4-5 pm and use 12-1 for admin.
+**Practice data:** team connect rate over Sep-Nov was 33.0 percent (7,678 of 23,290 calls); BDAs ranged from 32.6 to 33.6 percent, so connect rate did not explain revenue differences here.
+**Improvement levers:** list accuracy, timing, call-back windows, local-language comfort, consistent caller identity.
+**Caution:** run tests long enough (at least 100 calls per slot) before deciding.
+====
+id: 10.04
+extra: **Worked example – Case 1 funnel (BDA Rohan).**
+1,200 calls → 360 connected (30%) → 72 qualified (20% of connected) → 36 meetings (50% of qualified) → 9 deals (25% of meetings).
+**Show-up rate:** if 36 meetings were booked and 30 were held, show-up is 83 percent; improving it to 95 percent would yield about 4 more meetings held.
+**Coaching map:** low qualified rate → discovery questions and list fit; low meeting rate → the ask and follow-up; low show-up → reminders and value in the invite; low deal rate → demo quality and proposal.
+**Team practice data (Sep-Nov):** 1,588 qualified leads and 632 meetings from 7,678 connected calls: qualified is about 20.7 percent of connected and meetings are about 39.8 percent of qualified.
+====
+id: 10.05
+extra: **Worked example – planning with ratios.**
+Practice data: 16 won from 200 leads = 8 percent. To win 12 customers you need 150 leads. If marketing delivers only 100, you must raise conversion to 12 percent or add 50 leads.
+**Stage-by-stage view (illustrative):** 500 leads → 200 contacted (40%) → 80 qualified (40%) → 30 demos (37.5%) → 10 proposals (33.3%) → 6 won (60%); overall 1.2 percent. The lowest stage rate is the first place to look.
+**Interpreting small numbers:** 4 wins from 35 leads (11.4%) versus 3 from 29 (10.3%) is not a meaningful difference; 0 from 28 may be meaningful or luck. Collect more data before changing strategy.
+**Excel tip:** =IFERROR(COUNTIFS(source,A2,status,"Won")/COUNTIF(source,A2),0).
+====
+id: 10.06
+extra: **Worked example – revenue by BDA, Sep-Nov practice data.**
+| BDA | Conversions | Revenue | Revenue per call |
+|---|---|---|---|
+| Priya Nair | 30 | ₹957,000 | ₹246 |
+| Neha Rao | 27 | ₹776,500 | ₹201 |
+| Sneha Iyer | 17 | ₹426,500 | ₹110 |
+| Arjun Mehta | 16 | ₹361,500 | ₹92 |
+| Karan Singh | 8 | ₹194,000 | ₹51 |
+| Rohan Das | 9 | ₹187,000 | ₹48 |
+Team: 107 conversions, ₹2,902,500 revenue, average deal about ₹27,100. Monthly team revenue: Sep ₹984,000; Oct ₹1,166,500; Nov ₹752,000.
+**Reading:** revenue per call separates BDAs despite similar call counts; the top two BDAs convert far more meetings into deals.
+**Caution:** revenue can swing with one large deal, so also track number of deals.
+====
+id: 10.07
+extra: **Worked example – attainment table (Sep-Nov practice data).**
+| BDA | Revenue | 3-month target | Achievement | Status |
+|---|---|---|---|---|
+| Priya Nair | ₹957,000 | ₹1,500,000 | 63.8% | Behind |
+| Neha Rao | ₹776,500 | ₹1,350,000 | 57.5% | Behind |
+| Sneha Iyer | ₹426,500 | ₹1,260,000 | 33.8% | Behind |
+| Arjun Mehta | ₹361,500 | ₹1,140,000 | 31.7% | Behind |
+| Rohan Das | ₹187,000 | ₹960,000 | 19.5% | Behind |
+| Karan Singh | ₹194,000 | ₹1,200,000 | 16.2% | Behind |
+Team: ₹2,902,500 of ₹7,410,000, which is 39.2 percent. The practice targets are deliberately demanding; the exercise is about reading and planning.
+**Gap plan for one BDA:** shortfall ÷ average deal = deals needed; deals ÷ meeting-to-deal = meetings; meetings ÷ meetings per call = calls.
+**Run-rate:** achieved to date ÷ working days elapsed × total working days.
+====
+id: 10.08
+extra: **Worked example – follow-up metrics for a week.**
+A BDA has 40 follow-ups due. 34 are completed on time (completion 85 percent). Of the 34, 10 produce a reply or stage change (success 29 percent of completed).
+**Segment by touch:** touch 1: 50 sent, 8 progress (16%); touch 2: 40 sent, 9 progress (22.5%); touch 3: 30 sent, 4 progress (13.3%). Insight: the second touch performs best; improve touch 3 with a different angle.
+**Practice tracker:** 27 of the 40 listed follow-ups in the tracker pack are overdue at the as-of date and 1 is due today; clear the oldest high-value ones first.
+**Quality levers:** timing within 24 hours, a clear ask, a new reason to reply, preferred channel.
+====
+id: 10.09
+extra: **Worked example – channel CAC and payback.**
+| Channel | Spend | New customers | CAC | Monthly gross profit per customer | Payback |
+|---|---|---|---|---|---|
+| A: referrals and events | ₹2,00,000 | 25 | ₹8,000 | ₹1,750 | 4.6 months |
+| B: paid ads | ₹1,50,000 | 15 | ₹10,000 | ₹1,750 | 5.7 months |
+Recommendation: favour A unless B's customers stay much longer. Check retention by channel before moving budget.
+**What to include in spend:** salaries or time of the sales team, ad cost, tools, events, commissions.
+**Blended vs channel CAC:** blended hides weak channels; always segment.
+====
+id: 10.10
+extra: **Worked example – MRR movements in a month.**
+Opening MRR ₹2,00,000. New customers add ₹20,000; upgrades add ₹5,000; cancellations remove ₹8,000. Net new MRR = 20,000 + 5,000 − 8,000 = ₹17,000. Closing MRR ₹2,17,000.
+**Practice data:** 36 active customers, MRR ₹216,964, ARR about ₹26.0 lakh (₹2,603,568).
+**Churn views:** logo churn (customers lost ÷ customers at start) and revenue churn (MRR lost ÷ opening MRR). A small number of large customers leaving can hurt revenue churn more than logo churn.
+**Excel:** =SUMIFS(fee,active,"Yes") for MRR; =MRR*12 for ARR; pivot MRR by plan.
+====
+id: 10.11
+extra: **Worked example – spotting stuck deals.**
+Won-deal cycle times: 20, 35, 28, 50, 42 days, average 35, median 35. Rule of thumb: review any open deal older than twice the average (70 days).
+In the practice pipeline, compute age with =asof − created in a helper column and filter for deals older than 70 days in stages Proposal Sent or Negotiation.
+**Segment cycles:** small deals (under ₹50,000) versus large deals; inbound versus outbound; by owner.
+**Actions for a stuck deal:** identify the blocker, involve the economic buyer, propose a dated next step or a pilot, or close it with a reason.
+====
+id: 10.12
+extra: **Method for any case: the five-step diagnosis.**
+1) Write the numbers in a funnel table. 2) Compute each stage rate. 3) Compare with targets or peers. 4) Name the weakest stage and one likely cause. 5) Propose two actions and estimate the effect.
+**Applying it to the practice team data (Sep-Nov):** 23,290 calls → 7,678 connected (33.0%) → 1,588 qualified (20.7%) → 632 meetings (39.8%) → 107 deals (16.9%) → ₹2,902,500 (average ₹27,126). Rohan Das and Karan Singh have similar activity to Priya Nair but far fewer deals (9 and 8 versus 30), so the gap is meeting-to-deal conversion and deal size, not effort. Actions: shadow top-performer demos, review proposal follow-up.
+**Presenting findings:** one slide or page: headline, three numbers, two causes, two actions.

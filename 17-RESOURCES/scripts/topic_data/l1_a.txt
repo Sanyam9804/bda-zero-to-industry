@@ -1,0 +1,287 @@
+id: 1.01
+title: What Is Business Development?
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Business development (BD) is the work of finding and creating growth opportunities for a company: new customers, partners, markets and channels.
+obj: Define business development in one sentence; Give three examples of BD activity; Explain how BD leads to revenue
+expl: BD is about **opportunity creation**. A BD person researches who could benefit from the company's product, starts conversations, builds relationships and hands warm opportunities to the sales process. Results often arrive weeks or months later.
+why: A BDA is usually the first person a prospect meets. If BD work is weak, the sales team has nothing to close.
+ex: A Chennai software company that sells school-management software signs a partnership with a regional association of private schools. Members hear about the product through the association, which creates hundreds of leads from one relationship (illustrative example).
+demo: Goal: find 10 coaching centres in Jaipur. Steps: list them from public directories, note owner and size, call five, book two demos. Result: two qualified opportunities handed to the sales team.
+pro: "I identify and qualify new opportunities and book meetings for the sales team."|"My focus is creating a pipeline of the right customers, not just making calls."
+mist: Thinking BD means only cold calling; Chasing quantity with no research; Not recording opportunities in the CRM
+best: Define your target first; Track opportunities created each week; Build relationships, not just lists
+B: What does BD stand for? => Business development.
+B: Name one BD activity. => Prospecting, partnership building, market research, lead generation (any one).
+B: Who benefits from BD? => The company (growth) and customers who find a useful solution.
+B: Is BD short-term or long-term focused? => Mostly medium to long term, though BDAs also produce short-term meetings.
+B: What is an opportunity? => A qualified chance to sell to a specific customer.
+I: How does BD differ from marketing? => Marketing creates broad awareness; BD creates direct, personal opportunities and relationships.
+I: Why can BD results be delayed? => Relationships and decisions take time; a lead today may buy next quarter.
+I: Give two measurable BD outputs. => Qualified leads created; meetings booked; partnerships signed.
+I: What is a partnership in BD? => An agreement with another organisation that brings customers or reach to both sides.
+I: Why must BD be recorded in a CRM? => So opportunities are not lost, and managers and colleagues can follow up.
+A: A new product has no customers. Plan your first BD week. => Define ICP, build a 50-company list, craft a message, call/email in batches, book discovery calls, log learnings.
+A: How would you judge whether a BD partnership is worth it? => Estimate leads and revenue it can bring, effort and cost, brand fit, and exit terms.
+A: Your manager wants revenue this month but BD yields next quarter. How do you balance? => Prioritise warm leads for quick wins while keeping a daily block for new prospecting.
+A: How can BD harm a brand if done badly? => Spammy outreach, false claims or ignoring opt-outs damage trust and may breach rules.
+A: Design a BD scorecard for a BDA. => Leads researched, calls connected, qualified leads, meetings booked, CRM hygiene, partnerships explored.
+iv: What is business development?|Is BD different from sales in your view?
+asg: Write a one-page description of how business development would work for a fictional product of your choice (target, 3 activities, 3 metrics).
+sol: A strong answer names a specific ICP, three concrete activities (research, calls, partnerships), and three metrics such as leads, meetings and partnerships signed.
+====
+id: 1.02
+title: What Is Sales?
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Sales is the process of helping a qualified buyer decide to purchase and then completing the transaction and payment.
+obj: Define sales; Describe the basic stages of a sale; Distinguish transactional from consultative sales
+expl: A sale happens when a buyer agrees to pay for value. Simple (transactional) sales take minutes, such as a mobile recharge. Complex (consultative) sales involve discovery, proposals and approvals, such as selling accounting software to a company.
+why: Understanding the full sale lets a BDA prepare leads in a way that makes the closer's job easier.
+ex: Insurance marketplaces such as those that compare term plans guide customers from enquiry to payment; advisers explain options and complete the purchase (illustrative).
+demo: A 6-step sale: greet, discover need, present solution, handle concern, ask for decision, confirm payment and next steps.
+pro: "My job is to help you decide whether this fits your need."|"Let me confirm what we agreed before I send the payment link."
+mist: Pitching before understanding the need; Avoiding the money conversation; Not confirming terms in writing
+best: Ask before telling; Summarise agreements; Make the next step clear
+B: Define sales. => Helping a buyer decide to purchase and completing the transaction.
+B: Name two sales stages. => Discovery and closing (also presentation, objection handling).
+B: What is a transactional sale? => A quick, low-complexity purchase.
+B: What is a consultative sale? => One that needs discovery, advice and often several decisions.
+B: Why confirm terms in writing? => To avoid misunderstandings.
+I: Why is discovery before pitching important? => It shows what matters to the customer so the pitch is relevant.
+I: How is sales different from order taking? => Sales creates and shapes the decision; order taking only records a decision already made.
+I: What is a closing question? => A question that asks for the decision, e.g., "Shall we start next month?"
+I: Why collect payment details carefully? => Accuracy and trust; follow company and legal process.
+I: Give an example of a long sales cycle. => Enterprise software or machinery taking months.
+A: How would you adapt your approach for a 5-minute vs 5-month sale? => Short: quick need check and direct offer. Long: staged discovery, stakeholders, proposal, follow-ups.
+A: A customer agrees verbally but delays payment. What do you do? => Confirm concerns, restate the agreement, share clear payment steps and a date, and follow policy politely.
+A: Why is honesty a sales skill? => Repeat business and referrals depend on trust; false claims cause refunds and complaints.
+A: Explain how listening increases sales. => You learn real needs and objections, so your solution and answers fit.
+A: List three habits of a trusted salesperson. => Prepares, listens, keeps promises.
+iv: How would you define sales?|What makes a good salesperson?
+asg: Describe a purchase you made recently. List the stages you went through and what the seller did well or poorly.
+sol: Good answers map the personal purchase to need, options, trust, decision and payment, and identify one improvement.
+====
+id: 1.03
+title: Business Development vs Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: People mix up the two terms. They overlap but have different goals and time horizons.
+obj: List four differences; Explain how they work together; Decide which activity a task belongs to
+expl: BD creates and qualifies opportunities; sales converts them. BD asks "who should we serve and how do we reach them?" Sales asks "how do we win this customer now?" Small companies combine both in one person.
+why: Knowing the difference helps you prioritise your day and understand your manager's expectations.
+ex: A logistics start-up's BDA researches e-commerce sellers and books intro calls; an account executive then runs the demo and closes (illustrative).
+demo: Table sort: researching target accounts (BD); sending a final quotation (sales); asking a partner for referrals (BD); negotiating a discount (sales).
+pro: "I qualify and hand over; the AE closes."|"In our company, BDAs also close small deals."
+mist: Calling every task sales; Ignoring long-term relationships; Handing over leads without notes
+best: Agree the handover rule with your manager; Write clear handover notes; Track both leading and lagging metrics
+B: Which one creates opportunities? => Business development.
+B: Which one closes deals? => Sales.
+B: Do the two ever overlap? => Yes, especially in small companies.
+B: Name a BD task. => Prospecting or partnership outreach.
+B: Name a sales task. => Negotiation or sending a proposal.
+I: Compare time horizons. => BD is medium/long term; sales is short term.
+I: What metrics fit each? => BD: leads, meetings. Sales: revenue, conversions.
+I: What is a handover note? => A summary of need, contacts, promises and next step for the next person.
+I: Why might a company combine the roles? => Small team and shorter cycles.
+I: What happens if BD is skipped? => Pipeline dries up.
+A: Design a handover rule between BDA and AE. => Lead is BANT-qualified, meeting booked, notes logged in CRM, AE accepts within 24 hours.
+A: A BDA is measured only on revenue; what risk arises? => Neglect of prospecting and long-term relationships.
+A: How do you split a day between BD and sales tasks? => Protect fixed blocks for prospecting and for closing activities.
+A: Give an example where BD created revenue via a partner. => A bank-employer tie-up bringing salary accounts.
+A: How could the two roles clash? => Over-promising by BD to get meetings, which sales cannot deliver.
+iv: Difference between BD and sales?|Which one do you enjoy more?
+asg: Make a two-column table of 12 tasks and mark each BD or Sales. Write why for any task that could be both.
+sol: Accept reasonable answers; tasks such as follow-up calls can be both depending on stage.
+====
+id: 1.04
+title: BDA Job Responsibilities
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: A Business Development Associate (BDA) finds, qualifies and nurtures leads and supports the sales process. Duties vary by company.
+obj: List core BDA duties; Describe a normal day; Explain how a BDA is evaluated
+expl: Core duties: research targets; generate leads; call/email/message; qualify; book meetings or demos; maintain CRM; follow up; report numbers; sometimes close small deals and collect payment. Daily rhythm: plan, call blocks, follow-ups, admin, review.
+why: Clear expectations prevent burnout and help you shine in interviews.
+ex: An EdTech counselling BDA handles incoming enquiries from ads, calls parents, explains programmes, and records every call in the CRM.
+demo: 9:30 review follow-ups; 10:00-12:00 calls; 2:00 emails and WhatsApp (with permission); 3:30 demos; 5:30 CRM and report.
+pro: "I manage 40-60 outbound dials a day, qualify leads and update the CRM daily."|"I send a daily report with calls, meetings and next steps."
+mist: Skipping CRM updates; Not preparing before calls; Hiding poor numbers
+best: Plan the day the evening before; Log work immediately; Ask for feedback weekly
+B: Name three BDA duties. => Research, calling, CRM updates.
+B: What tool records leads? => CRM (or spreadsheet).
+B: What is a call block? => A fixed time reserved only for calls.
+B: Who do BDAs report to? => Usually a sales or BD manager.
+B: Why prepare before calls? => To be relevant and confident.
+I: What does 'qualify' mean? => Check fit and readiness using criteria such as BANT.
+I: What is a typical BDA KPI? => Meetings booked.
+I: Why report daily? => Visibility, coaching and early problem spotting.
+I: How do you handle a no-answer list? => Retry at different times, log attempts, then rotate.
+I: What can a BDA close? => Small deals, depending on company rules.
+A: How would you prioritise 100 leads? => Score by fit and intent; call hot leads first; schedule others.
+A: What is a realistic daily plan for a new BDA? => Learning blocks plus calling blocks with modest targets that increase.
+A: How do you recover from a bad calling day? => Review calls, note one fix, short reset, and continue.
+A: How would you manage multiple follow-ups? => CRM tasks with dates and a daily review view.
+A: Explain ethical limits in BDA work. => No false claims, respect opt-outs, protect data.
+iv: What does a BDA do daily?|How will you manage your targets?
+asg: Write your ideal BDA daily schedule with times, tasks and three metrics to log.
+sol: Look for call blocks, a research block, follow-up time, CRM time and a clear report.
+====
+id: 1.05
+title: BDE vs BDA vs SDR vs BDR vs Account Executive
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: These titles describe sales roles. Meanings vary, so learn the usual pattern and always ask the employer.
+obj: Distinguish the five roles; Identify the role from a job description; Plan a career path
+expl: BDE/BDA: entry-level, mixed prospecting and sometimes closing. SDR: qualifies inbound leads and books meetings. BDR: outbound prospecting. AE: demos, proposals, negotiation, closing. Account Manager: retention and expansion. Path: BDA/SDR → AE → senior AE or manager.
+why: Titles shape your daily tasks, targets and growth.
+ex: Many SaaS companies split SDR (qualification) and AE (closing); many start-ups give one BDE both.
+demo: Job ad analysis: "outbound calls to schools, book demos, close up to 50,000" = BDR plus small-AE duties.
+pro: "Is this role inbound, outbound or both?"|"What is the path from BDA to AE here?"
+mist: Assuming titles are universal; Not asking about targets and lead source
+best: Read tasks, not titles; Ask about training; Plan a path
+B: Expand SDR. => Sales Development Representative.
+B: Expand BDR. => Business Development Representative.
+B: Who usually closes? => Account Executive.
+B: Who handles renewals? => Account manager or customer success.
+B: Is BDA entry-level? => Usually yes.
+I: SDR vs BDR in one line. => SDR works inbound leads; BDR prospects outbound.
+I: What skills does an AE need beyond a BDA? => Deeper discovery, negotiation and forecasting.
+I: How do you move from BDA to AE? => Hit targets, learn demos, shadow, ask for ownership.
+I: Which role is most targeted at meetings? => SDR/BDR.
+I: What question clarifies a job's reality? => "What does a typical day look like?"
+A: A job says BDA but only mentions collections. Interpret. => It may be collections-heavy; clarify.
+A: Why do some firms merge roles? => Small teams and cost.
+A: Compare incentive risks across roles without inventing figures. => Meeting-based vs revenue-based pay; always ask the employer.
+A: Plan a 3-year path from BDA. => BDA, senior BDA/AE, senior AE or team lead with measurable steps.
+A: What risks come from doing every role? => Burnout and weak focus.
+iv: What is the difference between SDR and AE?|Where do you see yourself in the role ladder?
+asg: Collect three real job descriptions and classify each as inbound/outbound, BDR/SDR/AE-like with evidence.
+sol: Correct classification based on tasks, with two questions to the recruiter.
+====
+id: 1.06
+title: B2B Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: B2B (business-to-business) sales means selling products or services to organisations.
+obj: Define B2B; Describe a B2B buying committee; Adapt discovery for businesses
+expl: B2B buyers focus on return on investment, risk, integration and support. Several people take part: user, influencer, economic buyer, technical reviewer. Cycles are longer; relationships and proof matter.
+why: Most BDA roles in SaaS, corporate and services are B2B.
+ex: A cloud-accounting firm selling to chartered accountant offices; a packaging supplier selling to FMCG companies.
+demo: Map a 100-employee manufacturer: HR Manager (user), Operations Head (influencer), Finance Head (budget), Owner (final).
+pro: "Who else is involved in evaluating tools like this?"|"What would success look like in numbers?"
+mist: Talking only to the first contact; Ignoring approval process; Skipping ROI
+best: Identify all stakeholders; Quantify value; Keep a mutual plan
+B: Define B2B. => Selling to businesses.
+B: Name a B2B product. => Payroll software.
+B: Who is the economic buyer? => The person who approves budget.
+B: Is the B2B cycle usually longer? => Yes.
+B: What do B2B buyers want? => Business value and low risk.
+I: Why multiple stakeholders? => Purchases affect departments and budgets.
+I: How to find the decision-maker? => Ask, use LinkedIn, company site.
+I: What is ROI? => Return on investment: gain relative to cost.
+I: Give a B2B objection. => "We have no budget this year."
+I: What proof helps B2B buyers? => Case studies, trials, references.
+A: Build a stakeholder map for school software. => Principal, accounts head, IT, owner.
+A: Handle a champion with no authority. => Help them prepare a case for the buyer.
+A: Create ROI for a 50-employee payroll tool. => Hours saved × cost per hour minus subscription.
+A: Why use a pilot? => Reduces risk and proves value.
+A: How do you shorten a long cycle? => Mutual plan with dates, executive sponsor, remove blockers early.
+iv: B2B vs B2C?|How do you sell to a committee?
+asg: Choose a B2B product, list five stakeholders, their concerns and a one-line value for each.
+sol: Each role has distinct concern: cost, time, risk, integration, adoption.
+====
+id: 1.07
+title: B2C Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: B2C (business-to-consumer) sales means selling directly to individuals or families.
+obj: Define B2C; Describe emotional and rational drivers; Handle family decisions
+expl: B2C decisions are faster, more emotional and price/trust sensitive. For high-value items such as education or property, families decide together and trust becomes critical.
+why: EdTech, insurance, banking, real estate and retail BDAs sell B2C.
+ex: A language-learning app, a personal loan, a family health policy.
+demo: Parent counselling: understand the student's goal and the family's worry, then match options.
+pro: "Let me explain in simple words."|"Would you like your family to join the next call?"
+mist: Pressure and false urgency; Jargon; Ignoring the real payer
+best: Build trust early; Use simple language; Give written summary
+B: Define B2C. => Selling to consumers.
+B: Name a B2C product. => A fitness app.
+B: Faster or slower than B2B? => Usually faster.
+B: Who may influence a B2C purchase? => Family and friends.
+B: Why is trust vital? => Customers fear mistakes and hidden costs.
+I: How is B2C emotion used ethically? => Connect to real goals without exaggeration.
+I: What is a decision-maker vs user? => Payer may differ from user, e.g., parent and student.
+I: Give a B2C objection. => "I need to ask my husband."
+I: Why give a written summary? => Helps family decide and prevents misunderstandings.
+I: Why are reviews useful? => Social proof reduces fear.
+A: Design a two-call process for a family decision. => Call one discovery, call two with family and offer.
+A: How handle a customer who compares with a cheaper app? => Compare features, support, outcomes honestly; show value.
+A: Ethics of limited-time offers? => Limited-time offers are ethical only if the deadline is real, disclosed in advance and not used to rush a decision that needs more thought.
+A: Adapt tone for seniors. => Slow, simple, patient, written follow-up.
+A: Difference between impulse and considered purchase. => Low price vs high-ticket research.
+iv: How do you sell to families?|How do you build trust fast?
+asg: Write a 2-minute B2C counselling script for a course with discovery questions and an honest close.
+sol: Needs first, options, fees, terms, next step, no guarantees.
+====
+id: 1.08
+title: Inside Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Inside sales is selling remotely through phone, email, chat and video.
+obj: Define inside sales; List its tools; Explain productivity habits
+expl: Inside sales lowers cost per contact and allows high activity. Tools: dialer, CRM, email, video, WhatsApp Business (with permission). Success depends on voice, speed and discipline.
+why: Most BDA roles are inside sales.
+ex: SaaS firms run inside-sales teams that demo products over video calls.
+demo: Daily routine: 2 call blocks, 1 email block, 1 demo slot.
+pro: "I'll send a calendar invite for a video demo."|"May I share my screen?"
+mist: Weak audio setup; Multitasking; No follow-up
+best: Quiet space; Camera on when helpful; Fast response
+B: Define inside sales. => Remote selling.
+B: Name two tools. => CRM and phone.
+B: Main benefit? => Lower cost and more contacts per day.
+B: Is travel needed? => Usually no.
+B: What is a demo call? => Showing the product over video.
+I: Limits of inside sales? => Less personal presence.
+I: How build rapport remotely? => Voice warmth, name use, personalisation.
+I: Why speed matters? => Fresh leads cool quickly.
+I: What is a dialer? => Software that helps place calls.
+I: How to run a good video demo? => Agenda, share screen, engage, next step.
+A: Plan 90-minute call block. => Prepare list, dial in batches, short breaks, log notes.
+A: Reduce no-shows. => Reminder messages and short invites.
+A: Balance volume and quality. => Minimum quality standard per connect.
+A: Manage remote distractions. => Time-boxing and a workspace routine.
+A: Use data to improve calls. => Track connect rate and outcomes by time of day.
+iv: Have you done inside sales?|How do you build rapport over the phone?
+asg: Set up a one-day inside-sales plan with call blocks, follow-ups and metrics.
+sol: Includes time blocks, targets, CRM logging and review.
+====
+id: 1.09
+title: Field Sales
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Field sales means meeting customers in person at their shop, office, factory or site. It is slower and costlier per contact than inside sales but builds trust and suits high-value or relationship-driven products.
+obj: Define field sales and when it is worthwhile; Plan a visit day with routes and objectives; Log visits and follow up the same day
+expl: **When field sales fits:** machinery and equipment, FMCG distribution to retailers, real estate site visits, large B2B accounts, products that need demonstration or trust.
+**Cost check:** compare cost of a visit (time, travel, fuel) with expected margin. A ₹3,000 plan rarely justifies a 3-hour visit; a ₹3,00,000 machine does.
+**Visit day plan:**
+1. Confirm every appointment the day before by call or WhatsApp.
+2. Group visits by area to cut travel.
+3. Set one objective per visit (demo, sample, signature, payment).
+4. Carry brochures, samples, a tablet or laptop, visiting cards and a notepad.
+5. After each visit, log notes and next step in the CRM before driving to the next one.
+**Hybrid approach:** inside sales qualifies; field visits are reserved for qualified leads.
+**Safety and professionalism:** share your location with a colleague, dress neatly, be punctual, respect the customer's premises.
+why: Some deals only close face to face, and in-person impressions strongly shape trust. Planning separates productive field days from wasted ones.
+ex: FMCG distributors and field executives meet retailers on fixed routes; property sales teams show sample flats and sites by appointment.
+demo: Day plan: 10:00 Shop A (reorder), 11:15 Shop B (new demo), 12:30 Shop C (collect payment), 2:30 Office D (proposal review), 4:00 Warehouse E (site visit). Each stop has an objective and a note logged immediately afterwards.
+pro: "Could I visit your store on Tuesday at 11 for 20 minutes?"|"Thank you for your time; I will send the quotation by 5 pm today."
+mist: Visiting without an appointment; A poor route plan; No notes after the visit; Spending long visits on low-value accounts
+best: Book and confirm visits; Cluster by area; Set one objective per visit; Log the same day
+B: What is field sales? => Selling to customers through in-person visits.
+B: Name a product that suits field sales. => Machinery, property or distribution to retailers.
+B: Why plan routes? => To save time and travel cost.
+B: Why confirm appointments the day before? => To avoid wasted trips.
+B: What should you carry on a visit? => Samples or brochures, a device for demos, cards and a notepad.
+I: Why is field sales more expensive per contact? => Travel time and cost reduce the number of contacts per day.
+I: How do you decide between a visit and a call? => Compare deal value and the need for in-person trust or demonstration.
+I: What is a hybrid model? => Inside sales qualifies leads; field sales visits only qualified ones.
+I: What should you do straight after a visit? => Log notes, outcomes and the next step.
+I: How do you stay safe on field visits? => Share your location and schedule, and use reliable transport.
+A: Compare cost: a visit costs ₹800 in travel and 2.5 hours; average deal margin is ₹5,000 with a 10 percent visit-to-deal rate. Is it worth it? => Expected margin per visit is ₹500, below the ₹800 travel cost, so the model needs changing (qualify first or raise conversion).
+A: Plan a 6-visit day in two neighbouring areas. => Group by area, add buffer time, set objectives, confirm appointments.
+A: The decision-maker is unavailable on arrival. What do you do? => Be polite, meet the available person, reschedule a confirmed time and note it.
+A: Design territory planning for 100 retailers. => Divide by area and potential, set visit frequency by tier, review quarterly.
+A: Which KPIs suit field sales? => Visits completed, meetings with decision-makers, orders, conversion, cost per visit.
+iv: Are you comfortable with travel and field work?|How do you plan a day of visits?
+asg: Plan a six-visit day with fictional addresses, times, objectives and a logging checklist; calculate the expected cost and benefit.
+sol: A good plan shows clustered visits, realistic travel gaps, one objective per visit, confirmation steps and a simple cost-versus-margin calculation.

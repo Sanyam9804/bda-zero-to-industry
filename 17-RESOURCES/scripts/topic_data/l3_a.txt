@@ -1,0 +1,388 @@
+id: 3.01
+title: Identifying Target Customers
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Targeting means deciding who you will sell to before you pick up the phone. A BDA who calls "everyone" burns energy on people who cannot or will not buy; a BDA with a clear target uses the same hours on people who are likely to say yes.
+obj: Segment a market using four criteria; Score segments and choose one or two to start with; Explain a targeting decision to a manager with evidence
+expl: **Step 1 – Segment.** Split the market into groups that share traits: industry (schools, clinics, factories), size (employees, students, revenue), location (tier-1 city, state), need (what problem they have) and behaviour (still using paper, already using software).
+**Step 2 – Score each segment** from 1 to 5 on four questions: (a) Do they have the problem? (b) Can they afford the solution? (c) Can we reach the decision-maker? (d) Are there enough of them? Add the scores.
+**Step 3 – Start narrow.** Pick the top one or two segments. Win there, learn the objections, then expand to neighbours.
+**Step 4 – Review quarterly** using your won and lost deals: which segment closed fastest and stayed longest?
+**Example scoring table (illustrative):**
+- Private schools, 300-2,000 students: need 5, budget 4, access 4, size 4 = 17
+- Home tutors: need 4, budget 1, access 3, size 5 = 13
+- Corporate training departments: need 3, budget 5, access 2, size 3 = 13
+Choose schools first.
+why: Every later activity (research, lists, scripts, scoring) depends on the target. Poor targeting is the most common reason a BDA works hard and still gets few meetings.
+ex: A Pune company selling payroll software to small manufacturers (an illustrative case) found that factories with 40-150 workers and shift attendance problems replied far more often than IT start-ups, so it stopped calling start-ups and doubled its factory lists.
+demo: Product: a fee-reminder app. Candidate segments: coaching centres, private schools, music academies. After scoring (need, budget, access, size) coaching centres scored 18, schools 17, music academies 12. The BDA builds a first list of 100 coaching centres in two cities, writes one message for them, and plans to revisit schools after month two.
+pro: "We are focusing on coaching centres with 100-500 students because they collect fees monthly and feel the late-payment pain most."|"I chose this segment because the owner is usually the decision-maker, so cycles are short."
+mist: Choosing a segment because it is big, not because it fits; Ignoring ability to pay; Spreading effort over five segments at once; Never reviewing the choice with data
+best: Write the target in one sentence and pin it above your desk; Use your own won and lost deals as evidence; Test a segment with 50 contacts before committing; Review every quarter
+B: What is market segmentation? => Dividing a market into groups of customers who share similar traits such as industry, size, location or need.
+B: Name three bases for segmenting a B2B market. => Industry, company size, location (also need or behaviour).
+B: Why should a BDA start with one or two segments? => Focus lets you learn objections quickly, personalise messages and convert better than spreading effort thinly.
+B: What four questions can you use to score a segment? => Do they have the problem, can they afford it, can we reach the decision-maker, and are there enough of them.
+B: When should you review your target? => Regularly, at least every quarter, using won and lost deal data.
+I: Segment A scores need 5, budget 2, access 4, size 4. Segment B scores 4, 4, 3, 3. Which first? => A totals 15 and B totals 14, but A's weak budget (2) is a risk; B is more balanced. A reasonable choice is B, or A only if you can shape pricing. Explain the reasoning, not just the total.
+I: Why is "all small businesses" a poor target? => It is too broad: needs, budgets and decision-makers differ widely, so no single message or script fits.
+I: How can won-deal data refine targeting? => Look for common traits of customers who bought quickly and stayed, then prioritise lookalikes.
+I: What does "access" mean in scoring? => How easily you can reach and speak to the decision-maker through available channels.
+I: Give one trigger that makes a company a better target now. => A new branch, funding, hiring for a related role, complaints about the problem, or a regulatory change.
+A: You sell accounting software. Choose and justify two segments from chartered accountants, retail shops, restaurants and e-commerce sellers. => A strong answer scores each on need, budget, access and size; for example chartered accountants (many clients, repeat need, reachable via associations) and e-commerce sellers (GST complexity), while noting restaurants may need industry features.
+A: After 60 calls to schools you got 2 meetings; after 60 calls to coaching centres you got 7. What do you do? => Shift most effort to coaching centres, keep a small test batch for schools, and investigate why (decision-maker access, message fit) before dropping schools.
+A: How do you explain a targeting decision to a sceptical manager? => Show the scoring table, early conversion numbers and the plan to test and review; keep it factual.
+A: Design a one-page target definition. => Segment name, size range, geography, need, buyer role, trigger events, disqualifiers, and success metrics.
+A: When is it right to expand to a new segment? => When the first segment is producing steady wins and its pipeline is healthy, and the new segment shares buyer type or problem with it.
+iv: Whom did you choose to target and why?|How do you decide which customers to prioritise?
+asg: Pick a product. Define five candidate segments, score each on four criteria, choose two, and write a one-page target definition with three disqualifiers.
+sol: The model answer has a scoring table with totals, two chosen segments with a reason tied to the scores, and a target sentence such as "private coaching centres with 100-500 students in Jaipur and Indore where the owner decides". Disqualifiers might be "centres with fewer than 30 students", "already on an integrated ERP" and "no regular fees".
+====
+id: 3.02
+title: Market Research
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Market research is gathering facts about customers, competitors and trends so that your outreach is relevant. For a BDA, it is usually a 10-15 minute habit before each call, plus occasional deeper research on a segment.
+obj: Use primary and secondary sources; Complete a 15-minute account research note; Convert research into a personalised opening line
+expl: **Two kinds of research.**
+- Secondary research: information that already exists, such as company websites, press releases, annual reports, news, industry association pages, job postings, public reviews.
+- Primary research: information you collect yourself by talking to customers, asking existing clients why they bought, or short surveys.
+**The 15-minute account note (fill these six lines):**
+1. What does the company do, and for whom?
+2. Size and locations.
+3. Recent news or trigger (new branch, hiring, funding, complaint).
+4. Likely pain related to your product.
+5. Probable decision-maker and influencer.
+6. One personalised opening line.
+**Verify before you quote.** Check the date and source of any number. If you cannot verify it, do not state it as a fact to the customer.
+**Competitor research (ethical):** read public pricing, features and reviews; note where customers are unhappy; never spread rumours or misuse confidential information.
+why: Research turns a generic pitch into a relevant conversation, which improves reply and meeting rates and shows respect for the customer's time.
+ex: Before calling a hospital group, a BDA at a medical-software firm (illustrative) reads the group's website, sees it opened a new diagnostics centre and mentions it in the opening line, which makes the call about their growth rather than a generic offer.
+demo: Account: a hotel chain. Note: 1) Four hotels in Goa and Pune. 2) 250 staff est. from LinkedIn. 3) Job post for "Front Office Manager" on 5 Dec. 4) Likely pain: rostering and attendance. 5) Operations Head, HR Manager. 6) Opening: "I saw you are hiring a front office manager; teams growing like yours often struggle with shift scheduling."
+pro: "I noticed you recently opened a second branch, so I wanted to ask how you manage fees across both."|"Your website says you serve 2,000 students; at that size, tracking dues manually usually gets hard."
+mist: Quoting unverified numbers; Spending an hour on one small account; Researching without writing it down; Using research to sound creepy (personal details)
+best: Time-box to 15 minutes; Use business facts only, not private life; Save the note in the CRM; Update after each conversation
+B: What is secondary research? => Using information that already exists, such as websites, news and reports.
+B: What is primary research? => Information you collect yourself, such as customer interviews or surveys.
+B: Name two sources for researching a company. => Company website, LinkedIn page, news, job postings, reviews (any two).
+B: How long should account research take? => About 10-15 minutes per account for routine outreach.
+B: Where should research notes be stored? => In the CRM or lead sheet attached to the account.
+I: What is a trigger event? => A change that creates a need or urgency, such as expansion, hiring, funding or a regulatory change.
+I: Why verify numbers before using them? => Wrong or outdated facts damage credibility and may mislead the customer.
+I: What should you avoid mentioning from research? => Personal or private information; keep to business information.
+I: How do job postings help research? => They reveal growth, tools used and likely pain points.
+I: How can existing customers help market research? => Ask why they bought, what alternatives they compared and what nearly stopped them.
+A: Research a fictional logistics firm in 15 minutes and list what you would write. => Accept notes covering the six lines with reasonable, verifiable assumptions and a personalised opening line.
+A: A competitor's price is mentioned in a forum post. Can you quote it? => Only after verifying from an official or reliable source; otherwise say you cannot compare exact prices.
+A: How do you scale research across 100 accounts? => Use a template, research top-tier accounts deeply and others lightly, and reuse segment-level insights.
+A: How would you use research to choose a call time? => Look at working hours, shifts, peak seasons and ask gatekeepers when the decision-maker is available.
+A: Design a competitor comparison sheet that is fair and ethical. => Columns for features, pricing (public), strengths, weaknesses, customer reviews, source and date; no confidential data.
+iv: How do you research a prospect before calling?|How do you use research without sounding scripted?
+asg: Research three real public companies (or three fictional ones) using the six-line note, then write one opening line for each.
+sol: Good answers have all six lines filled with sourced facts, one clear trigger per company, and opening lines that mention the trigger and link it to a plausible pain without exaggeration.
+====
+id: 3.03
+title: Ideal Customer Profile (ICP)
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: The Ideal Customer Profile describes the type of company (or sometimes person) that gets the most value from your product and is most likely to buy and stay. It is the filter for every list and every lead score.
+obj: List the main ICP attributes; Build an ICP from won-deal data; Use the ICP to score leads
+expl: **Typical ICP attributes:**
+- Firmographics: industry, employee range, revenue, location.
+- Technographics: tools they use now (spreadsheets, a competitor, none).
+- Need and trigger: the problem and the events that make it urgent.
+- Buying: who decides, typical budget range, typical cycle length.
+- Disqualifiers: traits that make them a poor fit.
+**How to build it:**
+1. List your best 5-10 customers (or best hypotheses if you have none).
+2. Find what they share.
+3. Write the profile in specific, measurable terms.
+4. Check it against lost deals and poor-fit customers.
+5. Share with marketing and sales and update quarterly.
+**ICP vs persona:** ICP = which companies; persona = which people inside them.
+**Scoring with the ICP:** give points for each match, for example size 4, industry 2, city 1, role 1, trigger 2 = 10 points.
+why: A clear ICP raises conversion, shortens cycles and protects the team from poor-fit customers who churn or complain.
+ex: A SaaS company selling HR software (illustrative) found its best customers were 50-200-person manufacturers with shift work. It added "shift-based workforce" to the ICP and its demo-to-close rate improved.
+demo: ICP for TeamPayroll: 20-200 employees; manufacturing, retail, logistics, healthcare, hospitality; metros and tier-2 cities; uses spreadsheets or a basic tool; HR manager, owner or accounts head decides; triggers: hiring HR/accounts staff, new branch, crossing 100 employees. Disqualifiers: fewer than 10 employees; government bodies with tender-only buying.
+pro: "Our ICP is shift-based manufacturers with 50-200 staff."|"This lead fits on size and industry but not on trigger, so I scored it warm."
+mist: Writing an ICP so broad it excludes no one; Basing it on wishes, not data; Never updating it; Ignoring disqualifiers
+best: Use measurable attributes; Include disqualifiers; Review with won/lost data every quarter; Keep it to one page
+B: What does ICP stand for? => Ideal Customer Profile.
+B: Give three ICP attributes. => Industry, company size, location (also tools used, trigger, buyer role).
+B: What is a disqualifier? => A trait that makes a company a poor fit.
+B: Who benefits from a clear ICP? => Sales, marketing and customer success.
+B: How often should the ICP be reviewed? => At least quarterly.
+I: Difference between ICP and persona? => ICP describes the company; the persona describes the individual buyer or user.
+I: Why include technographics? => Current tools show need, switching difficulty and integration requirements.
+I: How do you build an ICP with no customers yet? => Use hypotheses from market research and early conversations, then refine with data.
+I: Write one measurable ICP attribute. => For example "50-200 employees" or "operates at least two branches".
+I: Why check lost deals when refining ICP? => They show which traits correlate with poor fit or price sensitivity.
+A: Your ICP says 20-200 employees but your best customers are 200-400. What do you do? => Update the ICP using the data, check the sample size and test the new range.
+A: Create a 10-point ICP score for a school-software product. => Allocate points to student count, city, current system, decision-maker role and trigger.
+A: Marketing wants a broad ICP; sales wants narrow. How do you resolve it? => Use conversion and retention data by segment; agree on a tiered ICP (A, B, C).
+A: How can the ICP guide discovery questions? => Ask questions that confirm each attribute and surface triggers.
+A: How would you present the ICP to a new BDA? => One-page profile with examples of good and bad-fit companies and how to score.
+iv: What is your ICP?|How do you decide whether a lead fits?
+asg: Write an ICP of eight measurable attributes plus three disqualifiers for a product of your choice, then score five fictional companies against it.
+sol: A strong answer has measurable attributes (numbers and named industries), disqualifiers that are observable, and scored companies sorted into fit tiers with next actions.
+====
+id: 3.04
+title: Buyer Personas
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A buyer persona is a semi-fictional profile of a real type of buyer, built from conversations and data. It helps you speak to what that person cares about.
+obj: Build a persona card; Tailor a message to a persona; Update personas using real conversations
+expl: **A persona card contains:**
+- Role and context (title, team size, reporting line)
+- Goals (what success looks like)
+- Challenges and fears
+- Typical objections
+- How they decide and who influences them
+- Preferred channels (phone, WhatsApp, email)
+- What they read or trust
+**Building it:** interview customers and colleagues, review CRM notes, list common questions, then draft 2-3 personas. Avoid stereotypes based on age or gender; base everything on observed behaviour.
+**Using it:** pick the persona before writing your message. An owner cares about revenue and control; an accounts head about accuracy and audit; an IT manager about security and integration.
+why: The same product has different value for different roles. Persona-based messages are more relevant and get more replies.
+ex: A payroll product marketed to an HR manager stresses time savings and error reduction; to the finance head, it stresses compliance and cost control (illustrative).
+demo: Persona "Ramesh, Accounts Head": goal - error-free reports; fear - audit problems; objection - "my staff will not learn new software"; channel - phone and WhatsApp. Message: "We import your current Excel sheets, so your team learns in one session."
+pro: "For owners, the main question is control; for accounts heads, it is accuracy."|"I tailor my first line to the role I am calling."
+mist: Inventing personas without data; Too many personas; Using stereotypes; Never refreshing them
+best: Interview 5-10 real buyers; Keep to 2-3 personas; Add real quotes; Review twice a year
+B: What is a buyer persona? => A semi-fictional profile of a typical buyer based on real data.
+B: Name three things on a persona card. => Role, goals, challenges, objections, channels (any three).
+B: Why use personas? => To tailor messages and questions to the role.
+B: Should personas rely on stereotypes? => No, only on observed behaviour.
+B: How many personas should you keep? => A small number, usually two or three.
+I: Compare an owner persona and an accounts persona. => Owner: revenue, control, ROI. Accounts: accuracy, compliance, workload.
+I: Where do persona facts come from? => Customer interviews, CRM notes, call recordings, surveys.
+I: What is a typical objection for an IT persona? => Security, integration and data location.
+I: How does a persona change your first call question? => You ask about the issues that role cares about.
+I: How do you validate a persona? => Test messages and see if replies match the persona's concerns.
+A: Build a persona for a school principal buying fee software. => Goals: smooth operations, parent satisfaction; fears: data errors; objections: staff training; channel: phone/in person.
+A: Your message works for owners but fails for managers. Diagnose. => Different goals; adjust the message to manager concerns such as workload and ease.
+A: Create a messaging matrix for three personas. => Rows personas, columns pain, benefit, proof, objection response.
+A: How can a champion persona differ from the economic buyer? => Champion wants an easier job; buyer wants ROI and risk control.
+A: How do you refresh personas ethically? => Use consented feedback and aggregated data, not private information.
+iv: Who is your buyer and what do they care about?|How do you tailor your message to different roles?
+asg: Create two persona cards for a SaaS product and write a first-call opening for each.
+sol: Cards differ in goals, fears and channels; openings reference each persona's key concern and ask a relevant question.
+====
+id: 3.05
+title: Lead Sourcing
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Lead sourcing is deciding where your leads will come from and collecting them in a lawful, recorded way.
+obj: Compare lead sources on cost and quality; Record source and consent; Build a source mix
+expl: **Common sources:** referrals; inbound (website forms, enquiries, ads); LinkedIn; business directories; trade events; partners; existing customers; webinars. 
+**Comparing sources.** For each, estimate: leads per month, cost, conversion to meetings and to customers, and time. For example: referrals give few leads but high conversion; directories give many leads but low intent.
+**Record for every lead:** source, date, how you obtained the contact, whether contact was permitted, and notes.
+**Lawful sourcing (awareness only):** respect privacy and your company's data policy; follow telecom and platform rules; honour opt-outs; do not use scraped or doubtful lists.
+why: Knowing which sources create customers lets you spend time where results come from, and it keeps you compliant.
+ex: A coaching-software firm (illustrative) tracked source in its CRM and found referrals closed at 20 percent while directory leads closed at 3 percent, so it asked every happy customer for two referrals.
+demo: Last month: Referral 20 leads, 4 wins; LinkedIn 40 leads, 3 wins; Directory 100 leads, 3 wins. Conversion: 20 percent, 7.5 percent, 3 percent. Action: ask for more referrals, keep LinkedIn, reduce directory effort.
+pro: "I track the source of every lead so we can invest in the best channel."|"Most of my wins come from referrals, so I ask for them after each success."
+mist: Not tracking source; Buying unverified lists; Overusing one channel; Ignoring consent rules
+best: Mix 3-4 sources; Compare conversion not just volume; Ask for referrals regularly; Clean data
+B: Name three lead sources. => Referrals, LinkedIn, website enquiries, directories, events.
+B: What should be recorded for every lead? => Source, date, contact details, how obtained and consent.
+B: Which source usually has the highest quality? => Referrals.
+B: Why track source? => To learn which channels create customers.
+B: Why avoid scraped lists? => Privacy, platform-rule and quality risks.
+I: Compute conversion: 40 leads, 3 wins. => 7.5 percent.
+I: Cost per lead if spend is 20,000 for 50 leads. => 400.
+I: Why compare conversion, not only volume? => High volume with low conversion wastes time.
+I: How do you ask for a referral? => Thank the customer, state a specific type of person, and make it easy to introduce.
+I: What is a partner source? => A complementary business that introduces customers.
+A: Which source would you cut: A (100 leads, 2 wins, 40 hours) or B (20 leads, 4 wins, 10 hours)? => Cut A; B is far more efficient.
+A: Design a referral programme for a coaching-software firm. => Ask after success, offer a thank-you within policy, track referred leads.
+A: Estimate cost per won deal: spend 60,000, 4 deals. => Cost per won deal = ₹60,000 ÷ 4 = ₹15,000.
+A: How do you improve data quality of a directory list? => Verify phone and role, deduplicate, score for fit before calling.
+A: What lawful-sourcing checks do you perform? => Consent, DND, platform rules, internal policy, and data minimisation.
+iv: Where do your leads come from?|Which source has the best return?
+asg: Take a sample table of five sources with leads, wins and hours; compute conversion and wins per hour; recommend a mix.
+sol: Correct percentages and wins per hour for each source, plus a recommendation to increase high-efficiency sources while maintaining one volume source.
+====
+id: 3.06
+title: Lead Generation Process
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Lead generation turns a target definition into a steady flow of contacts. Treat it as a weekly routine with targets and checks.
+obj: Run a weekly lead-gen routine; Track the funnel from contact to reply; Diagnose weak steps
+expl: **Weekly routine (example):**
+- Monday: build 50 new leads that fit the ICP.
+- Tuesday: enrich and verify data (role, phone, email format).
+- Wednesday-Thursday: outreach in batches.
+- Friday: review replies, update CRM, plan next week.
+**Numbers to track:** leads added, contacts attempted, replies, meetings, cost or time per meeting.
+**Diagnosing:** low replies - fix list or message; replies but no meetings - fix call to action; meetings but no deals - fix qualification or demo.
+**Quality gate:** do not add a lead unless it has a name, role, company, one contact method and a fit reason.
+why: Predictable lead flow makes revenue predictable and protects you from feast-and-famine weeks.
+ex: Outbound teams commonly hold weekly list-building sessions and measure replies per 100 contacts.
+demo: Target: 200 leads a month, reply rate 8 percent, meeting rate from replies 40 percent. Result: 16 replies, about 6 meetings. To reach 12 meetings, either double leads or improve the message.
+pro: "I add 50 researched leads each week and review the reply rate on Fridays."|"My replies are fine but meetings are low, so I am changing my call to action."
+mist: Building lists only when the pipeline is empty; Dirty data; No weekly review; Quantity over fit
+best: Fixed weekly routine; Quality gate; Review metrics; Share what works with the team
+B: What is a weekly lead-gen routine? => A fixed schedule for building, verifying and contacting leads.
+B: What is enrichment? => Adding missing details like role, phone or email.
+B: Name two metrics to track. => Leads added and reply rate.
+B: What is a quality gate? => A minimum standard a lead must meet before entering the pipeline.
+B: Why review weekly? => To catch problems early and improve.
+I: Compute reply rate: 12 replies from 150 contacts. => 8 percent.
+I: Replies are low but list quality is good. What next? => Test the message and subject lines.
+I: Meetings low despite replies. What next? => Improve the call to action and qualification.
+I: Why verify data? => Wrong numbers and emails waste time and hurt reputation.
+I: What tool tracks this? => A CRM or spreadsheet.
+A: Plan a month to produce 10 meetings with a 5 percent reply rate and 40 percent reply-to-meeting. => 10 meetings need 25 replies, so 500 contacts.
+A: A BDA adds 200 leads but only 3 fit the ICP. Diagnose. => The list source or criteria are wrong; reapply the ICP filter and quality gate.
+A: How do you balance volume with personalisation? => Tier accounts: deep personalisation for top tier, light for others.
+A: Create a one-page dashboard for lead gen. => Leads added, contacts, replies, meetings, source, conversion.
+A: What compliance step belongs in the routine? => Suppression-list check and opt-out handling before outreach.
+iv: How do you keep your pipeline full?|How do you know whether your lead generation is working?
+asg: Create a four-week lead-gen plan with weekly targets and a Friday review template.
+sol: Plan includes numeric targets backed by ratios, a daily rhythm, quality criteria and a review template with decisions.
+====
+id: 3.07
+title: Lead Qualification Process
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Qualification checks whether a lead fits and is ready, so that sales time goes to the best opportunities.
+obj: Build a 10-point scorecard; Qualify through conversation; Decide hot, warm or cold with next steps
+expl: **Scorecard (example, 10 points):** fit with ICP 0-3; need confirmed 0-3; access to decision-maker 0-2; timeline 0-2.
+- 8-10: hot - book demo or meeting within 48 hours.
+- 5-7: warm - send relevant info, follow up in a week.
+- 0-4: cold - nurture or close.
+**Qualifying conversation:** ask about the current process, the problem, who else is involved, timing and budget range. Paraphrase answers. Record in CRM.
+**Disqualify politely** when there is no need, no authority path or a clear mismatch; leave the door open.
+**Re-qualify** when circumstances change.
+why: It prevents wasted demos and keeps the pipeline honest.
+ex: SDR teams at SaaS companies pass only leads that meet agreed criteria to account executives.
+demo: Lead: gym owner. Fit 3, need confirmed 2 (wants reminders), access 2 (owner), timeline 1 (maybe next quarter) = 8, hot-warm border. Next step: demo this week with a trial offer.
+pro: "To suggest the right plan, may I ask about timing and who else is involved?"|"Based on what you shared, this looks like a good fit; shall we book a demo?"
+mist: Interrogating; Booking demos for unqualified leads; Not recording answers; Qualifying only on budget
+best: Weave questions into conversation; Record scores; Use the same criteria for all; Revisit scores
+B: What is lead qualification? => Checking whether a lead fits and is ready to buy.
+B: What do hot, warm and cold mean? => Strong, moderate and weak fit/readiness.
+B: Which criteria can you use? => BANT, ICP fit, intent, timeline.
+B: Where do you record scores? => In the CRM.
+B: Why qualify early? => To save time and focus on likely buyers.
+I: A lead scores fit 3, need 0, access 1, timeline 0. Classify. => 4, cold.
+I: What is a polite way to disqualify? => Thank them, explain it may not be the right fit and offer to reconnect if needs change.
+I: Why not qualify only on budget? => Need and authority matter; budgets can be created.
+I: What happens at hand-off? => Share notes with the account executive.
+I: What triggers re-qualification? => New trigger events or changed needs.
+A: Design a scorecard for a coaching-software product. => Weights for student count, current system, role, urgency.
+A: A warm lead keeps delaying. What do you do? => Understand the blocker, set a date, offer a small step like a pilot, or move to nurture.
+A: How do you calibrate scores with outcomes? => Compare scores of won and lost deals and adjust weights.
+A: How do you avoid bias in qualification? => Use criteria and data, not gut feeling.
+A: How do you qualify when the contact is not the decision-maker? => Identify the buyer, ask for a joint call, help the contact make a case.
+iv: How do you qualify leads?|What makes a lead hot?
+asg: Qualify five fictional leads with the 10-point scorecard and write the next action for each.
+sol: Scores add up correctly and the next actions match hot, warm or cold rules.
+====
+id: 3.08
+title: Initial Outreach
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Initial outreach is your first set of contacts with a prospect. It works best as a short, respectful sequence rather than a single attempt.
+obj: Design a 10-day multi-channel cadence; Personalise at scale; Stop appropriately
+expl: **Example 10-day cadence:**
+- Day 1: call and a short email.
+- Day 2: LinkedIn connection request (no pitch).
+- Day 4: second call; leave a 20-second voicemail.
+- Day 6: value email (a tip, checklist or case).
+- Day 8: WhatsApp message only if contact is permitted.
+- Day 10: closing-the-loop email.
+**Personalisation:** one specific, true line about the company or role.
+**One ask per message.** Soft call to action: a 15-minute call, not a purchase.
+**Stop rules:** when the person says no or asks to stop, when the company limit is reached, or when the contact is on a do-not-contact list.
+**Measure:** connect rate, reply rate and meetings per 100 contacts.
+why: Most prospects respond after several touches; a good cadence is persistent but not pushy.
+ex: B2B SaaS SDR teams commonly run 6-10 touches across channels over about two weeks.
+demo: Message 1 (email): "Hi Mrs Iyer, I saw Greenfield opened a new branch. Teams with more branches often struggle with fee follow-ups. Would a 15-minute walkthrough help?" Message 4 (value): "Here is a one-page checklist on reducing late fees."
+pro: "If this is not relevant, please tell me and I will close the thread."|"I will check back next quarter unless you prefer otherwise."
+mist: Same message every touch; Too many touches too fast; Ignoring opt-outs; No personalisation
+best: Space touches; Add value each time; Log every touch; Respect no
+B: What is a cadence? => A planned sequence of contact attempts.
+B: Why use several channels? => Different people respond to different channels.
+B: How many asks per message? => One.
+B: When must you stop outreach? => When they say no, ask to stop, or the limit is reached.
+B: What is a soft CTA? => A small, easy request like a 15-minute call.
+I: Why send a value email? => It gives something useful and keeps you relevant.
+I: What should a voicemail include? => Name, company, reason, number, in about 20 seconds.
+I: How do you personalise quickly? => One true line from research.
+I: What metrics show cadence performance? => Connect rate, reply rate, meetings per 100 contacts.
+I: Why log each touch? => So the team knows the history and avoids duplicate contact.
+A: Design a 7-day cadence for senior executives. => Fewer, higher-quality touches: personalised email, call, LinkedIn, value email, brief follow-up.
+A: A prospect replies "Not now, try next quarter". What do you do? => Thank them, set a CRM reminder with a date and note context.
+A: How do you test two openings? => Split a list, change one element, measure replies on enough contacts.
+A: What are risks of automation? => Generic messages, compliance issues and brand damage.
+A: How do you adapt a cadence for inbound leads? => Faster first response and more direct questions.
+iv: Describe your outreach approach.|How many follow-ups do you make?
+asg: Write all messages of a 10-day cadence for a product, including voicemail and WhatsApp (permission-based).
+sol: Varied channels, personalised first touch, value in later touches, a single clear CTA each time and a polite closing message.
+====
+id: 3.09
+title: Cold Calling
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A cold call is a call to someone who did not ask to hear from you. The goal is not to sell on the call; it is to start a relevant conversation and secure a next step.
+obj: Follow the eight-step call structure; Handle the first 20 seconds; Leave a good voicemail
+expl: **Eight steps:** prepare; open; create interest; discover; pitch; handle objections; secure next step; close and log.
+**Opening (about 20 seconds):** greeting, name, company, reason, permission.
+**Interest sentence:** "We help [type of company] with [problem]."
+**Discovery:** two or three open questions, one at a time.
+**Pitch (30 seconds):** link one benefit to what they said.
+**Next step:** propose a specific time.
+**Voicemail:** name, company, reason, number, 20 seconds.
+**Compliance:** follow calling-hour rules, internal do-not-call lists and consent policies.
+Level 4 gives complete scripts and role-plays.
+why: Calls create the fastest conversations and learning about the market, and the skill is highly valued by employers.
+ex: EdTech, insurance and SaaS teams run scheduled calling blocks with call reviews.
+demo: "Good morning Mr Joshi, I am Neha from BrightPay. We help coaching centres cut fee-chasing. Do you have two minutes?" ... "How do you collect fees today?" ... "So reminders take a lot of time; would a 15-minute demo on Thursday help?"
+pro: "Is this a good time for two minutes?"|"May I send a short summary and call you on Thursday at 11?"
+mist: Reading a script flatly; Pitching before asking; Arguing; Not logging notes
+best: Prepare 2 minutes per call; Record and review calls; Log every outcome; Use short blocks
+B: What is a cold call? => A call to a prospect who did not ask to be contacted.
+B: How long should an opening be? => About 20 seconds.
+B: What is the goal of a cold call? => To start a conversation and secure a next step.
+B: What should a voicemail include? => Name, company, reason, number.
+B: What should you do after the call? => Log notes and the outcome.
+I: Why ask permission? => It shows respect and reduces resistance.
+I: How do you handle a gatekeeper? => Be polite and honest and ask for help reaching the right person.
+I: How many discovery questions on a first call? => Two or three.
+I: What is a good next step? => A booked demo or call with a date and time.
+I: How do you handle a hang-up? => Stay calm, learn and move on.
+A: Plan a 90-minute calling block for 60 dials. => Prepare list, set break points, aim for 20 connects and 4 qualified conversations, log notes.
+A: How would you review a recorded call? => Check opening, questions, listening, pitch, objection handling and close using a rubric.
+A: How do you handle a customer who says they just spoke to a colleague? => Apologise, ask how to coordinate, and update CRM.
+A: What does compliance require in calling? => Follow permitted hours, do-not-disturb lists, honest identification and company policy.
+A: Rewrite an opening that gets "not interested". => Make it shorter, more relevant to their role and start with a question.
+iv: Do a cold call to me.|How do you handle rejection on cold calls?
+asg: Complete three recorded cold-call role-plays and score them using the cold-calling rubric.
+sol: Scores should point out strengths and one specific fix per call, such as shorter opening or better follow-up question.
+====
+id: 3.10
+title: Cold Emailing
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A cold email is a first message to someone who has not asked for it. It must earn attention in seconds.
+obj: Write a cold email under 120 words; Write subject lines; Plan follow-ups and measure results
+expl: **Structure:** personalised first line; the problem you solve for people like them; the value; a bit of proof (real); one soft CTA; opt-out line.
+**Subject lines:** specific, short and honest. Examples: "Late fees at Greenfield?" or "Idea for your new branch".
+**Follow-ups:** day 3 short nudge with new value; day 7 resource; day 12 closing message.
+**Compliance:** show who you are; do not mislead; give an easy opt-out; follow company and legal guidance on consent.
+**Measure:** open rate (noisy), reply rate, meeting rate; test one change at a time.
+why: Email scales outreach and creates a written record.
+ex: SaaS outbound teams test subject lines and first lines, tracking replies per 100 sends.
+demo: Subject: Fee reminders at Greenfield? Body: "Hi Mrs Iyer, I saw Greenfield added a branch. Many schools find fee follow-up harder as they grow. BrightPay automates reminders and payment links. Would a 15-minute walkthrough on Thursday help? If this is not relevant, tell me and I will close the thread."
+pro: "Would Thursday at 4 pm suit you?"|"Happy to share a one-page checklist if useful."
+mist: Long paragraphs; Multiple CTAs; Fake "Re:" subjects; Unverifiable claims
+best: Keep it short; One CTA; Test; Proofread; Include opt-out
+B: What is a cold email? => A first message to someone who has not asked for it.
+B: Ideal length? => Under about 120 words.
+B: How many CTAs? => One.
+B: What should the subject be? => Specific and honest.
+B: What should you include for compliance? => Sender identity and an easy opt-out.
+I: Write a subject line for a payroll app. => "Payroll hours at Apex Components?"
+I: When do you send the first follow-up? => About 3 days later.
+I: Why avoid attachments in first emails? => They hurt deliverability and trust.
+I: What proof is acceptable? => True, checkable results or named references with permission.
+I: How do you measure success? => Reply and meeting rate.
+A: Write an AIDA version and a PAS version of the same email. => Write the problem-led PAS email with pain, consequence and solution, and the AIDA email with a hook, relevance, desire and action, then compare reply rates.
+A: Reply rate is 1 percent. What changes? => Better targeting, relevance, shorter text, new subject lines.
+A: How do you personalise 100 emails? => Template plus one researched line.
+A: What is a break-up email? => A final polite message closing the loop.
+A: What legal or policy checks apply? => Consent rules, honest identification, opt-out and data handling.
+iv: Write a cold email to a school principal.|How do you follow up when there is no reply?
+asg: Write five cold emails for different personas and critique them against the checklist.
+sol: Each email is under 120 words with one CTA, personalised line, honest claims and an opt-out.

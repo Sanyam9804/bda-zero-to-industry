@@ -1,0 +1,51 @@
+Lead ID,Company,Industry,City,Employees,Website,Contact,Designation,Trigger Event,Uses HR Software,Source,Phone
+G01,Zen Cargo,Logistics,Chennai,500,www.zencargo.example.in,Ananya Shah,Admissions Head,Opened new branch,No,Directory,9000022995
+G02,Lotus Finserv,Finance,Hyderabad,8,www.lotusfinserv.example.in,Nisha Gupta,Admissions Head,Raised funding,Yes,Referral,9000036493
+G03,Zen Technologies,IT Services,Ahmedabad,12,www.zentechnologies.example.in,Lakshmi Patel,Sales Head,Complaint about payroll delay on public review,Unknown,Directory,9000015572
+G04,Ganga Polymers,Manufacturing,Surat,48,www.gangapolymers.example.in,Karan Shah,Accounts Head,Raised funding,Unknown,LinkedIn,9000082540
+G05,Metro Fabricators,Manufacturing,Indore,350,www.metrofabricators.example.in,Pooja Sharma,IT Manager,No recent news,Unknown,Website,9000000210
+G06,Apex Estates,Real Estate,Lucknow,25,www.apexestates.example.in,Deepak Gupta,IT Manager,Raised funding,Yes,Directory,9000032285
+G07,Surya Logistics,Logistics,Surat,350,www.suryalogistics.example.in,Amit Bose,Owner,No recent news,Unknown,Website,9000023274
+G08,Blue Solutions,IT Services,Pune,8,www.bluesolutions.example.in,Lakshmi Nair,Founder,Hiring accountant,Unknown,Referral,9000099384
+G09,Swift Clinic,Healthcare,Kolkata,18,www.swiftclinic.example.in,Tarun Reddy,HR Manager,Changed owner/CEO,Yes,Event,9000058155
+G10,Cedar Care,Healthcare,Pune,350,www.cedarcare.example.in,Sanjay Sharma,Accounts Head,Changed owner/CEO,No,Website,9000066324
+G11,Alpha Hotels,Hospitality,Surat,85,www.alphahotels.example.in,Lakshmi Kulkarni,Director,Complaint about payroll delay on public review,No,Referral,9000059938
+G12,Nimbus Credit,Finance,Chandigarh,190,www.nimbuscredit.example.in,Tarun Patel,Accounts Head,Opened new branch,Yes,Directory,9000042463
+G13,Indus Technologies,IT Services,Indore,190,www.industechnologies.example.in,Karan Bose,Founder,Announced expansion,No,Referral,9000061723
+G14,Green Retail,Retail,Mumbai,25,www.greenretail.example.in,Imran Menon,Founder,No recent news,Unknown,Directory,9000091492
+G15,Delta Credit,Finance,Surat,900,www.deltacredit.example.in,Vikram Pillai,Sales Head,Crossed 100 employees,Yes,Directory,9000087755
+G16,Zen Logistics,Logistics,Kolkata,35,www.zenlogistics.example.in,Imran Chopra,Accounts Head,Announced expansion,Yes,Referral,9000040004
+G17,Bright Developers,Real Estate,Hyderabad,8,www.brightdevelopers.example.in,Pooja Sharma,Sales Head,Hiring HR executive,No,Referral,9000044189
+G18,Prime Academy,Education,Lucknow,35,www.primeacademy.example.in,Pooja Kulkarni,General Manager,Hiring accountant,No,Website,9000077271
+G19,Indus Traders,Retail,Pune,12,www.industraders.example.in,Gurpreet Joshi,Operations Head,No recent news,Unknown,LinkedIn,9000053055
+G20,Metro Components,Manufacturing,Gurugram,8,www.metrocomponents.example.in,Nisha Chopra,HR Manager,Changed owner/CEO,Unknown,Website,9000007068
+G21,Surya Resorts,Hospitality,Chennai,12,www.suryaresorts.example.in,Meera Sharma,Owner,Announced expansion,Unknown,Directory,9000031648
+G22,Sun Logistics,Logistics,Pune,190,www.sunlogistics.example.in,Divya Pillai,Operations Head,No recent news,Unknown,Event,9000033583
+G23,Vista Technologies,IT Services,Gurugram,900,www.vistatechnologies.example.in,Anjali Kulkarni,Director,Hiring accountant,No,Website,9000027456
+G24,Swift Institute,Education,Pune,48,www.swiftinstitute.example.in,Gurpreet Chopra,HR Manager,Hiring HR executive,No,LinkedIn,9000089986
+G25,Alpha Beverages,FMCG,Kochi,8,www.alphabeverages.example.in,Farah Kulkarni,Founder,Crossed 100 employees,Yes,Event,9000048510
+G26,Cedar Systems,IT Services,Surat,8,www.cedarsystems.example.in,Sneha Kulkarni,Accounts Head,Changed owner/CEO,Yes,Event,9000039419
+G27,Pearl Cargo,Logistics,Surat,85,www.pearlcargo.example.in,Farah Das,HR Manager,Announced expansion,Unknown,Referral,9000093305
+G28,Ganga Movers,Logistics,Kochi,120,www.gangamovers.example.in,Gurpreet Nair,Founder,No recent news,Yes,Directory,9000087731
+G29,Prime Realty,Real Estate,Bengaluru,18,www.primerealty.example.in,Isha Sharma,Admissions Head,Hiring accountant,Unknown,Directory,9000081711
+G30,Bright Cargo,Logistics,Kochi,12,www.brightcargo.example.in,Anjali Joshi,Director,Complaint about payroll delay on public review,No,Referral,9000029745
+G31,Maple Realty,Real Estate,Mumbai,350,www.maplerealty.example.in,Karan Iyer,General Manager,No recent news,Yes,Event,9000094576
+G32,Indus Systems,IT Services,Kochi,350,www.indussystems.example.in,Anjali Singh,Director,Hiring HR executive,Yes,Website,9000094904
+G33,Maple Hospital,Healthcare,Lucknow,48,www.maplehospital.example.in,Imran Nair,IT Manager,Opened new branch,No,LinkedIn,9000084845
+G34,Nova Learning,Education,Lucknow,190,www.novalearning.example.in,Imran Bose,Founder,No recent news,Yes,LinkedIn,9000018862
+G35,Cedar Hospital,Healthcare,Lucknow,48,www.cedarhospital.example.in,Deepak Shah,Director,Crossed 100 employees,Unknown,Event,9000084986
+G36,Zen Consumer,FMCG,Mumbai,85,www.zenconsumer.example.in,Lakshmi Rao,Operations Head,Hiring accountant,No,Event,9000048222
+G37,Urban Stores,Retail,Surat,240,www.urbanstores.example.in,Suresh Bose,Admissions Head,Hiring HR executive,Unknown,Referral,9000038200
+G38,Zen Stores,Retail,Mumbai,190,www.zenstores.example.in,Isha Iyer,HR Manager,Changed owner/CEO,Yes,Website,9000086867
+G39,Pearl Homes,Real Estate,Gurugram,500,www.pearlhomes.example.in,Tarun Singh,IT Manager,Announced expansion,Yes,Directory,9000051121
+G40,Green Kitchens,Hospitality,Kolkata,150,www.greenkitchens.example.in,Sanjay Das,Owner,Opened new branch,No,Event,9000078989
+G41,Prime Consumer,FMCG,Jaipur,60,www.primeconsumer.example.in,Manish Chopra,Operations Head,No recent news,Yes,Directory,9000033912
+G42,Cedar Beverages,FMCG,Bengaluru,8,www.cedarbeverages.example.in,Tarun Sharma,Operations Head,Complaint about payroll delay on public review,Unknown,Directory,9000067706
+G43,Cedar Hotels,Hospitality,Indore,48,www.cedarhotels.example.in,Vikram Sharma,General Manager,Raised funding,No,Referral,9000019304
+G44,Urban Homes,Real Estate,Indore,48,www.urbanhomes.example.in,Lakshmi Chopra,IT Manager,No recent news,Yes,Referral,9000057941
+G45,Kiran Hotels,Hospitality,Delhi,8,www.kiranhotels.example.in,Arjun Joshi,Sales Head,Crossed 100 employees,Yes,Directory,9000043792
+G46,Apex Movers,Logistics,Surat,60,www.apexmovers.example.in,Aarav Menon,Admissions Head,Crossed 100 employees,No,Event,9000056245
+G47,Lotus Kitchens,Hospitality,Lucknow,190,www.lotuskitchens.example.in,Harish Kapoor,Accounts Head,Raised funding,No,Referral,9000003992
+G48,Royal Foods,FMCG,Kochi,18,www.royalfoods.example.in,Pooja Verma,Accounts Head,Raised funding,Yes,LinkedIn,9000002943
+G49,Maple Retail,Retail,Surat,190,www.mapleretail.example.in,Ananya Iyer,Accounts Head,Hiring accountant,Yes,Event,9000034642
+G50,Swift Learning,Education,Mumbai,350,www.swiftlearning.example.in,Sneha Bose,Founder,Complaint about payroll delay on public review,No,Directory,9000066645

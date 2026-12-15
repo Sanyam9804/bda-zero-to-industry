@@ -1,0 +1,94 @@
+id: 7.01
+extra: **Worked example – one lead's journey through a CRM.**
+Day 1, 10:05: a web form creates a lead (Source: Website, Status: New) and assigns it to a BDA. Day 1, 10:12: the BDA reads the form, calls, logs "Spoke to owner; uses Excel; wants reminders" and sets a task to send a demo link. Day 1, 11:00: lead status changes to Qualified after BANT questions; the lead is converted to a contact, an account and a deal (Stage: Qualified, Amount ₹60,000, Close date 31 Dec). Day 3: demo done, stage moves to Demo Done. Day 6: proposal sent, stage Proposal Sent. Day 12: won, with a reason and a hand-over note to onboarding.
+**Why every step is recorded:** a colleague can take over without asking the customer to repeat anything, and a manager can see exactly where deals are stuck.
+**Before you adopt any CRM, define:** stages and exit rules, mandatory fields, naming rules, lead sources, owners and who may edit what. Ten minutes of agreement saves hours of cleaning later.
+**Free-tier caution:** features, limits and availability change; check the vendor's current plan page and never enter real customer data into a practice account.
+====
+id: 7.02
+extra: **Worked example – importing crm_leads_50.csv step by step.**
+1. Open the CSV and check headers: First Name, Last Name, Email, Phone Number, Job Title, Company Name, City, Industry, Lead Source, Lead Status, Priority, Expected Deal Value, Next Follow-up.
+2. In the CRM choose Import, upload the file and map each column to its matching field; map Lead Status to the status property and Expected Deal Value to the amount.
+3. Pick the duplicate rule (email as unique key) and run a 5-row test import first.
+4. Run the full import and check the count: it must be exactly 50 records.
+5. Verify against datasets/ANSWER_KEY.md: counts by status, total expected value and open pipeline value.
+6. Save views: New leads, My leads due today, Qualified leads.
+**Qualifying in the CRM:** add BANT fields or notes; change status only when exit rules are met; set a follow-up task before saving.
+**Common import errors:** dates read as text, phone numbers losing leading characters, picklist values that do not match existing options (create them first), duplicates created because the unique key was not set.
+====
+id: 7.03
+extra: **Worked example – the Apex Components account.**
+Account: Apex Components, Pune, manufacturing, 120 employees, owner: Neha.
+| Contact | Role | Influence | Notes |
+|---|---|---|---|
+| HR Manager | Champion | High day-to-day | wants fewer payroll errors |
+| Finance Head | Decision-maker | Budget approval | cares about compliance reports |
+| Operations Head | Influencer | Medium | shift attendance |
+| IT Admin | Technical | Gate on integration | asks about biometric export |
+Each contact has a preferred channel and consent status. The deal is linked to the account and to the HR Manager as primary contact, with the Finance Head added as an associated contact.
+**Hygiene tasks:** verify titles every quarter; mark contacts who leave as inactive and add their replacement; merge duplicates keeping the record with the most history.
+**Privacy:** store business contact details needed for the relationship; do not store sensitive personal data; honour deletion or opt-out requests through the company process.
+====
+id: 7.04
+extra: **Worked example – pipeline numbers from crm_deals_60.csv.**
+Stage counts: Qualified 9, Demo Done 14, Proposal Sent 14, Negotiation 10, Won 7, Lost 6. Open pipeline value ₹10,031,000; weighted forecast ₹4,848,800 using the stage probabilities Qualified 25%, Demo Done 40%, Proposal Sent 55%, Negotiation 75%.
+**Stage exit rules (example):** Qualified: need and authority confirmed. Demo Done: demo delivered and next step agreed. Proposal Sent: proposal delivered with price and validity. Negotiation: decision-maker engaged and terms under discussion. Won: signed or paid. Lost: reason recorded.
+**Weekly review prompts:** which deals have no future task? which have not changed stage in 30 days? which expected close dates have passed? what is the coverage versus target?
+**Naming convention:** "Company – Product – Size" so deals are searchable and reports readable.
+====
+id: 7.05
+extra: **Worked example – a daily CRM routine (30 minutes).**
+Morning (10 minutes): open "My tasks due today" and "Overdue tasks", clear the oldest high-value items first, and check new leads assigned overnight. During the day: after every call log outcome, notes and the next task with a date. Evening (10 minutes): review tomorrow's tasks, add missing next steps to open deals, and send the daily report.
+**Task naming that works:** "Call Rao – confirm demo attendees – Thu 11:00", "Send proposal – Greenleaf – by Wed". Names state the action, the person and the time.
+**Sequences:** create a three-step post-demo sequence (recap email, resource, call task) that stops automatically when the contact replies, and exclude anyone marked do-not-contact.
+**Metrics to watch:** tasks completed on time, overdue count, activities per open deal, response time to new leads.
+====
+id: 7.06
+extra: **Worked example – reading history before a call (2-minute routine).**
+Open the contact's timeline and note: last interaction date, what was promised, objections raised, who else is involved, open deal stage and amount, and any complaints. Then write a one-line call goal ("Confirm Finance Head will join Thursday's demo").
+**Good note examples:** "03-Dec 10:20 – Spoke to Mr Rao (owner). 120 students, tracks fees in Excel, misses ~10 follow-ups a month. Interested; demo Thu 4 pm; budget about ₹2k/month. Next: send invite and WhatsApp reminder (consented)."
+**Bad note examples:** "Called." "Not interested." "Nice person." They are vague, undated or opinion-based and help no one.
+**Hand-over note template:** customer goals; stakeholders; promises made; open issues; dates; risks; recommended next step.
+====
+id: 7.07
+extra: **Worked example – building the four core reports.**
+1) Leads by source: object Leads, group by Lead Source, count records; check against the key (for the 50-lead file the status counts are in ANSWER_KEY.md).
+2) Deals by stage: object Deals, group by Stage, sum Amount; compare with the stage counts and open pipeline value.
+3) Won versus lost: filter closed deals, group by status, compute win rate = won ÷ (won + lost); in the practice deals 7 ÷ (7 + 6) is about 54 percent.
+4) Overdue tasks: object Tasks, filter due date before today and status not completed, group by owner.
+**Dashboard layout:** top row counts, middle row stage chart and source chart, bottom row overdue tasks list.
+**Quality checks:** compare each report with a spreadsheet pivot of the same data; mismatches point to filters, duplicates or missing fields.
+====
+id: 7.08
+extra: **Worked example – a 15-minute weekly cleanup.**
+Minute 0-3: run "possible duplicates" and merge obvious ones. Minute 3-6: open "Deals with no next step" and add tasks. Minute 6-9: open "Leads with no owner or source" and fix. Minute 9-12: close stale deals older than your policy with a lost reason. Minute 12-15: spot-check five records for correct phone and email formats and consent flags.
+**Data-quality scorecard (percent complete):** owner set, source set, next step set, valid email, valid phone, lost reason on closed-lost. Aim to raise each percentage monthly.
+**Governance:** one owner for CRM rules, a short guide for new joiners, and change notes when fields or stages change.
+**Privacy reminder:** delete or anonymise data when policy or a valid request requires it.
+====
+id: 7.09
+extra: **Worked example – the HubSpot-style workflow with the 50-lead file.**
+Import contacts with the mapping above; companies are created or matched by company name or domain. Create a pipeline "Sales" with stages that match your exit rules. For qualified and later-stage leads create deals with the Expected Deal Value as amount. Add tasks from the Next Follow-up column. Log three practice calls with notes. Build two dashboards: deals by stage, and tasks by owner and due date.
+**Documentation:** save screenshots of the import mapping, the pipeline and each report with one-line captions. These double as portfolio evidence.
+**Free resources:** the vendor's free academy courses on CRM and sales (check current availability).
+**Limits:** free plans restrict features such as automation and reporting; do not assume any feature without checking the plan.
+====
+id: 7.10
+extra: **Worked example – lead conversion in a Zoho-style CRM.**
+Before conversion check: the lead has company, contact details, source, owner, qualification notes and no duplicate. Convert: the system creates a contact, an account and (optionally) a deal; map the deal amount and stage; link the earlier activities. After conversion: add the next task and move the deal to the correct stage.
+**Customisation rule of thumb:** add a field only if a report or decision needs it; every extra field slows data entry.
+**Blueprint or process enforcement (if available):** use it to prevent stage skipping, but test with real users so it does not block legitimate work.
+**Availability:** editions, limits and names change; check the vendor's current plans.
+====
+id: 7.11
+extra: **Worked example – a two-week Trailhead plan.**
+Week 1: Salesforce basics and data model (leads, accounts, contacts, opportunities), list views and a simple report; 45 minutes a day. Week 2: Sales Cloud basics, lead conversion, opportunity stages and a dashboard; practise in the Developer Org with 20 fictional records.
+**Mapping table:** Lead → Lead; Contact → Contact; Company → Account; Deal → Opportunity; Task → Task; Pipeline board → Opportunity stage path.
+**Permissions in plain words:** a profile or permission set controls who can see or edit which objects and fields; wrong settings can hide needed data or expose private data.
+**When to choose it:** large teams with complex processes and admin resources; a five-person team may prefer a lighter tool.
+====
+id: 7.12
+extra: **Worked example – a two-day plan for Project 6.**
+Day 1 morning: choose a free CRM and configure stages, required fields and users. Day 1 afternoon: import the 50 leads, verify counts and fix mapping. Day 2 morning: qualify ten leads with BANT notes, create deals for qualified and later-stage leads and move eight through stages, then create tasks. Day 2 afternoon: build four reports, run the hygiene audit and write the one-page summary.
+**Submission checklist:** screenshots of import result (50 records), pipeline board, task view, four reports and the audit; a summary with three insights, two risks and two actions; a note on any difference from the answer key and why.
+**Evaluation (100):** import accuracy 15, pipeline design 15, qualification notes 15, deals and stages 15, follow-ups 15, reports 15, hygiene and summary 10.

@@ -1,0 +1,41 @@
+Customer ID,Company,Industry,City,Plan,Monthly Fee,Start Date,Renewal Date,Owner,Phone,Active
+C001,Metro Logistics,Logistics,Pune,Standard,4999,2025-10-20,2026-10-20,Priya Nair,9000080776,Yes
+C002,Delta Realty,Real Estate,Ahmedabad,Premium,9999,2025-05-16,2026-05-16,Sneha Iyer,9000041960,Yes
+C003,Apex Technologies,IT Services,Mumbai,Standard,4999,2025-08-09,2026-08-09,Sneha Iyer,9000065388,Yes
+C004,Kiran Capital,Finance,Surat,Basic,1999,2025-06-09,2026-06-09,Rohan Das,9000041377,Yes
+C005,Urban Hotels,Hospitality,Chandigarh,Premium,9999,2026-07-02,2027-07-02,Priya Nair,9000051994,Yes
+C006,Vista Care,Healthcare,Mumbai,Premium,9999,2025-11-23,2026-11-23,Karan Singh,9000023578,Yes
+C007,Ganga Diagnostics,Healthcare,Lucknow,Basic,1999,2025-08-23,2026-08-23,Priya Nair,9000050223,Yes
+C008,Zen Movers,Logistics,Pune,Basic,1999,2025-07-12,2026-07-12,Neha Rao,9000089102,No
+C009,Kiran Realty,Real Estate,Gurugram,Basic,1999,2025-04-26,2026-04-26,Neha Rao,9000087797,Yes
+C010,Nimbus Developers,Real Estate,Chandigarh,Basic,1999,2026-02-13,2027-02-13,Neha Rao,9000097543,Yes
+C011,Green Learning,Education,Ahmedabad,Premium,9999,2026-02-02,2027-02-02,Rohan Das,9000060653,Yes
+C012,Alpha Estates,Real Estate,Bengaluru,Premium,9999,2025-12-22,2026-12-22,Karan Singh,9000064486,Yes
+C013,Ganga Developers,Real Estate,Indore,Standard,4999,2026-04-04,2027-04-04,Rohan Das,9000075519,Yes
+C014,Ganga Movers,Logistics,Ahmedabad,Standard,4999,2025-12-01,2026-12-01,Rohan Das,9000075720,No
+C015,Prime Clinic,Healthcare,Chandigarh,Standard,4999,2025-01-17,2026-01-17,Neha Rao,9000047972,Yes
+C016,Green Retail,Retail,Lucknow,Premium,9999,2025-09-08,2026-09-08,Arjun Mehta,9000067865,Yes
+C017,Delta Freight,Logistics,Chandigarh,Standard,4999,2025-01-14,2026-01-14,Neha Rao,9000087111,Yes
+C018,Vista Hospitality,Hospitality,Kochi,Standard,4999,2025-09-09,2026-09-09,Sneha Iyer,9000044046,Yes
+C019,Kiran Beverages,FMCG,Chennai,Standard,4999,2025-09-12,2026-09-12,Sneha Iyer,9000053789,Yes
+C020,Zen Coaching,Education,Mumbai,Standard,4999,2025-08-19,2026-08-19,Sneha Iyer,9000014216,Yes
+C021,Zen Academy,Education,Bengaluru,Premium,9999,2026-06-01,2027-06-01,Karan Singh,9000031424,Yes
+C022,Zen Hospitality,Hospitality,Kolkata,Standard,4999,2025-07-13,2026-07-13,Rohan Das,9000070492,Yes
+C023,Lotus Advisors,Finance,Kochi,Standard,4999,2025-02-01,2026-02-01,Arjun Mehta,9000068804,Yes
+C024,Royal Traders,Retail,Delhi,Basic,1999,2025-09-07,2026-09-07,Sneha Iyer,9000070584,Yes
+C025,Zen Systems,IT Services,Ahmedabad,Premium,9999,2025-10-11,2026-10-11,Neha Rao,9000053071,Yes
+C026,Alpha Movers,Logistics,Mumbai,Premium,9999,2026-03-10,2027-03-10,Priya Nair,9000031576,Yes
+C027,Lotus Credit,Finance,Chandigarh,Premium,9999,2025-10-19,2026-10-19,Sneha Iyer,9000028789,Yes
+C028,Swift Freight,Logistics,Ahmedabad,Premium,9999,2026-07-20,2027-07-20,Neha Rao,9000014732,Yes
+C029,Bright Clinic,Healthcare,Jaipur,Premium,9999,2026-01-05,2027-01-05,Rohan Das,9000083949,Yes
+C030,Vista Freight,Logistics,Kolkata,Basic,1999,2025-05-01,2026-05-01,Sneha Iyer,9000030754,Yes
+C031,Orbit Logistics,Logistics,Hyderabad,Basic,1999,2026-05-28,2027-05-28,Neha Rao,9000048468,No
+C032,Surya Movers,Logistics,Delhi,Basic,1999,2026-06-21,2027-06-21,Karan Singh,9000080424,Yes
+C033,Apex Freight,Logistics,Bengaluru,Basic,1999,2025-05-04,2026-05-04,Priya Nair,9000030618,Yes
+C034,Bright Capital,Finance,Pune,Premium,9999,2025-03-13,2026-03-13,Arjun Mehta,9000021707,Yes
+C035,Urban Mart,Retail,Gurugram,Basic,1999,2025-10-07,2026-10-07,Rohan Das,9000023080,Yes
+C036,Prime Hotels,Hospitality,Lucknow,Basic,1999,2026-05-13,2027-05-13,Sneha Iyer,9000060190,No
+C037,Pearl Systems,IT Services,Pune,Basic,1999,2025-02-02,2026-02-02,Rohan Das,9000031193,Yes
+C038,Maple Fabricators,Manufacturing,Ahmedabad,Premium,9999,2025-04-28,2026-04-28,Karan Singh,9000061834,Yes
+C039,Blue Beverages,FMCG,Indore,Standard,4999,2025-03-28,2026-03-28,Rohan Das,9000022228,Yes
+C040,Orbit Homes,Real Estate,Chennai,Basic,1999,2026-06-26,2027-06-26,Karan Singh,9000093373,Yes

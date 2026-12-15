@@ -1,0 +1,201 @@
+Lead ID,Lead Name,Company,Designation,City,Industry,Phone,Email,Source,Status,Priority,Last Contact,Next Follow-up,Expected Value
+L001,Sanjay Menon,Surya Technologies,HR Manager,Mumbai,IT Services,9000044954,sanjay.menon@suryatechnologies.example.com,Referral,Proposal Sent,High,2026-11-25,2026-11-27,238500
+L002,Meera Verma,Zen Homes,Sales Head,Hyderabad,Real Estate,9000012073,meera.verma@zenhomes.example.com,Referral,New,High,,2026-12-03,172000
+L003,Swati Chopra,Orbit Components,HR Manager,Bengaluru,Manufacturing,9000009597,swati.chopra@orbitcomponents.example.com,Cold Call,New,Low,,2026-12-02,62000
+L004,Neha Rao,Cedar Clinic,IT Manager,Surat,Healthcare,9000004057,neha.rao@cedarclinic.example.com,Event,Qualified,Medium,2026-11-12,2026-11-24,88000
+L005,Imran Gupta,Urban Realty,HR Manager,Bengaluru,Real Estate,9000062678,imran.gupta@urbanrealty.example.com,Cold Call,New,Medium,,2026-12-03,78000
+L006,Priya Reddy,Kiran Diagnostics,Sales Head,Delhi,Healthcare,9000004692,priya.reddy@kirandiagnostics.example.com,Referral,Qualified,High,2026-11-20,2026-11-27,163000
+L007,Deepak Das,Orbit Homes,Director,Hyderabad,Real Estate,9000089639,deepak.das@orbithomes.example.com,Cold Call,Won,Medium,2026-10-19,,92500
+L008,Ritu Patel,Zen Resorts,Operations Head,Kochi,Hospitality,9000013196,ritu.patel@zenresorts.example.com,Directory,Contacted,Low,2026-10-18,2026-10-23,48500
+L009,Tarun Kapoor,Orbit Kitchens,General Manager,Jaipur,Hospitality,9000038036,tarun.kapoor@orbitkitchens.example.com,Website,Won,Low,2026-11-16,,29000
+L010,Rahul Das,Nimbus Systems,Accounts Head,Kochi,IT Services,9000058082,rahul.das@nimbussystems.example.com,Ads,New,High,,2026-12-02,196500
+L011,Tarun Mehta,Lotus Learning,Founder,Bengaluru,Education,9000078844,tarun.mehta@lotuslearning.example.com,Directory,Lost,Low,2026-11-03,,60000
+L012,Harish Menon,Metro Advisors,Accounts Head,Indore,Finance,9000021252,harish.menon@metroadvisors.example.com,Website,Won,High,2026-10-23,,155500
+L013,Harish Gupta,Zen Logistics,Operations Head,Indore,Logistics,9000055007,harish.gupta@zenlogistics.example.com,LinkedIn,Demo Done,Medium,2026-11-22,2026-11-26,141000
+L014,Arjun Pillai,Swift Industries,HR Manager,Pune,Manufacturing,9000011095,arjun.pillai@swiftindustries.example.com,Event,Qualified,High,2026-10-27,2026-11-04,190000
+L015,Harish Khan,Pearl Naturals,HR Manager,Pune,FMCG,9000036735,harish.khan@pearlnaturals.example.com,LinkedIn,Contacted,Medium,2026-11-24,2026-12-05,94000
+L016,Harish Kulkarni,Royal Resorts,General Manager,Mumbai,Hospitality,9000028428,harish.kulkarni@royalresorts.example.com,LinkedIn,Contacted,Medium,2026-10-25,2026-11-02,76000
+L017,Suresh Kapoor,Urban Technologies,Director,Ahmedabad,IT Services,9000061390,suresh.kapoor@urbantechnologies.example.com,Directory,Won,High,2026-12-01,,177000
+L018,Amit Iyer,Vista Academy,Accounts Head,Jaipur,Education,9000032485,amit.iyer@vistaacademy.example.com,Website,Qualified,Medium,2026-11-06,2026-11-17,86500
+L019,Gurpreet Das,Lotus Polymers,Operations Head,Mumbai,Manufacturing,9000076046,gurpreet.das@lotuspolymers.example.com,Referral,Qualified,Medium,2026-10-18,2026-10-31,133500
+L020,Aarav Chopra,Sun Industries,Operations Head,Surat,Manufacturing,9000014356,aarav.chopra@sunindustries.example.com,Event,Contacted,Medium,2026-11-04,2026-11-12,70500
+L021,Suresh Sharma,Bright Estates,General Manager,Ahmedabad,Real Estate,9000048232,suresh.sharma@brightestates.example.com,Website,Demo Done,Medium,2026-10-25,2026-10-29,77500
+L022,Deepak Nair,Delta Hospital,HR Manager,Kochi,Healthcare,9000081424,deepak.nair@deltahospital.example.com,Cold Call,New,Low,,2026-12-02,36000
+L023,Isha Pillai,Surya Resorts,IT Manager,Kochi,Hospitality,9000001603,isha.pillai@suryaresorts.example.com,Ads,Contacted,Medium,2026-11-23,2026-11-27,137000
+L024,Priya Mehta,Surya Cargo,IT Manager,Chandigarh,Logistics,9000047384,priya.mehta@suryacargo.example.com,Referral,Demo Done,Medium,2026-11-10,2026-11-14,92000
+L025,Ritu Kulkarni,Swift Resorts,IT Manager,Jaipur,Hospitality,9000076558,ritu.kulkarni@swiftresorts.example.com,LinkedIn,Qualified,Medium,2026-10-27,2026-10-31,93500
+L026,Aarav Pillai,Ganga Coaching,Sales Head,Surat,Education,9000039188,aarav.pillai@gangacoaching.example.com,Directory,Demo Done,Medium,2026-10-28,2026-11-04,84000
+L027,Swati Pillai,Pearl Beverages,IT Manager,Gurugram,FMCG,9000072010,swati.pillai@pearlbeverages.example.com,Cold Call,Contacted,High,2026-10-17,2026-10-30,151000
+L028,Sneha Khan,Maple Homes,Accounts Head,Pune,Real Estate,9000048535,sneha.khan@maplehomes.example.com,Ads,Qualified,High,2026-11-17,2026-11-27,195500
+L029,Rahul Singh,Urban Digital,Admissions Head,Hyderabad,IT Services,9000099691,rahul.singh@urbandigital.example.com,Event,Lost,High,2026-11-22,,232500
+L030,Swati Chopra,Cedar Fabricators,Operations Head,Kolkata,Manufacturing,9000066326,swati.chopra@cedarfabricators.example.com,Website,Proposal Sent,High,2026-10-24,2026-11-01,249000
+L031,Imran Sharma,Swift Polymers,Operations Head,Bengaluru,Manufacturing,9000020896,imran.sharma@swiftpolymers.example.com,Cold Call,New,High,,2026-12-02,238500
+L032,Deepak Sharma,Royal Developers,Director,Kochi,Real Estate,9000002118,deepak.sharma@royaldevelopers.example.com,Referral,Proposal Sent,High,2026-11-06,2026-11-14,166500
+L033,Rahul Kapoor,Sun Finserv,Sales Head,Kolkata,Finance,9000062050,rahul.kapoor@sunfinserv.example.com,LinkedIn,Won,High,2026-10-20,,223000
+L034,Imran Sharma,Bright Fabricators,General Manager,Kochi,Manufacturing,9000090661,imran.sharma@brightfabricators.example.com,Website,Demo Done,High,2026-10-19,2026-10-27,152000
+L035,Anjali Kulkarni,Prime Polymers,IT Manager,Jaipur,Manufacturing,9000063666,anjali.kulkarni@primepolymers.example.com,Directory,Qualified,Medium,2026-10-31,2026-11-06,136000
+L036,Swati Gupta,Nova Care,Operations Head,Chennai,Healthcare,9000083637,swati.gupta@novacare.example.com,Event,New,High,,2026-12-04,158000
+L037,Karan Menon,Nova Naturals,Operations Head,Bengaluru,FMCG,9000030790,karan.menon@novanaturals.example.com,Cold Call,Negotiation,Medium,2026-11-15,2026-11-28,116000
+L038,Harish Gupta,Swift Diagnostics,Director,Kochi,Healthcare,9000096269,harish.gupta@swiftdiagnostics.example.com,Event,Contacted,Medium,2026-11-24,2026-12-01,132500
+L039,Neha Verma,Metro Systems,Operations Head,Bengaluru,IT Services,9000098616,neha.verma@metrosystems.example.com,Event,Won,Medium,2026-11-29,,89000
+L040,Gurpreet Iyer,Green Logistics,Owner,Kolkata,Logistics,9000070580,gurpreet.iyer@greenlogistics.example.com,Website,Qualified,High,2026-11-13,2026-11-16,182500
+L041,Nisha Rao,Nimbus Institute,General Manager,Mumbai,Education,9000061811,nisha.rao@nimbusinstitute.example.com,Ads,Lost,Low,2026-11-05,,35000
+L042,Gurpreet Nair,Cedar Cargo,Founder,Bengaluru,Logistics,9000073039,gurpreet.nair@cedarcargo.example.com,Website,Contacted,Medium,2026-11-23,2026-11-30,130000
+L043,Ritu Kulkarni,Swift Naturals,Accounts Head,Pune,FMCG,9000048116,ritu.kulkarni@swiftnaturals.example.com,Event,New,Medium,,2026-12-02,139000
+L044,Suresh Kulkarni,Pearl Digital,Founder,Bengaluru,IT Services,9000058948,suresh.kulkarni@pearldigital.example.com,LinkedIn,New,Medium,,2026-12-02,73500
+L045,Aarav Khan,Nova Digital,Director,Ahmedabad,IT Services,9000044784,aarav.khan@novadigital.example.com,Event,Demo Done,High,2026-10-17,2026-10-27,180500
+L046,Tarun Joshi,Lotus Beverages,IT Manager,Delhi,FMCG,9000099406,tarun.joshi@lotusbeverages.example.com,Cold Call,New,Low,,2026-12-04,46500
+L047,Karan Iyer,Alpha Systems,Founder,Surat,IT Services,9000010146,karan.iyer@alphasystems.example.com,Event,New,Medium,,2026-12-02,143000
+L048,Divya Iyer,Kiran Developers,Owner,Lucknow,Real Estate,9000094234,divya.iyer@kirandevelopers.example.com,Cold Call,Contacted,High,2026-11-15,2026-11-18,152500
+L049,Kavita Verma,Indus Industries,Sales Head,Delhi,Manufacturing,9000089351,kavita.verma@indusindustries.example.com,Cold Call,Demo Done,High,2026-11-06,2026-11-09,174000
+L050,Vikram Chopra,Vista Learning,Operations Head,Chandigarh,Education,9000085287,vikram.chopra@vistalearning.example.com,Ads,Won,Low,2026-11-03,,69500
+L051,Nisha Das,Lotus Finserv,HR Manager,Delhi,Finance,9000007480,nisha.das@lotusfinserv.example.com,Ads,Proposal Sent,Medium,2026-11-22,2026-11-28,125000
+L052,Ritu Bose,Metro Diagnostics,Accounts Head,Kolkata,Healthcare,9000011448,ritu.bose@metrodiagnostics.example.com,LinkedIn,New,Medium,,2026-12-03,120000
+L053,Neha Kapoor,Indus Retail,Admissions Head,Pune,Retail,9000091685,neha.kapoor@indusretail.example.com,Directory,Qualified,Medium,2026-10-27,2026-11-05,78500
+L054,Karan Verma,Nova Realty,Operations Head,Delhi,Real Estate,9000089925,karan.verma@novarealty.example.com,Cold Call,Won,High,2026-11-25,,167500
+L055,Rohan Menon,Vista Resorts,Owner,Indore,Hospitality,9000018962,rohan.menon@vistaresorts.example.com,Cold Call,Negotiation,Low,2026-11-15,2026-11-18,41000
+L056,Sneha Rao,Prime Credit,Accounts Head,Pune,Finance,9000041416,sneha.rao@primecredit.example.com,Cold Call,New,High,,2026-12-03,170500
+L057,Anjali Menon,Royal Logistics,Founder,Kochi,Logistics,9000072835,anjali.menon@royallogistics.example.com,Event,Proposal Sent,Medium,2026-10-17,2026-10-27,122000
+L058,Sanjay Joshi,Prime Resorts,Accounts Head,Kolkata,Hospitality,9000099951,sanjay.joshi@primeresorts.example.com,Directory,Contacted,Medium,2026-10-25,2026-10-30,84000
+L059,Gurpreet Sharma,Nova Hotels,Director,Gurugram,Hospitality,9000042998,gurpreet.sharma@novahotels.example.com,Website,Won,Medium,2026-11-21,,115500
+L060,Harish Sharma,Bright Consumer,Accounts Head,Chandigarh,FMCG,9000097037,harish.sharma@brightconsumer.example.com,Cold Call,Qualified,High,2026-10-23,2026-11-05,159500
+L061,Divya Das,Green Finserv,IT Manager,Gurugram,Finance,9000006008,divya.das@greenfinserv.example.com,Website,Qualified,Medium,2026-10-27,2026-11-08,117000
+L062,Sneha Pillai,Cedar Naturals,General Manager,Indore,FMCG,9000023935,sneha.pillai@cedarnaturals.example.com,Website,New,Low,,2026-12-03,46000
+L063,Nisha Bose,Apex Learning,General Manager,Lucknow,Education,9000088319,nisha.bose@apexlearning.example.com,Ads,Proposal Sent,Low,2026-11-03,2026-11-17,48500
+L064,Lakshmi Shah,Vista Consumer,Owner,Kolkata,FMCG,9000006170,lakshmi.shah@vistaconsumer.example.com,Ads,Contacted,Low,2026-11-24,2026-11-27,45000
+L065,Nisha Kapoor,Indus Institute,Director,Chandigarh,Education,9000045674,nisha.kapoor@indusinstitute.example.com,Referral,New,Medium,,2026-12-04,105000
+L066,Aarav Rao,Bright Cargo,Owner,Jaipur,Logistics,9000013393,aarav.rao@brightcargo.example.com,LinkedIn,Qualified,Medium,2026-11-08,2026-11-12,72000
+L067,Aarav Menon,Nova Consumer,Accounts Head,Pune,FMCG,9000099836,aarav.menon@novaconsumer.example.com,Event,Qualified,Medium,2026-11-17,2026-11-21,142000
+L068,Aarav Reddy,Blue Hospital,IT Manager,Delhi,Healthcare,9000072928,aarav.reddy@bluehospital.example.com,LinkedIn,Contacted,High,2026-12-01,2026-12-14,176500
+L069,Neha Rao,Swift Consumer,General Manager,Hyderabad,FMCG,9000074629,neha.rao@swiftconsumer.example.com,Cold Call,Qualified,Medium,2026-11-25,2026-12-03,93000
+L070,Tarun Rao,Urban Resorts,Director,Delhi,Hospitality,9000005727,tarun.rao@urbanresorts.example.com,Website,New,Low,,2026-12-02,67500
+L071,Rahul Mehta,Cedar Industries,Admissions Head,Mumbai,Manufacturing,9000045877,rahul.mehta@cedarindustries.example.com,Website,Contacted,High,2026-11-08,2026-11-20,266500
+L072,Lakshmi Joshi,Apex Academy,Operations Head,Ahmedabad,Education,9000010240,lakshmi.joshi@apexacademy.example.com,LinkedIn,Contacted,Low,2026-11-14,2026-11-20,56000
+L073,Swati Reddy,Bright Polymers,Accounts Head,Chennai,Manufacturing,9000032344,swati.reddy@brightpolymers.example.com,Ads,Won,Medium,2026-11-18,,81500
+L074,Karan Rao,Urban Polymers,Director,Chennai,Manufacturing,9000073288,karan.rao@urbanpolymers.example.com,Ads,Contacted,Medium,2026-10-24,2026-10-26,126500
+L075,Lakshmi Shah,Green Coaching,Operations Head,Bengaluru,Education,9000009415,lakshmi.shah@greencoaching.example.com,Website,Qualified,Medium,2026-11-18,2026-12-02,98000
+L076,Ananya Kapoor,Surya Hospitality,Owner,Mumbai,Hospitality,9000018545,ananya.kapoor@suryahospitality.example.com,Cold Call,Qualified,Low,2026-12-01,2026-12-03,49500
+L077,Aarav Bose,Nimbus Cargo,General Manager,Jaipur,Logistics,9000097854,aarav.bose@nimbuscargo.example.com,Event,New,Medium,,2026-12-02,146500
+L078,Aarav Bose,Bright Hospitality,Sales Head,Chennai,Hospitality,9000094722,aarav.bose@brighthospitality.example.com,Directory,Contacted,Medium,2026-10-20,2026-10-27,82500
+L079,Pooja Kapoor,Surya Kitchens,Operations Head,Surat,Hospitality,9000060173,pooja.kapoor@suryakitchens.example.com,Referral,Qualified,Low,2026-11-10,2026-11-15,57500
+L080,Arjun Shah,Lotus Realty,Accounts Head,Surat,Real Estate,9000001085,arjun.shah@lotusrealty.example.com,Directory,Negotiation,High,2026-10-25,2026-11-07,175500
+L081,Isha Kapoor,Blue Technologies,Director,Chandigarh,IT Services,9000034621,isha.kapoor@bluetechnologies.example.com,Website,Demo Done,High,2026-10-19,2026-10-27,204500
+L082,Vikram Kulkarni,Surya Digital,General Manager,Pune,IT Services,9000020389,vikram.kulkarni@suryadigital.example.com,Event,Proposal Sent,Low,2026-11-14,2026-11-24,55500
+L083,Nisha Nair,Nova Credit,Founder,Indore,Finance,9000005523,nisha.nair@novacredit.example.com,Event,Qualified,High,2026-11-24,2026-11-28,254500
+L084,Aarav Menon,Cedar Hotels,HR Manager,Chandigarh,Hospitality,9000093692,aarav.menon@cedarhotels.example.com,Event,New,Medium,,2026-12-03,94500
+L085,Amit Joshi,Delta Systems,Operations Head,Bengaluru,IT Services,9000094133,amit.joshi@deltasystems.example.com,Referral,Contacted,High,2026-11-21,2026-12-04,150000
+L086,Rohan Khan,Urban Movers,Operations Head,Chandigarh,Logistics,9000042174,rohan.khan@urbanmovers.example.com,Directory,Negotiation,Low,2026-11-13,2026-11-22,67000
+L087,Aarav Gupta,Green Movers,Admissions Head,Ahmedabad,Logistics,9000085048,aarav.gupta@greenmovers.example.com,Cold Call,Negotiation,Medium,2026-11-21,2026-11-24,138500
+L088,Neha Reddy,Kiran Advisors,General Manager,Hyderabad,Finance,9000042871,neha.reddy@kiranadvisors.example.com,LinkedIn,Demo Done,Low,2026-11-24,2026-12-01,58000
+L089,Swati Kulkarni,Indus Movers,Sales Head,Mumbai,Logistics,9000015817,swati.kulkarni@indusmovers.example.com,Website,New,Medium,,2026-12-02,124500
+L090,Divya Khan,Ganga Fabricators,Sales Head,Surat,Manufacturing,9000042191,divya.khan@gangafabricators.example.com,Cold Call,Demo Done,High,2026-11-07,2026-11-16,217500
+L091,Arjun Das,Green Consumer,Director,Jaipur,FMCG,9000063842,arjun.das@greenconsumer.example.com,LinkedIn,Negotiation,Medium,2026-10-21,2026-10-31,100000
+L092,Swati Gupta,Sun Naturals,Sales Head,Delhi,FMCG,9000025943,swati.gupta@sunnaturals.example.com,Website,Contacted,Low,2026-11-01,2026-11-06,43500
+L093,Ritu Kapoor,Metro Academy,Accounts Head,Ahmedabad,Education,9000052318,ritu.kapoor@metroacademy.example.com,Cold Call,Demo Done,Low,2026-11-05,2026-11-10,45000
+L094,Ritu Singh,Prime Finserv,Director,Ahmedabad,Finance,9000029504,ritu.singh@primefinserv.example.com,Directory,Demo Done,High,2026-10-25,2026-11-06,177500
+L095,Gurpreet Iyer,Ganga Mart,IT Manager,Kolkata,Retail,9000010205,gurpreet.iyer@gangamart.example.com,Cold Call,Negotiation,Low,2026-11-09,2026-11-15,55500
+L096,Deepak Shah,Metro Consumer,HR Manager,Jaipur,FMCG,9000074692,deepak.shah@metroconsumer.example.com,Ads,Contacted,Medium,2026-10-17,2026-10-27,142000
+L097,Ananya Mehta,Zen Academy,Founder,Lucknow,Education,9000031794,ananya.mehta@zenacademy.example.com,Directory,Proposal Sent,Medium,2026-10-25,2026-11-04,100000
+L098,Meera Singh,Apex Kitchens,Owner,Lucknow,Hospitality,9000095710,meera.singh@apexkitchens.example.com,Ads,New,Low,,2026-12-03,50500
+L099,Kavita Singh,Orbit Resorts,General Manager,Chandigarh,Hospitality,9000089801,kavita.singh@orbitresorts.example.com,LinkedIn,Won,Low,2026-10-30,,44000
+L100,Amit Mehta,Alpha Resorts,Owner,Kolkata,Hospitality,9000054331,amit.mehta@alpharesorts.example.com,Ads,New,Medium,,2026-12-04,96500
+L101,Sanjay Iyer,Pearl Polymers,Owner,Surat,Manufacturing,9000014195,sanjay.iyer@pearlpolymers.example.com,Referral,Contacted,High,2026-11-24,2026-12-02,217500
+L102,Gurpreet Chopra,Sun Digital,Director,Lucknow,IT Services,9000066476,gurpreet.chopra@sundigital.example.com,Website,New,Medium,,2026-12-03,139500
+L103,Vikram Nair,Surya Finserv,Sales Head,Jaipur,Finance,9000008278,vikram.nair@suryafinserv.example.com,LinkedIn,Demo Done,Low,2026-11-13,2026-11-18,53000
+L104,Lakshmi Bose,Zen Freight,Owner,Kolkata,Logistics,9000082602,lakshmi.bose@zenfreight.example.com,Referral,Negotiation,High,2026-10-28,2026-11-05,175500
+L105,Divya Reddy,Lotus Movers,HR Manager,Mumbai,Logistics,9000025289,divya.reddy@lotusmovers.example.com,Cold Call,Proposal Sent,Medium,2026-11-03,2026-11-17,72000
+L106,Deepak Singh,Blue Finserv,Admissions Head,Delhi,Finance,9000009340,deepak.singh@bluefinserv.example.com,Directory,Contacted,Medium,2026-10-25,2026-11-03,83000
+L107,Manish Kulkarni,Zen Finserv,Accounts Head,Gurugram,Finance,9000082760,manish.kulkarni@zenfinserv.example.com,Website,New,High,,2026-12-04,197000
+L108,Ritu Mehta,Blue Naturals,Founder,Kochi,FMCG,9000032856,ritu.mehta@bluenaturals.example.com,Ads,Proposal Sent,Medium,2026-11-13,2026-11-27,113500
+L109,Neha Shah,Ganga Naturals,Owner,Lucknow,FMCG,9000077071,neha.shah@ganganaturals.example.com,Directory,Demo Done,Low,2026-11-21,2026-11-29,45500
+L110,Neha Kulkarni,Zen Hotels,Operations Head,Ahmedabad,Hospitality,9000079213,neha.kulkarni@zenhotels.example.com,Directory,New,Low,,2026-12-03,57000
+L111,Nisha Kapoor,Vista Foods,Owner,Kochi,FMCG,9000058311,nisha.kapoor@vistafoods.example.com,LinkedIn,New,Medium,,2026-12-04,109000
+L112,Nisha Nair,Sun Capital,Owner,Chandigarh,Finance,9000002977,nisha.nair@suncapital.example.com,Directory,Demo Done,Low,2026-11-29,2026-12-09,60000
+L113,Karan Joshi,Vista Logistics,Operations Head,Ahmedabad,Logistics,9000082891,karan.joshi@vistalogistics.example.com,Referral,New,Low,,2026-12-02,41000
+L114,Manish Das,Urban Systems,Accounts Head,Chennai,IT Services,9000081379,manish.das@urbansystems.example.com,Ads,Demo Done,High,2026-10-20,2026-10-30,210500
+L115,Pooja Chopra,Nimbus Fabricators,Owner,Delhi,Manufacturing,9000063539,pooja.chopra@nimbusfabricators.example.com,Website,Qualified,High,2026-11-10,2026-11-23,229500
+L116,Priya Sharma,Surya Stores,Operations Head,Ahmedabad,Retail,9000015886,priya.sharma@suryastores.example.com,Ads,Contacted,Low,2026-11-04,2026-11-10,62500
+L117,Rahul Iyer,Royal Solutions,IT Manager,Gurugram,IT Services,9000031170,rahul.iyer@royalsolutions.example.com,LinkedIn,Proposal Sent,Medium,2026-11-21,2026-12-02,133500
+L118,Isha Rao,Lotus Coaching,Admissions Head,Mumbai,Education,9000033029,isha.rao@lotuscoaching.example.com,Event,New,Medium,,2026-12-02,78500
+L119,Priya Chopra,Zen Movers,General Manager,Chennai,Logistics,9000017434,priya.chopra@zenmovers.example.com,Ads,Won,Medium,2026-11-04,,138500
+L120,Rohan Joshi,Delta Movers,General Manager,Chennai,Logistics,9000030302,rohan.joshi@deltamovers.example.com,Referral,Qualified,High,2026-11-09,2026-11-14,154000
+L121,Karan Pillai,Alpha Cargo,Admissions Head,Surat,Logistics,9000016050,karan.pillai@alphacargo.example.com,Referral,Contacted,Medium,2026-11-21,2026-12-04,102500
+L122,Rohan Patel,Cedar Movers,Founder,Ahmedabad,Logistics,9000007591,rohan.patel@cedarmovers.example.com,Event,New,High,,2026-12-01,153000
+L123,Rahul Rao,Ganga Learning,Sales Head,Delhi,Education,9000058157,rahul.rao@gangalearning.example.com,Referral,Lost,Medium,2026-10-30,,111500
+L124,Isha Nair,Urban Fabricators,IT Manager,Delhi,Manufacturing,9000009361,isha.nair@urbanfabricators.example.com,Ads,Negotiation,Medium,2026-11-24,2026-12-05,114000
+L125,Sanjay Khan,Vista Fabricators,General Manager,Gurugram,Manufacturing,9000096220,sanjay.khan@vistafabricators.example.com,LinkedIn,Demo Done,Medium,2026-11-24,2026-12-08,73000
+L126,Farah Joshi,Urban Institute,Owner,Pune,Education,9000090566,farah.joshi@urbaninstitute.example.com,Website,Contacted,Medium,2026-11-26,2026-12-04,70500
+L127,Nisha Kapoor,Prime Institute,Director,Chennai,Education,9000070532,nisha.kapoor@primeinstitute.example.com,Event,Demo Done,Low,2026-11-24,2026-12-07,33500
+L128,Anjali Kapoor,Blue Digital,Sales Head,Pune,IT Services,9000068464,anjali.kapoor@bluedigital.example.com,Event,Won,Medium,2026-11-19,,115500
+L129,Kavita Gupta,Lotus Stores,Operations Head,Kochi,Retail,9000024216,kavita.gupta@lotusstores.example.com,Website,Proposal Sent,Medium,2026-10-31,2026-11-10,74500
+L130,Imran Nair,Green Care,Accounts Head,Chandigarh,Healthcare,9000003539,imran.nair@greencare.example.com,Referral,Negotiation,Low,2026-11-26,2026-11-29,56500
+L131,Neha Verma,Ganga Resorts,Operations Head,Chandigarh,Hospitality,9000080564,neha.verma@gangaresorts.example.com,Ads,Contacted,Low,2026-10-30,2026-11-13,58500
+L132,Karan Pillai,Vista Kitchens,Operations Head,Chennai,Hospitality,9000014547,karan.pillai@vistakitchens.example.com,Website,Lost,Medium,2026-11-01,,86000
+L133,Manish Sharma,Vista Hospital,Owner,Lucknow,Healthcare,9000071726,manish.sharma@vistahospital.example.com,Ads,Proposal Sent,Medium,2026-11-29,2026-12-11,130000
+L134,Farah Singh,Apex Foods,IT Manager,Hyderabad,FMCG,9000098985,farah.singh@apexfoods.example.com,Referral,Demo Done,Medium,2026-10-27,2026-11-06,110000
+L135,Aarav Joshi,Indus Developers,Operations Head,Pune,Real Estate,9000065586,aarav.joshi@indusdevelopers.example.com,Ads,Qualified,High,2026-11-21,2026-12-01,160000
+L136,Swati Rao,Apex Freight,Sales Head,Chandigarh,Logistics,9000074143,swati.rao@apexfreight.example.com,Referral,New,Medium,,2026-12-03,72000
+L137,Ananya Nair,Sun Realty,Sales Head,Pune,Real Estate,9000027020,ananya.nair@sunrealty.example.com,Cold Call,Qualified,Medium,2026-11-07,2026-11-09,88000
+L138,Ritu Bose,Bright Systems,Operations Head,Delhi,IT Services,9000035864,ritu.bose@brightsystems.example.com,Website,Lost,Medium,2026-11-15,,125500
+L139,Rohan Chopra,Maple Cargo,Admissions Head,Lucknow,Logistics,9000000745,rohan.chopra@maplecargo.example.com,Cold Call,Contacted,High,2026-10-21,2026-11-03,168000
+L140,Suresh Sharma,Green Capital,IT Manager,Hyderabad,Finance,9000098787,suresh.sharma@greencapital.example.com,Event,Qualified,High,2026-11-21,2026-12-02,250500
+L141,Vikram Rao,Cedar Advisors,HR Manager,Pune,Finance,9000090217,vikram.rao@cedaradvisors.example.com,LinkedIn,Demo Done,High,2026-11-18,2026-11-22,210500
+L142,Divya Iyer,Lotus Industries,Admissions Head,Indore,Manufacturing,9000000358,divya.iyer@lotusindustries.example.com,LinkedIn,Lost,High,2026-11-15,,192500
+L143,Rahul Gupta,Green Advisors,IT Manager,Kolkata,Finance,9000085270,rahul.gupta@greenadvisors.example.com,Website,New,High,,2026-12-01,243000
+L144,Suresh Bose,Lotus Resorts,Admissions Head,Kochi,Hospitality,9000080878,suresh.bose@lotusresorts.example.com,Referral,New,Medium,,2026-12-01,80500
+L145,Manish Patel,Cedar Estates,IT Manager,Kochi,Real Estate,9000085020,manish.patel@cedarestates.example.com,Website,Contacted,Medium,2026-11-26,2026-12-01,75000
+L146,Nisha Gupta,Surya Estates,Founder,Hyderabad,Real Estate,9000067506,nisha.gupta@suryaestates.example.com,Event,Contacted,High,2026-10-24,2026-10-28,151000
+L147,Ritu Khan,Blue Beverages,General Manager,Lucknow,FMCG,9000045583,ritu.khan@bluebeverages.example.com,Ads,Demo Done,Medium,2026-11-21,2026-11-23,106500
+L148,Ritu Chopra,Bright Traders,Accounts Head,Jaipur,Retail,9000001106,ritu.chopra@brighttraders.example.com,Referral,New,Low,,2026-12-02,35500
+L149,Imran Reddy,Indus Advisors,Director,Delhi,Finance,9000071143,imran.reddy@indusadvisors.example.com,Event,Proposal Sent,Medium,2026-11-12,2026-11-18,132000
+L150,Lakshmi Menon,Urban Components,General Manager,Kochi,Manufacturing,9000000614,lakshmi.menon@urbancomponents.example.com,Referral,Qualified,High,2026-11-14,2026-11-19,203500
+L151,Divya Shah,Blue Resorts,Sales Head,Lucknow,Hospitality,9000096787,divya.shah@blueresorts.example.com,Event,Contacted,Low,2026-10-30,2026-11-07,65000
+L152,Ananya Kapoor,Prime Digital,HR Manager,Chennai,IT Services,9000022578,ananya.kapoor@primedigital.example.com,Cold Call,Negotiation,High,2026-11-23,2026-11-29,179500
+L153,Imran Chopra,Bright Finserv,Owner,Gurugram,Finance,9000035198,imran.chopra@brightfinserv.example.com,Website,Contacted,High,2026-10-17,2026-10-20,238000
+L154,Tarun Menon,Delta Solutions,Owner,Mumbai,IT Services,9000080757,tarun.menon@deltasolutions.example.com,Website,Won,Medium,2026-11-05,,97500
+L155,Rahul Das,Zen Kitchens,Founder,Lucknow,Hospitality,9000020714,rahul.das@zenkitchens.example.com,Ads,Demo Done,Low,2026-10-21,2026-10-29,61000
+L156,Rahul Chopra,Lotus Naturals,Owner,Kolkata,FMCG,9000033427,rahul.chopra@lotusnaturals.example.com,Referral,Contacted,Medium,2026-10-18,2026-10-21,86000
+L157,Aarav Verma,Pearl Advisors,Sales Head,Kochi,Finance,9000085216,aarav.verma@pearladvisors.example.com,LinkedIn,Contacted,High,2026-10-31,2026-11-12,251000
+L158,Anjali Sharma,Pearl Logistics,Sales Head,Kolkata,Logistics,9000060259,anjali.sharma@pearllogistics.example.com,Website,New,Medium,,2026-12-03,114000
+L159,Pooja Kapoor,Ganga Beverages,General Manager,Bengaluru,FMCG,9000086816,pooja.kapoor@gangabeverages.example.com,Ads,Qualified,Low,2026-12-01,2026-12-03,41500
+L160,Sneha Patel,Blue Capital,HR Manager,Ahmedabad,Finance,9000058766,sneha.patel@bluecapital.example.com,Website,Contacted,Low,2026-10-25,2026-10-31,60500
+L161,Neha Rao,Bright Capital,Founder,Mumbai,Finance,9000075668,neha.rao@brightcapital.example.com,Directory,Contacted,High,2026-11-24,2026-12-07,239500
+L162,Pooja Mehta,Zen Fabricators,Founder,Jaipur,Manufacturing,9000006482,pooja.mehta@zenfabricators.example.com,Ads,Contacted,Medium,2026-10-22,2026-11-01,75000
+L163,Harish Gupta,Bright Logistics,Director,Kochi,Logistics,9000054194,harish.gupta@brightlogistics.example.com,LinkedIn,Negotiation,Medium,2026-11-05,2026-11-16,88000
+L164,Pooja Mehta,Lotus Retail,IT Manager,Ahmedabad,Retail,9000080582,pooja.mehta@lotusretail.example.com,Event,Contacted,Medium,2026-11-04,2026-11-17,89500
+L165,Meera Gupta,Indus Naturals,IT Manager,Pune,FMCG,9000004777,meera.gupta@indusnaturals.example.com,Website,Contacted,Medium,2026-11-11,2026-11-23,146000
+L166,Lakshmi Joshi,Surya Hospital,IT Manager,Pune,Healthcare,9000034346,lakshmi.joshi@suryahospital.example.com,Referral,Proposal Sent,Medium,2026-10-29,2026-10-31,121000
+L167,Rohan Joshi,Maple Kitchens,Director,Surat,Hospitality,9000012209,rohan.joshi@maplekitchens.example.com,Website,New,Low,,2026-12-04,40000
+L168,Aarav Khan,Nimbus Beverages,Sales Head,Ahmedabad,FMCG,9000075862,aarav.khan@nimbusbeverages.example.com,LinkedIn,Lost,Medium,2026-10-26,,138500
+L169,Isha Bose,Vista Naturals,General Manager,Jaipur,FMCG,9000001648,isha.bose@vistanaturals.example.com,Event,Contacted,Low,2026-10-30,2026-11-08,36000
+L170,Meera Kulkarni,Swift Fabricators,Director,Chennai,Manufacturing,9000030414,meera.kulkarni@swiftfabricators.example.com,Ads,New,High,,2026-12-02,195500
+L171,Sanjay Pillai,Orbit Fabricators,Admissions Head,Bengaluru,Manufacturing,9000092818,sanjay.pillai@orbitfabricators.example.com,Referral,Contacted,Medium,2026-10-24,2026-11-02,74500
+L172,Vikram Bose,Metro Retail,Founder,Lucknow,Retail,9000035992,vikram.bose@metroretail.example.com,Cold Call,New,Medium,,2026-12-03,99000
+L173,Deepak Kapoor,Orbit Cargo,Sales Head,Kolkata,Logistics,9000087188,deepak.kapoor@orbitcargo.example.com,Cold Call,Qualified,High,2026-10-20,2026-10-24,173500
+L174,Lakshmi Chopra,Apex Beverages,Founder,Hyderabad,FMCG,9000022554,lakshmi.chopra@apexbeverages.example.com,Referral,Demo Done,Medium,2026-10-30,2026-11-10,108000
+L175,Swati Menon,Zen Advisors,Founder,Chandigarh,Finance,9000088397,swati.menon@zenadvisors.example.com,LinkedIn,Negotiation,Medium,2026-11-13,2026-11-19,96500
+L176,Sneha Singh,Green Polymers,IT Manager,Jaipur,Manufacturing,9000009087,sneha.singh@greenpolymers.example.com,Website,Contacted,Medium,2026-10-26,2026-11-04,134500
+L177,Nisha Joshi,Zen Systems,Owner,Gurugram,IT Services,9000034320,nisha.joshi@zensystems.example.com,LinkedIn,Qualified,Medium,2026-10-24,2026-11-02,114500
+L178,Vikram Pillai,Nimbus Advisors,Operations Head,Delhi,Finance,9000022050,vikram.pillai@nimbusadvisors.example.com,LinkedIn,New,Medium,,2026-12-01,118500
+L179,Tarun Verma,Blue Foods,Founder,Indore,FMCG,9000002536,tarun.verma@bluefoods.example.com,Website,Demo Done,Medium,2026-11-24,2026-12-03,116000
+L180,Farah Sharma,Apex Mart,HR Manager,Jaipur,Retail,9000088831,farah.sharma@apexmart.example.com,Cold Call,Won,Low,2026-11-07,,69500
+L181,Deepak Rao,Sun Hospitality,IT Manager,Chennai,Hospitality,9000093802,deepak.rao@sunhospitality.example.com,LinkedIn,New,Medium,,2026-12-04,104000
+L182,Deepak Bose,Maple Consumer,Operations Head,Hyderabad,FMCG,9000095674,deepak.bose@mapleconsumer.example.com,Ads,New,Medium,,2026-12-04,115000
+L183,Lakshmi Patel,Nimbus Care,General Manager,Indore,Healthcare,9000013283,lakshmi.patel@nimbuscare.example.com,Event,Qualified,Medium,2026-10-22,2026-10-27,138000
+L184,Kavita Pillai,Orbit Hospitality,Admissions Head,Chennai,Hospitality,9000008500,kavita.pillai@orbithospitality.example.com,Directory,Negotiation,Medium,2026-11-14,2026-11-24,121500
+L185,Arjun Reddy,Alpha Hospital,General Manager,Mumbai,Healthcare,9000044474,arjun.reddy@alphahospital.example.com,Directory,Demo Done,Low,2026-11-16,2026-11-22,48500
+L186,Harish Sharma,Metro Digital,Director,Bengaluru,IT Services,9000036882,harish.sharma@metrodigital.example.com,Event,Won,High,2026-11-14,,228500
+L187,Tarun Bose,Maple Advisors,Admissions Head,Bengaluru,Finance,9000037045,tarun.bose@mapleadvisors.example.com,Ads,Proposal Sent,High,2026-11-08,2026-11-10,215500
+L188,Anjali Singh,Swift Advisors,Owner,Bengaluru,Finance,9000039918,anjali.singh@swiftadvisors.example.com,Event,New,Medium,,2026-12-03,99000
+L189,Deepak Bose,Sun Stores,Accounts Head,Gurugram,Retail,9000063154,deepak.bose@sunstores.example.com,Website,Qualified,Medium,2026-11-08,2026-11-10,83000
+L190,Suresh Reddy,Apex Hospital,Founder,Chennai,Healthcare,9000019421,suresh.reddy@apexhospital.example.com,Referral,Qualified,Medium,2026-11-16,2026-11-28,129000
+L191,Harish Rao,Cedar Diagnostics,Admissions Head,Mumbai,Healthcare,9000064298,harish.rao@cedardiagnostics.example.com,Event,Contacted,Low,2026-11-11,2026-11-13,64000
+L192,Harish Rao,Blue Homes,Owner,Pune,Real Estate,9000001747,harish.rao@bluehomes.example.com,Cold Call,Qualified,High,2026-11-25,2026-11-29,179000
+L193,Priya Chopra,Nova Fabricators,Accounts Head,Chandigarh,Manufacturing,9000019783,priya.chopra@novafabricators.example.com,Directory,Contacted,Medium,2026-11-16,2026-11-26,148000
+L194,Deepak Rao,Royal Hotels,Operations Head,Mumbai,Hospitality,9000088107,deepak.rao@royalhotels.example.com,Directory,New,Medium,,2026-12-04,130000
+L195,Ananya Khan,Apex Finserv,HR Manager,Hyderabad,Finance,9000022245,ananya.khan@apexfinserv.example.com,Cold Call,New,High,,2026-12-03,237000
+L196,Meera Das,Ganga Stores,Operations Head,Mumbai,Retail,9000044932,meera.das@gangastores.example.com,LinkedIn,Demo Done,Low,2026-11-24,2026-11-28,59000
+L197,Arjun Khan,Prime Advisors,Director,Chennai,Finance,9000032399,arjun.khan@primeadvisors.example.com,Referral,Demo Done,High,2026-11-04,2026-11-06,158500
+L198,Tarun Joshi,Maple Learning,Accounts Head,Jaipur,Education,9000020486,tarun.joshi@maplelearning.example.com,Ads,Lost,Medium,2026-10-28,,111500
+L199,Sneha Nair,Surya Homes,Accounts Head,Surat,Real Estate,9000070046,sneha.nair@suryahomes.example.com,Ads,Qualified,Medium,2026-11-10,2026-11-18,123500
+L200,Aarav Nair,Nimbus Realty,Director,Chennai,Real Estate,9000099283,aarav.nair@nimbusrealty.example.com,Referral,Qualified,Medium,2026-11-15,2026-11-26,71500

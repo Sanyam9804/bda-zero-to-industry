@@ -1,0 +1,295 @@
+id: 2.15
+title: Empathy
+level: 02-COMMUNICATION-SKILLS
+intro: Empathy means understanding and acknowledging how the customer feels about their situation. It does not mean agreeing with everything; it means showing you understand.
+obj: Use specific empathy statements; Tell empathy from sympathy and from fake empathy; Combine empathy with action
+expl: **Three parts of an empathy response:** acknowledge the feeling, reflect the reason, move to help. "I understand this delay is stressful because your parents are waiting. Let me check it now."
+**Empathy vs sympathy:** sympathy feels sorry for someone; empathy shows you understand their view and act.
+**Phrases:** "That makes sense." "I can see why that matters." "Thank you for explaining."
+**Avoid:** "Calm down", "That is our policy" with no help, or reading phrases robotically.
+**Voice:** slightly slower, softer, no sarcasm.
+**Empathy in B2B:** acknowledge business pressure such as deadlines and budgets.
+why: Empathy defuses conflict and builds trust, especially during complaints and objections.
+ex: Healthcare and banking contact centres train agents to acknowledge feelings before explaining procedures.
+demo: Customer: "I was promised a call yesterday and nobody called." BDA: "I am sorry; that must have been frustrating when you were waiting. Let me find out what happened and call you back by 4 pm."
+pro: "I understand why that is a concern."|"Thank you for telling me; I will take care of it."
+mist: Scripted tone; Over-apologising; Offering solutions before listening; Using empathy to avoid action
+best: Name the feeling; Use their words; Follow with action; Keep promises
+B: What is empathy? => Understanding and acknowledging someone's feelings and situation.
+B: Give an empathy phrase. => "That makes sense."
+B: Is empathy the same as agreeing? => No.
+B: What should follow empathy? => Helpful action.
+B: What tone helps? => Calm and warm.
+I: What is the difference between sympathy and empathy? => Sympathy feels sorry; empathy understands and acts.
+I: What is fake empathy? => Repeating phrases without listening or action.
+I: Write an empathy line for a delayed delivery. => "I am sorry for the delay; I know you were counting on it."
+I: How do you show empathy in writing? => Acknowledge, state facts, give a fix and a date.
+I: What if the customer is wrong? => Acknowledge feelings, then clarify facts politely.
+A: Respond to an angry email about a pricing mistake. => Apologise, explain, correct and offer next steps.
+A: Show empathy to a B2B buyer under pressure. => Acknowledge the deadline and propose a fast plan.
+A: How do you stay empathetic after many rejections? => Reset, remember the person, and take short breaks.
+A: Role-play an upset parent. => Accept feelings, ask questions, provide options.
+A: Evaluate a call for empathy. => Count acknowledgements and actions.
+iv: How do you handle an upset customer?|How do you show empathy without being fake?
+asg: Write 10 empathy lines for different situations, then role-play three of them.
+sol: Lines are specific to the situation and each is followed by a clear action.
+====
+id: 2.16
+title: Building Rapport
+level: 02-COMMUNICATION-SKILLS
+intro: Rapport is a feeling of trust and ease between you and the customer. It is built in the first minutes and maintained through reliability.
+obj: Use name, tone and common ground; Match pace respectfully; Maintain rapport over time
+expl: **Quick rapport builders**
+- Use their name and correct pronunciation; ask if unsure.
+- Warm tone and a smile.
+- Match their pace and formality lightly.
+- Find genuine common ground (city, industry, challenge).
+- Sincere, specific compliments.
+- Respect time and boundaries.
+**Long-term rapport:** keep promises, remember context, share useful information.
+**Cultural awareness:** use respectful forms of address; avoid assumptions.
+**Rapport is not manipulation:** do not fake common ground.
+why: Customers buy from people they trust and like.
+ex: Local distributors in India build long relationships with retailers through regular, reliable visits and calls.
+demo: "I see Greenfield is in Indore; I have family there. How is business this season?" (only if true)
+pro: "Thank you for taking time."|"I remember you mentioned a new branch; how is that going?"
+mist: Fake flattery; Too much small talk; Overfamiliarity; Forgetting names
+best: Be genuine; Listen; Use notes to recall details; Keep promises
+B: What is rapport? => A comfortable, trusting connection.
+B: Why use the customer's name? => It shows respect and attention.
+B: Is faking common ground okay? => No.
+B: What builds long-term rapport? => Reliability.
+B: What tone helps? => Warm.
+I: How do you build rapport in 60 seconds? => Greeting, name, relevant question, warm tone.
+I: How do you match someone's pace? => Listen to their speed and adjust slightly.
+I: How do you rebuild trust after a mistake? => Own it, fix it and follow up.
+I: How does rapport differ with seniors? => More formal, respectful, patient.
+I: What is overfamiliarity? => Using casual language or personal topics too soon.
+A: Build rapport with a silent customer. => Use open questions and patience.
+A: Build rapport on a first video call. => Smile, check audio, short small talk, clear agenda.
+A: Use CRM notes for rapport. => Record context and mention it next time.
+A: Handle a customer who dislikes small talk. => Respect their preference, keep the greeting brief and move to business with a focused question and clear value.
+A: Evaluate rapport in a recording. => Warmth, name use, customer talk time.
+iv: How do you build trust quickly?|Tell me about a time you built a relationship.
+asg: Role-play three openings with different customers and review the rapport moments.
+sol: Notes identify specific rapport actions and customer responses.
+====
+id: 2.17
+title: Professional Email Writing
+level: 02-COMMUNICATION-SKILLS
+intro: A good email is read and answered. It is short, clear, polite and ends with a specific request.
+obj: Structure a professional email; Write strong subject lines and CTAs; Proofread before sending
+expl: **Structure:** Subject → Greeting → Purpose in one line → Details (2-4 short lines or bullets) → CTA → Sign-off with name, role, phone.
+**Subject:** specific, short, honest.
+**Tone:** polite, direct; avoid slang and excess exclamation marks.
+**Length:** under about 150 words for most business emails.
+**Etiquette:** reply within one business day; use Cc sparingly; mention attachments; double-check names and numbers.
+**Proofreading checklist:** names, dates, amounts, links, attachments, tone.
+Level 9 provides templates.
+why: Emails are records and drive many B2B decisions.
+ex: Proposals and meeting confirmations are sent by email after calls.
+demo: Subject: Demo for Sharma Coaching - Tue 4 pm? Body: "Hi Mr Sharma, thank you for speaking today. As discussed, I would like to show our fee-reminder app. Would Tuesday at 4 pm suit you? Regards, Neha Rao, BrightPay, 90000 10001."
+pro: "Please find the proposal attached."|"Could you confirm by Friday?"
+mist: No subject; Long paragraphs; Typos in names; Multiple CTAs
+best: Write, wait, read aloud, send; Use templates but personalise; Keep a signature
+B: What are the parts of a business email? => Subject, greeting, purpose, details, CTA, sign-off.
+B: What is a CTA? => A call to action.
+B: How long should the subject be? => Short, specific.
+B: When should you reply? => Within one business day.
+B: Why proofread? => To avoid errors.
+I: Rewrite the subject "Hi" => "Demo for Sharma Coaching - Tue 4 pm?"
+I: When to use Cc? => Only when others need to see it.
+I: How do you shorten a long email? => Use bullets and cut background.
+I: How soon do you follow up with no reply? => After 2-3 days.
+I: What is wrong with "Dear Sir/Madam" when you know the name? => It sounds impersonal.
+A: Write an email delivering bad news. => Fact, apology, fix, next step.
+A: Respond to an angry customer email. => Acknowledge, facts, action, timeline.
+A: Rewrite a 200-word email in 80 words. => Keep the purpose, key facts and one request; remove background, repeated points and pleasantries and use two or three bullets.
+A: Handle a mistake in a sent email. => Send a quick correction.
+A: Evaluate five emails with a checklist. => Score subject, clarity, CTA, tone.
+iv: Write a follow-up email now.|How do you write emails that get replies?
+asg: Write five emails (introduction, meeting request, follow-up, thank-you, delay apology) and peer review one.
+sol: Emails follow the structure, with specific subjects and one CTA each.
+====
+id: 2.18
+title: WhatsApp Business Communication
+level: 02-COMMUNICATION-SKILLS
+intro: WhatsApp is widely used in India for quick business chats. Use it with permission, brevity and professionalism.
+obj: Use WhatsApp ethically; Write short effective messages; Use business features
+expl: **Rules**
+- Get permission before sending promotional messages; follow company policy and platform rules.
+- Introduce yourself and your company.
+- Keep messages short (2-4 lines); one request per message.
+- Send during reasonable hours.
+- Do not send mass forwards or unsolicited promotions.
+- If someone says stop, stop and record it.
+**Business features:** business profile, catalogue, quick replies, labels, away messages.
+**When to switch to a call:** complex questions, complaints, negotiation.
+**Privacy:** do not share sensitive data unnecessarily.
+why: Customers reply fast on WhatsApp, but misuse damages trust and can breach rules.
+ex: Small businesses share catalogues and payment links through WhatsApp Business.
+demo: "Hello Mr Sharma, this is Neha from BrightPay. As promised, here is the demo link: [link]. Does Tuesday 4 pm still work?"
+pro: "Is it okay if I share details here?"|"Understood, I will not message again."
+mist: Messaging without consent; Late-night messages; Long voice notes; Mass broadcast
+best: Opt-in first; Be brief; Log in CRM; Respect hours
+B: Do you need permission to message? => Yes.
+B: How long should messages be? => Short.
+B: Should you introduce yourself? => Yes.
+B: What if someone says stop? => Stop and record it.
+B: Name a WhatsApp Business feature. => Catalogue or quick replies.
+I: When should you call instead? => For complex or sensitive topics.
+I: Why avoid mass forwards? => They annoy customers and may breach rules.
+I: What should you write after a call? => A brief summary and next step.
+I: Is sharing sensitive data on WhatsApp safe? => Avoid unless necessary and permitted.
+I: What hours are reasonable? => Business hours or as agreed.
+A: Write a WhatsApp follow-up after a demo. => Short summary, link, ask.
+A: Respond to "Stop messaging me". => Reply that you understand and will not message again, thank them, and record the opt-out in the CRM.
+A: How do you use labels to organise chats? => Use labels such as hot, warm and follow-up so you can filter chats quickly and see who needs a reply today.
+A: Manage 50 chats a day. => Quick replies and CRM tasks.
+A: Evaluate a message for compliance. => Check that you had permission, identified yourself, kept claims honest, avoided mass forwarding and offered an easy way to opt out.
+iv: How do you use WhatsApp for sales?|Is it ethical to message customers there?
+asg: Write five WhatsApp messages for different stages and review them against the rules.
+sol: Messages are short, permission-aware and have one clear request.
+====
+id: 2.19
+title: Meeting Etiquette
+level: 02-COMMUNICATION-SKILLS
+intro: Meetings show your professionalism. Preparation and follow-up matter as much as what you say.
+obj: Prepare an agenda; Behave professionally in person and online; Follow up within 24 hours
+expl: **Before:** share the agenda; test audio and video; read the CRM notes; prepare questions.
+**During:** join 5 minutes early; greet everyone; mute when not speaking; take notes; keep to time; ask before recording.
+**After:** send a summary within 24 hours with decisions, owners and dates.
+**Online tips:** camera at eye level, light in front, plain background.
+**In person:** dress neatly, arrive early, carry notes, switch phone to silent.
+why: Well-run meetings move deals forward and build trust.
+ex: Software demos follow a fixed agenda.
+demo: Agenda: welcome, recap of needs, demo, questions, next steps. Summary: "Decisions: trial starts 1 Dec. Owners: Neha to send data template by Mon; Mr Rao to share staff list by Wed."
+pro: "Let me share the agenda."|"To summarise what we agreed..."
+mist: Late joining; Multitasking; No agenda; No summary
+best: Agenda; Notes; Summary; Time discipline
+B: How early should you join? => 5 minutes.
+B: When should you mute? => When not speaking.
+B: When to send a summary? => Within 24 hours.
+B: Why share an agenda? => To focus the meeting.
+B: What to do with your phone? => Silence it.
+I: How do you handle overrun? => Offer a follow-up call.
+I: How do you manage a dominant speaker? => Politely redirect.
+I: What goes in a summary? => Decisions, owners, deadlines.
+I: How do you prepare for video calls? => Test tech and background.
+I: How do you reschedule politely? => Give notice and offer options.
+A: Run a 20-minute demo meeting. => Time-box the segments: two minutes welcome, three recap, ten demo, three questions and two next steps, and watch the clock.
+A: Meeting with several stakeholders. => Address each person's concern by name, check understanding with each and make sure decisions and owners are recorded.
+A: Technical failure recovery. => Backup recording, phone fallback.
+A: Evaluate a meeting. => Outcomes achieved vs agenda.
+A: Create a meeting-summary template. => Fields for decisions, actions.
+iv: How do you prepare for a client meeting?|What do you do after?
+asg: Create an agenda and summary email for a mock meeting and run it with a partner.
+sol: Agenda has time boxes; summary lists decisions, owners and dates.
+====
+id: 2.20
+title: Presentation Skills
+level: 02-COMMUNICATION-SKILLS
+intro: A presentation explains your solution persuasively, usually in 5-20 minutes. Structure and practice matter more than slide design.
+obj: Structure with Problem-Proposal-Proof-Call to action; Design simple slides; Handle questions
+expl: **Structure (PPPC):** Problem, Proposal, Proof, Call to action.
+**Slides:** one idea per slide; large font; one visual; max 6 words per line.
+**Delivery:** speak to people, not slides; use pauses; keep to time.
+**Questions:** repeat the question, answer briefly, check if answered; if unknown, promise follow-up.
+**Rehearse:** three times aloud, time yourself.
+**Backup:** PDF copy and a plan if projector fails.
+why: Demos and proposal meetings are presentations.
+ex: Vendors present to buying committees with 10-slide decks.
+demo: 5-minute plan: 30 seconds hook, 60 seconds problem, 90 seconds solution, 60 seconds proof, 30 seconds ask, 30 seconds questions.
+pro: "Let me show how this solves it."|"Good question; I will confirm and send it today."
+mist: Reading slides; Too much text; No clear ask; Running over
+best: Story; Practice; Time; Q and A prep
+B: What does PPPC stand for? => Problem, Proposal, Proof, Call to action.
+B: How many ideas per slide? => One.
+B: Should you read slides? => No.
+B: How do you end a presentation? => With a clear ask.
+B: Why rehearse? => To improve flow and timing.
+I: How do you handle an unknown question? => Admit, promise follow-up.
+I: How do you keep an audience engaged? => Ask questions and vary pace.
+I: What visuals work best? => Simple charts and images.
+I: How do you manage time? => Time boxes and a timer.
+I: How do you present remotely? => Eye-level camera and engagement.
+A: Design a 3-slide pitch for fee software. => Slide one states the problem, slide two shows the solution and demo, slide three gives proof and the ask with a date.
+A: Handle a distracted audience. => Change pace and ask a question.
+A: Tailor to owner and IT head. => Add security notes for IT.
+A: Evaluate a recording of your presentation. => Review the structure, clarity, pace, eye contact, slides and whether the ending included a clear ask.
+A: Create an FAQ sheet. => Likely questions and answers.
+iv: Present yourself in two minutes.|Pitch a product in three minutes.
+asg: Create a 5-slide deck and present it in 5 minutes on video.
+sol: Deck follows PPPC; recording is within time and ends with a clear ask.
+====
+id: 2.21
+title: Public Speaking
+level: 02-COMMUNICATION-SKILLS
+intro: Speaking to groups builds authority and is useful at events, webinars and team meetings.
+obj: Manage nerves; Open and close strongly; Use voice and stories
+expl: **Preparation:** know your audience, outline three key points, rehearse aloud.
+**Opening:** a question, a short true story or a surprising fact.
+**Body:** three points with an example each.
+**Closing:** repeat the main message and give one action.
+**Voice:** vary pace and volume, pause, project to the back of the room.
+**Nerves:** breathe slowly, plant your feet, drink water, start with a friendly face.
+**Q and A:** invite questions, repeat them, answer briefly.
+why: Group presentations accelerate trust and decisions.
+ex: Event stalls, webinars and customer workshops.
+demo: Open: "How many of you lost a lead last week because no one followed up?" Then give three tips and ask for one action.
+pro: "Let me start with a question."|"To conclude..."
+mist: Reading notes; Fast speech; No ending; Apologising for nerves
+best: Outline not script; Practice; Pause; Eye contact
+B: How do you reduce nerves? => Prepare and breathe.
+B: Name a good opening. => A question or story.
+B: How many main points are good? => Around three.
+B: What should the close include? => Message and action.
+B: Should you read a script? => Avoid.
+I: How do you recover from blanking? => Pause, breathe and look at notes.
+I: How do you use stories? => Real, short and relevant.
+I: How do you handle a hostile question? => Stay calm, acknowledge and answer factually.
+I: How do you control time? => Watch the clock.
+I: How do you speak to a large room? => Project and slow down.
+A: Prepare a 3-minute talk. => Outline three points with an example each, write the opening and closing, rehearse aloud three times with a timer and note improvements.
+A: Improve a past talk. => Watch the recording, note strengths and two fixes such as pace or pauses, rewrite the opening and practise the new version.
+A: Engage a quiet audience. => Ask polls or questions.
+A: Compare webinar vs in-person. => Webinars need more energy and interaction tools because you cannot see the audience, while in-person talks allow eye contact and room reading.
+A: Build a speaking habit. => Practise a short talk weekly, record it, review it with a checklist and gradually raise the audience size or difficulty.
+iv: Have you spoken to a group?|How do you handle nervousness?
+asg: Deliver a 3-minute talk and review the recording.
+sol: Review notes opening, structure, pace and ending with one improvement.
+====
+id: 2.22
+title: Professional Body Language
+level: 02-COMMUNICATION-SKILLS
+intro: Body language communicates confidence and respect, in person and on video.
+obj: Use posture, gestures and eye contact well; Look professional on video; Read the customer's body language
+expl: **In person:** upright posture; open palms; firm but comfortable handshake where appropriate; steady eye contact (3-5 seconds); natural smile; avoid crossed arms and fidgeting.
+**On video:** camera at eye level; look at the lens when speaking; good front light; neat background; dress professionally; sit slightly back.
+**Reading signals:** nodding and leaning in suggest interest; looking away or checking phones suggests low interest; adjust pace or ask a question.
+**Consistency:** words and body language should match.
+**Cultural awareness:** norms about touch and eye contact differ.
+why: Non-verbal signals strongly influence trust.
+ex: Field sales teams train on first-meeting presence.
+demo: Practise a greeting and handshake in front of a mirror; record a 2-minute video for review.
+pro: "Pleased to meet you."|"Thank you for joining."
+mist: Slouching; Looking away; Distracting gestures; Poor lighting
+best: Record and review; Keep movements calm; Smile; Adjust camera
+B: What posture is best? => Upright.
+B: How long is comfortable eye contact? => Around 3-5 seconds.
+B: Where should the camera be? => At eye level.
+B: What should you avoid? => Crossed arms and fidgeting.
+B: Does lighting matter? => Yes.
+I: How do you show interest? => Nod, lean slightly, listen.
+I: How do you manage nervous hands? => Rest them on the table.
+I: How do you respect cultural differences? => Observe and follow the customer's lead.
+I: What does constant phone checking signal? => Low interest or distraction.
+I: How do you adapt for hybrid meetings? => Include remote participants.
+A: Evaluate a video of yourself. => Posture, gaze and gestures.
+A: How do you read customer signals and adapt? => Change pace or ask a question.
+A: Create a body-language checklist. => Posture, eye contact, gestures, setup.
+A: Align words and gestures. => Practise in a mirror.
+A: Coach a colleague. => Give specific, kind feedback on posture, eye contact and gestures, with examples from a recording and one thing to practise.
+iv: How does body language matter in sales?|How do you look confident on video?
+asg: Record a 2-minute video and critique body language with a checklist.
+sol: Critique lists three strengths and two improvements with specifics.

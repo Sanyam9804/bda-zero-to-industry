@@ -1,0 +1,369 @@
+id: 4.01
+title: How to Open a Cold Call
+level: 04-COLD-CALLING
+intro: The opening decides whether the person gives you the next minute. A good opening is short, calm and respectful, and it ends with a request for permission.
+obj: Deliver a 20-second opening; Ask permission naturally; Recover when the answer is busy or negative
+expl: **Opening formula (20 seconds):** greeting → your name → company → one-line reason → permission question.
+Example: "Good morning, Mr Joshi. This is Neha from BrightPay. We help coaching centres reduce late fees. Do you have two minutes?"
+**Voice:** smile, slower than normal, clear name and company.
+**If they say yes:** move to a first question. **If busy:** offer a specific callback time. **If no:** thank them and close.
+**Before dialling:** read CRM notes, know the goal (usually a meeting), have the next question ready.
+**Do not:** start with "How are you?" in a scripted way, apologise for calling, or read a long monologue.
+why: People decide in seconds whether to listen. A confident, relevant opening also steadies your own nerves.
+ex: Contact centres at banks and telecom firms give agents tested opening lines and review them against call recordings.
+demo: Version A (weak): "Hello sir, I am calling from some company regarding an offer." Version B (strong): "Good morning, Mr Joshi, this is Neha from BrightPay. We help coaching centres reduce late fees. Do you have two minutes?" B names the person, company, reason and asks permission.
+pro: "Is this a good time for two minutes?"|"If now is busy, what time would suit you better?"
+mist: Mumbling the company name; Starting with a long pitch; Skipping permission; Sounding apologetic
+best: Rehearse the opening until natural; Record yourself; Use the person's name; Stop talking after the permission question
+B: What are the parts of an opening? => Greeting, name, company, reason and permission.
+B: How long should an opening be? => About 20 seconds.
+B: Why ask permission? => It shows respect and lowers resistance.
+B: What do you do if they say they are busy? => Offer a specific callback time.
+B: Should you read a long script? => No, keep it short and natural.
+I: Write an opening for a payroll product. => "Good morning, Ms Iyer, this is Riya from TeamPayroll. We help companies cut payroll errors. May I take two minutes?"
+I: Why use the person's name? => It personalises the call and shows attention.
+I: How do you sound less scripted? => Rehearse the idea, not the exact words, and vary your tone.
+I: What if they ask "Who gave you my number?" => Answer honestly with the source and offer to remove them if they prefer.
+I: How do you handle a hostile opening? => Stay calm, apologise briefly and offer to end the call.
+A: Design three openings for three roles (owner, accountant, HR). => Each mentions a role-relevant benefit and ends with permission.
+A: Your openings get "not interested" 80 percent of the time. What do you test? => Shorter wording, a question first, different timing and a more relevant reason.
+A: How do you open a follow-up call after an email? => Reference the email and ask whether they saw it.
+A: Record and review five openings. What do you check? => Clarity, pace, warmth, length and permission.
+A: How do you open a call to a gatekeeper? => State name, company and purpose and ask for help finding the right person.
+iv: Show me how you would open a cold call.|How do you make the first 20 seconds count?
+asg: Write three openings for a product and record each. Score yourself on clarity, warmth, length and permission, then choose the best.
+sol: Each opening has all five parts, stays under about 20 seconds, and the self-score identifies one specific improvement.
+====
+id: 4.02
+title: Introducing Yourself on a Cold Call
+level: 04-COLD-CALLING
+intro: Your introduction tells the customer who you are and why you matter to them. It should be truthful, brief and relevant.
+obj: Introduce yourself and your company clearly; Tailor the introduction to the listener's role; Handle questions about who you are
+expl: **Three layers:** (1) Name and company; (2) What you help people like them achieve; (3) Why you are calling now.
+**Be honest:** a fresher can say "I am a business development associate at BrightPay" without apologising.
+**Tailoring:** owner - outcome and money; manager - time and workload; technical - fit and security.
+**Pronunciation:** say the company name slowly; spell if needed.
+**If asked who you are:** answer directly, then link to a benefit.
+**Avoid:** exaggerated titles, name-dropping you cannot support, or hiding that it is a sales call.
+why: Honest, specific introductions build trust and reduce suspicion.
+ex: Banks require agents to identify themselves and the institution clearly at the start of outbound calls.
+demo: "I am Neha, a business development associate at BrightPay. We make a fee-collection app for coaching centres, and I am calling because many centres tell us late fees are their biggest headache."
+pro: "I work with coaching centres on fee collection."|"May I explain in one sentence why I am calling?"
+mist: Over-claiming seniority; Long company history; Speaking too fast; Hiding the purpose
+best: Keep to 15 seconds; Link to their world; State purpose honestly; Slow down on names
+B: What are the layers of an introduction? => Name and company, what you help with, why now.
+B: Should a fresher hide their role? => No, be honest.
+B: What should the purpose be? => Truthful and relevant.
+B: How do you pronounce the company name? => Slowly and clearly.
+B: What if they ask "who are you"? => Answer directly.
+I: Tailor an introduction for an owner. => Focus on revenue and control.
+I: Tailor for an IT manager. => Focus on integration and security.
+I: Why avoid long company history? => It wastes attention.
+I: How do you respond to "Is this a sales call?" => "Yes, I am calling to see whether our product might help; I will be brief."
+I: How can you sound confident as a beginner? => Preparation and clarity.
+A: Rewrite a 60-second introduction to 15 seconds. => Keep who, what and why.
+A: Introduce yourself after a colleague's referral. => Mention the colleague only with permission.
+A: Create three variants for three industries. => Write three versions: for education, manufacturing and retail, each with the industry's language, a relevant problem and honest purpose.
+A: How do you handle suspicion about a call? => Give verifiable details and offer another way to confirm.
+A: Evaluate an introduction for honesty. => Check claims against facts.
+iv: Introduce yourself and your company.|How do you handle a customer who is suspicious?
+asg: Write and record introductions for three different roles and compare the clarity.
+sol: Each version is short, truthful and role-relevant.
+====
+id: 4.03
+title: Creating Interest
+level: 04-COLD-CALLING
+intro: After the opening, you have seconds to show why the call is relevant. Interest comes from a problem the customer recognises or an idea they want to hear.
+obj: Use problem, trigger and question hooks; Keep the interest statement under 15 seconds; Move to discovery
+expl: **Hook types**
+- Problem hook: "Many centres tell us chasing fees takes hours."
+- Trigger hook: "I saw you opened a new branch."
+- Peer hook: "Centres like yours in Indore have started using..." (only if true)
+- Question hook: "How do you collect fees today?"
+**Rules:** one hook, then a question; no feature list; use their language.
+**Bridge to discovery:** "Is that something you face?"
+**Avoid:** exaggerated claims or fake familiarity.
+why: Without interest the call ends; with it you earn discovery time.
+ex: SaaS SDRs open with a trigger or problem hook tied to the prospect's role.
+demo: "I saw Greenfield opened a second branch. Many schools find fee tracking gets harder with two branches. How are you handling it?"
+pro: "Many people in your role tell us..."|"Is that something you face?"
+mist: Feature dumping; Claiming results you cannot prove; Ignoring their reply; Talking too long
+best: Use real triggers; One hook; Ask a question; Listen
+B: What is a hook? => A short statement that makes the call relevant.
+B: Name one hook type. => Problem, trigger, peer or question.
+B: How long should it be? => Under about 15 seconds.
+B: What follows the hook? => A question.
+B: Should you list features? => No.
+I: Write a trigger hook for a new branch. => "I saw you opened a new branch; how are you managing X across both?"
+I: Why must peer hooks be true? => False claims destroy trust.
+I: How do you transition to discovery? => Ask "Is that something you face?"
+I: What if they say they have no such problem? => Ask how they handle it and listen.
+I: How do you research a trigger? => Website, news, job posts.
+A: Write three hooks for a school-ERP call. => Problem, trigger and question versions.
+A: Your hook gets silence. What now? => Ask an open question and slow down.
+A: Compare problem hooks and trigger hooks. => Triggers are more personal; problems are broader.
+A: How can you test hooks? => Track results over 50 calls each.
+A: Ethical limits for hooks. => Truthful and not manipulative.
+iv: How do you get a prospect interested in the first minute?|Give me a hook for your product.
+asg: Write six hooks (two of each: problem, trigger, question) for a product and rate their relevance.
+sol: Hooks are true, short and followed by a question.
+====
+id: 4.04
+title: Identifying Customer Needs on a Call
+level: 04-COLD-CALLING
+intro: In a cold call you have a few minutes to learn the customer's situation. Focus on current process, pain and impact.
+obj: Use a short needs ladder; Listen for real needs; Record needs in the CRM
+expl: **Needs ladder (3-5 minutes):** Situation → Pain → Impact → Goal.
+- Situation: "How do you handle X today?"
+- Pain: "What is hardest about that?"
+- Impact: "How often and what does it cost?"
+- Goal: "What would you like to change?"
+**Paraphrase each answer.** Note numbers and emotion.
+**Qualify lightly:** who decides, when, rough budget range if natural.
+**Stop discovery** when you can articulate their need and decide the next step.
+why: A relevant pitch and next step depend on real needs.
+ex: Insurance advisors begin with family and income questions before suggesting plans.
+demo: "How do you track enquiries?" "Excel." "What happens when one is missed?" "We lose that student." "How many a month?" "Maybe ten." "What would you like instead?" "An automatic reminder."
+pro: "Let me make sure I understood."|"What would you like to change first?"
+mist: Pitching before asking; Stacked questions; Ignoring the answer; No notes
+best: One question at a time; Paraphrase; Note numbers; Link pitch to their words
+B: What is the needs ladder? => Situation, pain, impact, goal.
+B: How many questions at once? => One.
+B: What should you do after an answer? => Paraphrase.
+B: What should you record? => Needs, numbers and next step.
+B: When do you stop discovery? => When you understand the need enough to propose a next step.
+I: Write a situation question. => "How do you handle follow-ups today?"
+I: Write an impact question. => "What happens when a follow-up is missed?"
+I: Why note numbers? => They support value and later proposals.
+I: What if they give short answers? => Use warm probing questions.
+I: How do you ask about decision-makers? => "Who else is involved in choosing tools like this?"
+A: Plan a 5-minute discovery for a payroll product. => Four to six questions in ladder order.
+A: A customer says "no problem here". Explore. => Ask about last month's issues and what they would improve.
+A: How do you adjust discovery for a senior executive? => Ask fewer, higher-level questions on priorities, impact and decision timing, and keep your pace crisp.
+A: Evaluate a call for discovery quality. => Count open questions and paraphrases.
+A: How do you record needs in CRM? => Fields and customer quotes.
+iv: How do you find out what a prospect needs?|What questions do you ask in the first call?
+asg: Role-play a 5-minute needs discovery and write a CRM note in the standard format.
+sol: Notes include situation, pain, impact, goal, decision process and next step.
+====
+id: 4.05
+title: Discovery Questions for Cold Calls
+level: 04-COLD-CALLING
+intro: Good discovery questions are open, short and sequenced. A prepared bank helps you stay calm and relevant.
+obj: Build a question bank by category; Sequence questions naturally; Avoid leading or stacked questions
+expl: **Categories and examples**
+- Process: "Walk me through how you do this today."
+- Pain: "What is the most frustrating part?"
+- Impact: "How much time or money does that cost?"
+- Priority: "How important is solving this this quarter?"
+- Decision: "Who else will weigh in?"
+- Timing: "When would you ideally like this fixed?"
+- Budget (gently): "To suggest the right option, what range is realistic?"
+**Rules:** ask one at a time; follow the answer; explain sensitive questions; silence is fine.
+**Avoid:** "Don't you think...", multiple questions in one breath.
+why: Quality questions produce qualified meetings and better pitches.
+ex: Consultative sales teams document question banks per persona.
+demo: A five-question flow: process → pain → impact → priority → next step.
+pro: "What would a great outcome look like?"|"Who else should be part of the conversation?"
+mist: Interrogation; Leading questions; Yes/no only; Not listening
+best: Prepare 10 and use 4-5; Link questions to answers; Summarise
+B: Name three question categories. => Process, pain, impact (also priority, decision, timing, budget).
+B: What is a leading question? => One that suggests the answer.
+B: Why one at a time? => It gives space for a full answer.
+B: What is a good impact question? => "How much time does that cost?"
+B: How do you ask about budget? => Gently, with a reason.
+I: Convert "Is your process bad?" into a neutral question. => "How well is your current process working?"
+I: Why explain sensitive questions? => It builds comfort.
+I: What is a priority question for? => To see urgency.
+I: How do you probe a vague answer? => Ask for an example or number.
+I: Why summarise? => To confirm understanding.
+A: Create a 10-question bank for a school-software product. => Write ten questions across process, pain, impact, priority, decision, timing and budget, for example how do you collect fees and what happens when a payment is late.
+A: Handle a customer who dislikes questions. => Share value and ask fewer, sharper questions.
+A: Sequence questions for a CEO with 5 minutes. => Use three or four questions: top priority, impact in numbers and who decides, then propose a short next step.
+A: Evaluate question quality in a recording. => Open vs closed ratio.
+A: How do you adapt to different personas? => Change wording and focus.
+iv: What discovery questions do you ask?|How do you avoid interrogating the customer?
+asg: Build a 10-question bank for your product and test five in role-plays.
+sol: Questions cover categories and flow logically; role-play shows follow-ups.
+====
+id: 4.06
+title: Pitching on a Cold Call
+level: 04-COLD-CALLING
+intro: A cold-call pitch is a 30-second statement of how your product solves the specific problem the customer described. It follows discovery, not the other way round.
+obj: Deliver a 30-second FAB pitch; Link benefits to the customer's words; End with a clear next step
+expl: **Pitch structure:** Recap their need → one feature-advantage-benefit → proof (if true) → next step question.
+**Example:** "You said chasing fees takes hours. BrightPay sends reminders and payment links automatically, so your team stops chasing and fees arrive earlier. Would a 15-minute demo on Thursday help?"
+**Keep short:** one benefit per call; offer more in the demo.
+**Proof:** true results or references only.
+**Adapt:** change wording to their role and industry.
+why: A tailored pitch converts interest into a meeting.
+ex: Insurance and SaaS callers pitch one benefit and ask for a meeting.
+demo: Customer: "We lose students from missed follow-ups." Pitch: "Our CRM reminds your team of every follow-up so no student is missed. Would you like to see it for 15 minutes tomorrow?"
+pro: "Based on what you said..."|"Would it help to see it?"
+mist: Long feature lists; Generic claims; No ask; Talking over objections
+best: Recap first; One benefit; True proof; Ask
+B: What is the pitch structure? => Recap, FAB, proof, next step.
+B: How long should the pitch be? => About 30 seconds.
+B: What should proof be? => True and specific.
+B: How many benefits per call? => One or two.
+B: How should it end? => With a next-step question.
+I: Convert a feature to a pitch. => Add advantage and benefit linked to their need.
+I: Why recap first? => It proves you listened.
+I: What if they interrupt? => Pause and answer.
+I: Why avoid long pitches on calls? => Attention fades and objections go unvoiced.
+I: How do you adjust for a technical buyer? => Add integration and security notes.
+A: Write 30-second pitches for two personas. => Write one 30-second pitch for an owner focused on revenue and control, and another for a manager focused on time saved and less workload.
+A: A customer says "I know what you do." What now? => Ask what they know and what they would like to see.
+A: How do you handle a skeptical reaction mid-pitch? => Acknowledge and ask what concerns them.
+A: Evaluate a pitch recording. => Relevance, brevity, clarity, ask.
+A: How do you pitch to a group on speaker? => Address roles and keep it concise.
+iv: Pitch your product in 30 seconds.|How do you tailor a pitch?
+asg: Record 30-second pitches for two different customer needs and evaluate them.
+sol: Pitches differ by need, are under 30 seconds and end with a clear ask.
+====
+id: 4.07
+title: Handling Rejection on Calls
+level: 04-COLD-CALLING
+intro: Most cold calls end in no. Rejection is a normal part of the process; how you respond determines your results and well-being.
+obj: Reframe rejection as data; Use a short post-call reset routine; Learn from patterns
+expl: **Mindset:** a no usually means wrong time or fit, not a judgement of you.
+**Immediate response:** thank them, ask one learning question if suitable ("May I ask what made it not a fit?"), log the reason.
+**Reset routine (60-120 seconds):** breathe, stand, water, note one learning, start the next call.
+**Pattern review (weekly):** list top reasons for no and adjust targeting or script.
+**Support:** share tough calls with colleagues, celebrate process goals.
+**When rejection is rude:** end politely, do not argue, take a break.
+why: Resilience keeps your call volume and quality steady.
+ex: Sales teams hold weekly sessions to share objections and wins.
+demo: Customer: "Not interested." BDA: "Understood, thank you. Is it timing or relevance?" ... logs: "Using competitor; revisit in March."
+pro: "Thank you for your time."|"May I check back in a few months?"
+mist: Taking it personally; Arguing; Skipping the log; Calling again straight after a rude call without a reset
+best: Track reasons; Reset; Celebrate effort; Seek coaching
+B: What does a "no" usually mean? => Wrong time or fit.
+B: What should you do after rejection? => Thank them and log the reason.
+B: What is a reset routine? => A short break to recover composure.
+B: Should you argue? => No.
+B: Why review reasons weekly? => To find patterns.
+I: Give a learning question after a no. => "May I ask what made it not a fit?"
+I: How do you handle a rude customer? => End politely and take a break.
+I: Why log the reason? => Data guides improvement.
+I: How do you stay motivated? => Focus on process goals.
+I: Who can support you? => Manager and peers.
+A: Plan a 3-minute reset. => Breath, movement, note, next call.
+A: A BDA gets 20 nos in a row. What do you advise? => Check list quality, script and timing; take a break; review calls with a mentor.
+A: Turn rejection data into script changes. => Address top reasons earlier.
+A: How do you separate self-worth from results? => Focus on controllable actions.
+A: Measure resilience. => Calls per day and quality after setbacks.
+iv: How do you handle rejection?|Tell me about a time you were told no.
+asg: Keep a one-week rejection log (practice or real), group reasons and propose three script changes.
+sol: Log has categories with counts and changes target the top reasons.
+====
+id: 4.08
+title: Handling Objections on Calls
+level: 04-COLD-CALLING
+intro: On cold calls, objections come quickly and are often reflexive. A calm, short response can reopen the conversation.
+obj: Respond to the 10 common call objections; Use LAAR in under 20 seconds; Know when to stop
+expl: **Short LAAR for calls:** Acknowledge in a phrase → ask one question → give one line of value → ask for a small step.
+**Quick map**
+- "Not interested" → "Understood. Is it timing or relevance?"
+- "Busy" → "When is better?"
+- "Send details" → "Happy to. What should I include?"
+- "Using someone else" → "How is it working?"
+- "Too expensive" → "Compared to what?"
+**Know when to stop:** after two polite attempts or a clear no.
+**Log** the objection and outcome.
+Level 5 gives full scripts for each.
+why: Many meetings are booked after a first objection is handled well.
+ex: Call centres train agents on short, tested replies.
+demo: "Not interested." "Understood, thank you. May I ask if it is timing or relevance?" "We have a system." "Great. If it stops meeting your needs, may I send a short note?"
+pro: "That is fair."|"May I ask what you currently use?"
+mist: Arguing; Repeating the pitch; Ignoring the reply; Pushing after a clear no
+best: Pause; Empathise; Ask; Offer a small step
+B: What is LAAR? => Listen, acknowledge, ask, respond.
+B: How long should a response be? => Under about 20 seconds.
+B: What to say to "send details"? => Ask what to include and set a follow-up time.
+B: When do you stop? => After two polite attempts or a clear no.
+B: Should you log objections? => Yes.
+I: Respond to "Busy". => "Understood. What time would suit you better?"
+I: Respond to "Using a competitor". => Ask how it is working and what they would change.
+I: Why ask a question? => To find the real concern.
+I: What is a small step? => A short call or sending a one-page summary.
+I: How do you recover from a bad response? => Apologise briefly and continue.
+A: Role-play three objections in one call. => Use LAAR each time.
+A: A customer says "no" firmly. What next? => Thank them and end gracefully.
+A: Log objections for a week and analyse. => Group the objections by type, count them, note which responses worked and update your scripts for the most common ones.
+A: Adapt replies for senior people. => Use shorter replies, acknowledge their time, give one clear value point and propose a small, specific next step.
+A: Evaluate a call on objection handling. => Use the rubric to check whether you listened, acknowledged, asked a question, gave a brief answer and confirmed it helped.
+iv: How do you respond to "not interested"?|Give a quick reply to "send me details".
+asg: Prepare and record short replies to eight objections.
+sol: Each reply is under 20 seconds, empathic, includes a question and a small next step.
+====
+id: 4.09
+title: Securing the Next Step
+level: 04-COLD-CALLING
+intro: The goal of most cold calls is a clear next step: a meeting, demo, call or a promised follow-up with a date.
+obj: Ask for a specific next step; Offer two time options; Confirm and log it
+expl: **Next-step ladder:** meeting/demo (best) → follow-up call with a date → permission to send information plus a callback → referral to the right person.
+**Formula:** summarise → propose → offer two options → confirm.
+"So the priority is reducing late fees. I would like to show you the app in 15 minutes. Would Thursday at 4 or Friday at 11 be better?"
+**Confirm:** repeat date, time and channel; send invite or message right away.
+**Reduce no-shows:** reminders, short agenda, easy join link.
+**If no step:** log the reason and schedule a nurture touch.
+why: A call without a next step usually fades.
+ex: SDR teams measure meetings booked and show-up rate.
+demo: "I will send an invite for Thursday 4 pm and a WhatsApp reminder the day before. Does that work?"
+pro: "Would Thursday or Friday be easier?"|"I will send the invite right after this call."
+mist: Vague endings like "I will call sometime"; No confirmation; Forgetting to send the invite; Not logging
+best: Two options; Confirm; Send immediately; Log with a task
+B: What is a next step? => A specific agreed action with a date.
+B: What is a two-option close? => Offering two times to choose from.
+B: What should you do after agreeing? => Send confirmation.
+B: What if there is no next step? => Log the reason and plan a nurture touch.
+B: Why remind customers? => To reduce no-shows.
+I: Write a next-step line for a demo. => "Would Thursday at 4 or Friday at 11 suit you?"
+I: Rank next steps by strength. => Meeting, dated call, permission to send info.
+I: How do you handle "I will call you"? => Agree a date anyway.
+I: Why summarise before asking? => It links the step to their need.
+I: What do you record in CRM? => Date, channel, attendees, goal.
+A: A lead says "send details" but is warm. How do you secure a step? => Ask what to send and agree a call to review it.
+A: How do you book a meeting with two stakeholders? => Ask for availability or propose options.
+A: Improve a show-up rate of 50 percent. => Reminders, shorter slots, value in the invite.
+A: Evaluate a call recording for the ask. => Was it specific and confirmed?
+A: Handle a customer who accepts but later ghosts. => Follow up with value and a new time.
+iv: How do you end a cold call?|How do you get a meeting booked?
+asg: Practise five calls ending with a booked next step and record how you confirmed each.
+sol: Each call ends with a date, time, channel and confirmation message.
+====
+id: 4.10
+title: Closing Calls Professionally
+level: 04-COLD-CALLING
+intro: How you end a call affects the relationship, the next step and your notes. A professional close is warm, brief and clear.
+obj: Summarise and thank; Restate the next step; Log the call within minutes
+expl: **Closing script:** "Thank you for your time, Mr Joshi. To summarise: you want to reduce late fees, and I will show the app on Thursday at 4. I will send the invite now. Have a good day."
+**Tone:** warm and unhurried; do not rush off.
+**After the call (2 minutes):** log notes, outcome, next step, tasks; send promised messages.
+**If the call was negative:** still close politely and log the reason.
+**Review:** note one thing that went well and one improvement.
+why: A good close builds goodwill and ensures follow-through.
+ex: Contact centres require closing scripts and call wrap-up codes.
+demo: Wrap-up note: "03-Dec, 10:20. Spoke to Mr Joshi, owner of ABC Coaching. 120 students. Late fees an issue. Demo Thu 4 pm. Send invite and WhatsApp reminder."
+pro: "Thank you for your time today."|"I will send that across right away."
+mist: Ending abruptly; Not confirming; Delaying notes; Forgetting promises
+best: Summarise; Thank; Log immediately; Do what you promised
+B: What does a closing include? => Thanks, summary and next step.
+B: When should you log notes? => Immediately after.
+B: What if the call was negative? => Close politely and log the reason.
+B: What should the tone be? => Warm.
+B: Why send promised messages quickly? => Builds trust.
+I: Write a closing line for a demo booking. => "I will send the invite for Thursday at 4 now."
+I: What goes into a call note? => Date, person, need, outcome, next step.
+I: Why review each call? => To improve.
+I: How to close when you must end the call? => Apologise and propose a callback.
+I: What is a wrap-up code? => A category label for the call outcome.
+A: Create a call-note template. => Fields for outcome, needs, next step.
+A: A call overran. How do you close politely? => Summarise and propose a follow-up.
+A: How do you ensure promises are not forgotten? => Tasks in CRM with dates.
+A: Evaluate a closing from a recording. => Check whether the closing thanked the customer, summarised the agreement, confirmed the next step and was warm and brief.
+A: Handle a customer who keeps talking at the end. => Politely summarise and end.
+iv: How do you end a call?|What do you do immediately after a call?
+asg: Write call-closing scripts for three outcomes (booked, callback, no) and a note template.
+sol: Scripts are polite and clear and the template captures key facts.

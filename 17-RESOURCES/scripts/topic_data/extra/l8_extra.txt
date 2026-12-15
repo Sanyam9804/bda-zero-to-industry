@@ -1,0 +1,154 @@
+id: 8.01
+extra: **Worked example – choosing between three audiences for TeamPayroll (payroll and attendance software).**
+| Audience | Need (1-5) | Budget (1-5) | Reach (1-5) | Size (1-5) | Total |
+|---|---|---|---|---|---|
+| HR managers at 50-200-person manufacturers | 5 | 4 | 4 | 4 | 17 |
+| Owners of 5-person retail shops | 2 | 1 | 4 | 5 | 12 |
+| CFOs of 2,000-person firms | 4 | 5 | 1 | 2 | 12 |
+Decision: start with manufacturers (17), test with 50 contacts, review reply and meeting rates after two weeks.
+**One-page audience brief checklist:** who they are (role, industry, size, city); the problem in their words; triggers; where to reach them (LinkedIn, association lists, events); the first message; the measure of success (for example 8 percent reply, 3 meetings per 50 contacts).
+**Scenario:** your first 50 contacts give 1 reply. Do not abandon the audience at once: check list accuracy, the message and the channel before changing the audience. Change one thing at a time and measure again.
+====
+id: 8.02
+extra: **Worked example – segmenting the 200-lead practice dataset.**
+Step 1: choose attributes available in the data (Industry, City, Expected Value).
+Step 2: create value tiers: A = 1,50,000 and above; B = 70,000 to 1,49,999; C = below 70,000. In Excel use =IFS(N2>=150000,"A",N2>=70000,"B",TRUE,"C").
+Step 3: count each tier with COUNTIF and sum values with SUMIFS.
+Step 4: write one message per tier. Tier A: senior contact, ROI and pilot offer. Tier B: short demo invitation. Tier C: self-serve video and email nurture.
+**Segment profile card:** name, size of the segment (count), typical need, best channel, message angle, success measure, owner.
+**Pitfalls:** more than five segments is hard to run; a segment must be large enough to act on; segment names must be shared so CRM filters work.
+**Scenario:** two segments respond equally but one has twice the deal value. Prioritise the higher-value segment for personal outreach and automate the other.
+====
+id: 8.03
+extra: **Worked example – a quick market-size estimate (illustrative numbers).**
+Product: fee-reminder app for coaching centres in one city.
+- Number of centres (from directories and association lists): 800.
+- Share that fit your ICP (50-500 students, fees collected monthly): 40 percent = 320.
+- Annual price: ₹24,000.
+- Serviceable market: 320 × ₹24,000 = ₹76,80,000 a year.
+- Realistic first-year share: 5 percent of 320 = 16 customers = ₹3,84,000.
+Write every assumption beside the number so a manager can challenge it.
+**Research method:** (1) list sources, (2) record the date, (3) triangulate two sources for key numbers, (4) mark each fact as verified or assumed.
+**Trigger examples worth tracking:** new regulation, a competitor shutting down, a festival or exam season, a new branch opening.
+**Scenario:** two sources disagree on the number of centres by 30 percent. Use the lower one for planning and note the range.
+====
+id: 8.04
+extra: **Worked example – a fair comparison sheet (fictional vendors).**
+| Item | Us | Vendor A | Vendor B |
+|---|---|---|---|
+| Monthly price (public) | ₹1,999 | ₹1,500 | ₹2,500 |
+| Reminders | Yes | Yes | Yes |
+| Payment links | Yes | No | Yes |
+| Regional-language messages | Yes | No | No |
+| Support | Phone and chat | Email | Chat |
+| Source and date | internal | website, 3 Dec | website, 3 Dec |
+Honest reading: Vendor A is cheaper but lacks payment links; Vendor B is costlier. Our difference is regional-language messages. Use that as a question ("How important are messages in the parents' language?") not as an attack.
+**Ethics checklist:** only public information; no confidential documents from ex-employees; no unverified claims; cite source and date; update quarterly.
+**Scenario:** a customer says a competitor is "much better". Ask what they like, acknowledge real strengths and focus on the customer's needs.
+====
+id: 8.05
+extra: **Worked example – a 10-day LinkedIn routine for a BDA (15 minutes a day).**
+- Day 1: refine headline ("I help coaching centres collect fees on time") and about section.
+- Day 2: save a search (title: owner or director; industry: education; city: your target).
+- Days 3-5: send 10 personalised connection notes a day within your plan limits.
+- Day 6: thank new connections with a question.
+- Day 7: comment on five relevant posts.
+- Days 8-9: share a short useful post or checklist.
+- Day 10: review acceptance and reply rates; move warm contacts to email or a call.
+**Sample metrics from 30 notes:** 12 accepted (40 percent), 4 replies (13 percent), 2 meetings. Adjust notes if acceptance is under 20 percent.
+**Rules to remember:** do not scrape or use unauthorised automation; do not misrepresent who you are; respect connection limits.
+**Scenario:** a prospect accepts but ignores your question. Wait a week, then send a short resource with no new ask.
+====
+id: 8.06
+extra: **Worked example – turning a directory into a clean list (20 minutes for 10 leads).**
+1. Search "coaching centres" plus the city; note 10 names.
+2. For each, open the website or listing and confirm it is still operating.
+3. Capture owner or contact name from the website; if absent, flag as "find contact".
+4. Check size indicators (number of branches, student count if public).
+5. Record source ("Directory"), date and a fit note.
+6. Score with the ICP rule; keep only 6 or higher for calling.
+**Typical results:** of 10 listings, 7 are operating, 4 have a named contact, 3 meet the ICP. Plan for attrition.
+**Quality metrics to track:** operating rate, contact-found rate, ICP-fit rate, wrong-number rate.
+**Compliance reminders:** respect the site's terms, do not bulk copy; check numbers against internal do-not-call lists before promotional calls.
+**Scenario:** a listing shows a number but the person says they never gave it. Apologise, remove it and note the source as unreliable.
+====
+id: 8.07
+extra: **Worked example – testing a data vendor sample (fictional).**
+Vendor quotes ₹8 per record for 5,000 records (₹40,000). You request 50 sample records and check them:
+- Valid emails: 40 of 50 = 80 percent.
+- Correct phone numbers: 35 of 50 = 70 percent.
+- Right role: 30 of 50 = 60 percent.
+- Records usable (all three): about 25 of 50 = 50 percent.
+Effective cost per usable record: ₹8 ÷ 0.5 = ₹16. For 5,000 records you would get about 2,500 usable at a total of ₹40,000.
+**Decision rule:** buy only if the usable rate and price meet your target and the vendor can explain data sources and opt-out handling.
+**Due-diligence questions:** where does the data come from? how often is it refreshed? what consent or legal basis is used? can records be removed on request? what are the licence limits?
+**Scenario:** the vendor refuses to disclose sources. Treat it as a risk and escalate to compliance before any purchase.
+====
+id: 8.08
+extra: **Worked example – a 15-minute account note (fictional hotel group).**
+| Line | Note |
+|---|---|
+| 1 What they do | Four mid-range hotels in Goa and Pune |
+| 2 Size | About 250 staff (LinkedIn estimate) |
+| 3 Trigger | Job post for a front-office manager on 5 Dec |
+| 4 Likely pain | Shift rostering and attendance across properties |
+| 5 Contacts | Operations Head (influencer), HR Manager (user), Finance Head (budget) |
+| 6 Opening line | "I saw you are hiring a front-office manager; teams growing across properties often struggle with shift scheduling." |
+**Time plan:** 3 minutes website, 4 minutes LinkedIn, 3 minutes news and jobs, 3 minutes writing the note, 2 minutes saving to CRM.
+**Quality check:** every fact has a source; no personal or family details; the opening line connects the trigger to a plausible pain without exaggeration.
+**Scenario:** you find nothing recent. Use an industry-level insight and a question instead of inventing a trigger.
+====
+id: 8.09
+extra: **Worked example – mapping buyers in a 120-employee factory.**
+| Role | Likely title | Cares about | How you find them |
+|---|---|---|---|
+| Champion | HR Manager | fewer payroll errors | LinkedIn, website |
+| Economic buyer | Finance Head or Owner | cost, compliance | LinkedIn, ask champion |
+| Influencer | Operations Head | shift attendance accuracy | website, referral |
+| Technical | IT or admin | integration with biometric devices | ask champion |
+**Approach:** call the champion first; ask "Who else would need to see this?"; request a joint call with Finance for the second meeting.
+**Gatekeeper script:** "Good morning, I am Riya from TeamPayroll. I would like to reach the person who looks after payroll decisions. Could you help me?" Be honest about the purpose and thank them.
+**Pitfalls:** guessing emails; contacting only one person; calling the owner directly when the process clearly goes through HR.
+**Scenario:** the contact says "I do not decide". Ask how decisions are made and offer a short summary they can forward.
+====
+id: 8.10
+extra: **Worked example – scoring three leads with the TeamPayroll model (max 10).**
+| Lead | Size | Industry | City | Role | Trigger | Total |
+|---|---|---|---|---|---|---|
+| A: 120 staff, manufacturing, Pune, HR Manager, hiring HR | 4 | 2 | 1 | 1 | 2 | 10 Hot |
+| B: 15 staff, retail, Pune, owner, no news | 2 | 2 | 1 | 1 | 0 | 6 Warm |
+| C: 900 staff, finance, Jaipur, analyst, no news | 0 | 0 | 0 | 0 | 0 | 0 Cold |
+Excel idea: add a helper column for each criterion with IF or IFS and sum them. Use COUNTIF on the total to count Hot, Warm and Cold.
+**Calibration:** after a month compare average scores of leads that booked meetings with those that did not; if hot leads do not convert more, adjust weights.
+**Scenario:** a cold-scored lead replies enthusiastically. Re-score with the new intent information and act on it.
+====
+id: 8.11
+extra: **Worked example – messaging matrix for TeamPayroll.**
+| Persona | Pain | Benefit | Proof | Likely objection | Response |
+|---|---|---|---|---|---|
+| HR Manager | month-end errors | payslips in minutes | demo with their data | "staff will not learn it" | one-session training |
+| Finance Head | compliance risk | audit-ready reports | sample report | "price" | ROI example |
+| Owner | lack of control | one dashboard | trial | "no time" | short guided setup |
+**ICP one-pager sections:** who fits, who does not, triggers, buying roles, price range, best channels, example accounts.
+**Validation:** review with three real conversations; remove anything you cannot observe.
+**Scenario:** outcomes show your best customers are 200-400 employees, not 20-200. Update the ICP and the scoring weights.
+====
+id: 8.12
+extra: **Worked example – qualifying one lead step by step.**
+1. Research score: manufacturing, 120 staff, Pune, HR Manager contact = 8 before calling.
+2. Call: "How do you capture attendance today?" ("Biometric plus Excel.") "What goes wrong at month-end?" ("Overtime mismatches; three days of fixing.")
+3. Authority: "Who else will be involved?" ("Finance Head approves.")
+4. Timeline and budget: "When would you like this running?" ("Before April.") "What range have you planned?" ("Around ₹15,000 a month.")
+5. Update score to 10 and record BANT quotes.
+6. Action: book a demo with HR and Finance within 48 hours.
+**Decision table:** 8-10 meeting in 48 hours; 5-7 tailored email and call in a week; 0-4 nurture list.
+**Scenario:** the lead has need but refuses to discuss budget. Share a pricing range, ask what would make the decision easy, and keep the lead warm.
+====
+id: 8.13
+extra: **Responsible prospecting checklist (awareness level, not legal advice).**
+Before a campaign: Is the source lawful and recorded? Are numbers screened against the company's do-not-contact lists? Is the message honest about who you are? Is there a way to opt out? Are you collecting only the data you need?
+During: use approved scripts and channels; honour calling hours set by your employer and applicable rules; record opt-outs the same day.
+After: update suppression lists; delete or correct data on valid request through the company process; report any complaint to your manager.
+**Scenario A:** a prospect says "Where did you get my number?" Answer honestly with the source, apologise if appropriate, and offer to remove them.
+**Scenario B:** a colleague wants to send bulk WhatsApp messages to a purchased list. Raise consent and platform rules with the manager or compliance team before sending anything.
+**Remember:** rules, timelines and enforcement are evolving. Treat this topic as awareness and rely on your employer's compliance guidance and official sources such as the regulators' websites.

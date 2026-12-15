@@ -1,0 +1,423 @@
+id: 12.01
+title: Daily Sales Planning
+level: 12-SALES-PERFORMANCE
+intro: A good day is planned the evening before. Planning protects your best hours for the work that moves deals.
+obj: Build a daily plan; Protect call blocks; Review at day end
+expl: **Evening plan (10 minutes):** top 10 follow-ups; new leads to contact; demos and meetings; admin tasks; learning slot.
+**Time blocks (example):** 9:30 review CRM; 10:00-12:00 calls; 12:00 research; 2:00 emails and messages; 3:30 demos; 5:30 CRM and report.
+**Priority rule:** hot leads and promised follow-ups first.
+**End-of-day review:** what happened, numbers, tomorrow's plan.
+**Tools:** CRM views, calendar, notes.
+why: Planning reduces reactive work.
+ex: Sales teams hold short morning stand-ups.
+demo: A planned day yields 12 follow-ups done, 55 calls and a report sent by 6 pm.
+pro: "I plan my day the evening before."|"I protect my call blocks."
+mist: Starting with email; No priorities; Skipping the review; Overbooking
+best: Evening plan; Blocks; Priority rule; Review
+B: When do you plan the day? => The evening before.
+B: What is a time block? => A reserved period.
+B: What goes first? => Hot leads and promised follow-ups.
+B: What do you do at day end? => Review and plan.
+B: Which tool shows tasks? => CRM.
+I: Draft a time-block plan. => As in the example.
+I: Why protect call blocks? => Avoid distractions.
+I: What to do if a meeting overruns? => Adjust and reschedule.
+I: How do you choose the top 10 follow-ups? => By value and due date.
+I: Why include a learning slot? => Growth.
+A: Plan a day with 12 follow-ups, 40 calls and 2 demos. => Block time for follow-ups first, then two call blocks totalling about 40 dials, schedule two demos and place admin and CRM updates around them.
+A: You start the day with an unexpected escalation. Adjust. => Triage: handle customer problems first, then hot leads, then everything else; reschedule rather than drop planned follow-ups.
+A: Design a weekly planning template. => Create a table of days with columns for top priorities, call blocks, meetings, follow-ups, learning and a Friday review.
+A: Evaluate your plan after a week. => Compare plan with outcomes.
+A: Coach a new joiner on planning. => Teach them to plan the evening before, set blocks, prioritise by value and due date, and review the day with numbers.
+iv: How do you plan your day?|How do you prioritise?
+asg: Create a one-week plan with time blocks and a day-end review.
+sol: Plan has call blocks, follow-ups and reviews.
+====
+id: 12.02
+title: Target Management
+level: 12-SALES-PERFORMANCE
+intro: Targets become manageable when broken into weekly and daily numbers and tracked honestly.
+obj: Break down targets; Track progress; Ask for help early
+expl: **Backward plan:** revenue target → deals → meetings → qualified leads → calls (using your own ratios).
+**Weekly checkpoints:** compare with plan; adjust.
+**Forecast:** weighted pipeline.
+**When behind:** find the weakest stage; increase the right activity; ask for coaching.
+**When ahead:** build next month's pipeline.
+**Report honestly.**
+why: Targets drive priorities and reviews.
+ex: Monthly and quarterly targets are standard.
+demo: ₹4,40,000 over 22 days is ₹20,000 per day; at ₹22,000 per deal you need about one deal a day.
+pro: "I review my target weekly."|"I told my manager early that I was behind."
+mist: No breakdown; Late checks; Hiding shortfalls; Only chasing revenue
+best: Backward plan; Weekly check; Honest reports
+B: What is backward planning? => Working from target to activity.
+B: How often to check progress? => Weekly.
+B: What to do if behind? => Find the weak stage and ask for help.
+B: What to do if ahead? => Build pipeline.
+B: Should you hide shortfalls? => No.
+I: ₹4,40,000 over 22 days. => ₹20,000 a day.
+I: Deals needed at ₹22,000. => 20 deals.
+I: What is a leading indicator? => Activity metric.
+I: Why use weighted pipeline? => Realistic forecast.
+I: What is a stretch target? => An ambitious goal above the baseline.
+A: Build a plan for a ₹6,00,000 target. => Work backwards: 30 deals at ₹20,000 means 30 deals, then use your ratios to get meetings, qualified leads and calls, and divide by working days.
+A: You are at 40 percent halfway through the month. Plan. => Increase activity and coaching.
+A: Present a target status to your manager. => Share the actual number, the gap, the main cause and your plan with dates and the help you need.
+A: Compare committed and stretch targets. => A committed target is the dependable baseline; a stretch target is an aspirational goal, and teams should treat them differently in forecasting.
+A: Evaluate fairness of a target. => Check whether territory, lead quality and ramp-up time were similar, and compare targets with historical results.
+iv: How do you manage your target?|What if you are behind?
+asg: Create a target breakdown and weekly checkpoint sheet.
+sol: Numbers flow from target to daily activity.
+====
+id: 12.03
+title: Productivity and Time Management
+level: 12-SALES-PERFORMANCE
+intro: Productivity is doing the right work in the time available. A BDA's day is full of interruptions, so structure matters.
+obj: Use time-blocking; Batch tasks; Reduce distractions
+expl: **Techniques:** time-blocking; batching (calls together, emails together); focus sprints (25 minutes work, 5 minutes break); do the hardest task first; phone notifications off during blocks.
+**Prepare before blocks:** list, scripts, CRM open.
+**Say no politely** to non-urgent interruptions.
+**Measure:** outcomes per hour, not hours.
+why: Productive hours create results.
+ex: Sales teams use call blitz sessions.
+demo: A 90-minute call block with 25-minute sprints yields more connects than scattered calls.
+pro: "I batch my calls."|"I switch off notifications during blocks."
+mist: Multitasking; Open inboxes during calls; No breaks; No preparation
+best: Blocks; Batch; Sprints; Prepare
+B: What is time-blocking? => Reserving periods for tasks.
+B: What is batching? => Grouping similar tasks.
+B: What is a focus sprint? => A short focused work period.
+B: Should you multitask? => No.
+B: What to switch off? => Notifications.
+I: Plan a 90-minute call block. => Sprints and breaks.
+I: Why prepare first? => Reduce delays.
+I: How to handle interruptions? => Defer politely.
+I: What should you measure? => Outcomes.
+I: Why take breaks? => Sustain focus.
+A: Redesign a chaotic day. => Replace a reactive day with planned blocks: calls together, emails together, admin at set times and a final CRM review.
+A: A manager interrupts often. Respond. => Politely agree communication windows for non-urgent requests, and keep call blocks protected while remaining responsive for urgent matters.
+A: Compare two days' productivity. => Compare outcomes per working hour, such as meetings or deals per hour, rather than only hours worked.
+A: Build a personal productivity rule set. => Write five rules such as plan the evening before, batch calls, switch off notifications, reset between calls and review daily.
+A: Evaluate a week for time waste. => Log activity in 30-minute slots for a week, classify each as productive, support or waste, and remove or shorten the waste.
+iv: How do you manage your time?|How do you stay focused?
+asg: Keep a time log for two days and propose three improvements.
+sol: Log shows categories and improvements target the biggest waste.
+====
+id: 12.04
+title: Managing Rejection and Stress
+level: 12-SALES-PERFORMANCE
+intro: Sales involves frequent rejection and pressure. Managing both protects performance and well-being.
+obj: Reframe rejection; Use quick resets; Recognise burnout signs and seek support
+expl: **Rejection:** treat as data; log reasons; focus on process goals; celebrate small wins.
+**Reset routine:** breathe, stand, drink water, note a learning, continue.
+**Stress habits:** sleep, movement, breaks, boundaries, healthy meals.
+**Talk early:** if targets are unrealistic or you feel overwhelmed, speak to a manager or trusted person.
+**Burnout signs:** exhaustion, cynicism, falling performance, dread of work.
+**Support:** peers, mentors, employer wellbeing resources.
+why: Sustainable performance beats short bursts.
+ex: Many teams run peer-support sessions.
+demo: After three rejections, take a 2-minute reset and write one learning.
+pro: "I log what I learn from every no."|"I told my manager when the workload became unrealistic."
+mist: Suppressing stress; Overworking; Isolating; Blaming customers
+best: Reset; Habits; Talk early; Support
+B: How should you treat rejection? => As data.
+B: What is a reset routine? => A short recovery break.
+B: Name a stress habit. => Sleep.
+B: When to speak up? => Early.
+B: Name a burnout sign. => Exhaustion.
+I: What are process goals? => Controllable actions.
+I: Why celebrate small wins? => Motivation.
+I: How can peers help? => Support and tips.
+I: What if targets are unrealistic? => Discuss with your manager.
+I: What resources might employers offer? => Counselling or wellbeing programmes.
+A: Plan a stress-reduction routine. => Choose habits such as consistent sleep, short breaks, a walk after lunch, a clear stop time and one conversation with a colleague each day.
+A: A colleague seems burnt out. What do you do? => Check in kindly and suggest support.
+A: Track mood and results for a week. => Note your mood, energy and results each day for a week and look for patterns linked to sleep, workload or call times.
+A: Respond to a manager's pressure ethically. => Discuss facts, state what you can deliver and what you need, and keep your behaviour ethical even under pressure.
+A: Evaluate your reset routine. => Check whether the reset actually restores your calm and call quality, and adjust its length or activities if it does not.
+iv: How do you handle rejection and pressure?|What do you do when stressed?
+asg: Write a personal plan for rejection and stress with three habits and a support plan.
+sol: Plan is specific and realistic.
+====
+id: 12.05
+title: Sales Discipline and Follow-up Discipline
+level: 12-SALES-PERFORMANCE
+intro: Discipline means doing the basics every day: calls, follow-ups and CRM updates.
+obj: Build routines; Complete every promised follow-up; Keep the CRM current
+expl: **Routines:** fixed start, call blocks, follow-up time, CRM update before leaving.
+**Follow-up rule:** every promise becomes a dated task; clear overdue tasks first each morning.
+**Checks:** end-of-day checklist (notes logged, tasks set, report sent).
+**Accountability:** share your plan with a peer.
+**Consistency:** small daily habits beat occasional bursts.
+**Metrics:** follow-up completion, CRM completeness.
+why: Discipline produces reliable results.
+ex: Top performers follow fixed routines.
+demo: End-of-day checklist: notes logged, tasks created, report sent.
+pro: "I clear overdue tasks first."|"I never leave without updating the CRM."
+mist: Skipping updates; Letting tasks slip; Inconsistent routines; Relying on memory
+best: Checklist; Tasks; Accountability; Review
+B: What is a follow-up rule? => Every promise becomes a dated task.
+B: What do you clear first each morning? => Overdue tasks.
+B: What is an end-of-day checklist? => A list of closing tasks.
+B: Why consistency? => Habits compound.
+B: Should you rely on memory? => No.
+I: Write an end-of-day checklist. => As in the demo.
+I: How do you measure discipline? => Completion rates.
+I: What is accountability? => Sharing commitments.
+I: What if you miss a task? => Do it promptly and learn.
+I: How do routines help? => Reduce decision fatigue.
+A: Design a morning routine. => Include a quick CRM review, overdue tasks, a call list, a prepared opening and a goal for the day.
+A: Overdue tasks exceed 30. What do you do? => Triage by deal value and nearness to decision, clear the highest-value items first, close dead tasks with a reason and set a rule to prevent a repeat.
+A: Build a weekly review template. => Include numbers for follow-ups, completion, pipeline changes, wins, issues and next week's priorities.
+A: Evaluate the link between discipline and results. => Compare follow-up completion and CRM completeness with conversion and revenue over several weeks to see whether disciplined habits link to outcomes.
+A: Coach a colleague. => Share a simple routine, ask them to track their checklist and review it weekly with them.
+iv: How disciplined are you?|How do you ensure you follow up?
+asg: Create a daily checklist and track it for five days.
+sol: Checklist completion log and reflection.
+====
+id: 12.06
+title: Pipeline Management
+level: 12-SALES-PERFORMANCE
+intro: A healthy pipeline has enough deals at each stage and every deal has a next step.
+obj: Review the pipeline weekly; Maintain coverage; Clean stale deals
+expl: **Weekly review (30 minutes):** deals by stage; deals with no next step; deals past expected close; new pipeline needed.
+**Coverage:** pipeline value ÷ remaining target; adjust for win rate.
+**Balance:** early-stage deals feed future months.
+**Cleaning:** close dead deals with reasons.
+**Forecast:** weighted pipeline by close month.
+**Dataset practice:** crm_deals_60.csv open pipeline ₹10,031,000; weighted ₹4,848,800.
+why: Pipeline health predicts results.
+ex: Weekly pipeline reviews are standard.
+demo: Review 60 deals: update stages, set steps for 12 with none, close 3 stale ones.
+pro: "I review my pipeline every Monday."|"I close dead deals promptly."
+mist: Stale deals; No coverage check; Optimistic stages; Neglecting early-stage
+best: Weekly; Coverage; Clean; Forecast
+B: What is coverage? => Pipeline value divided by target.
+B: What is a stale deal? => Deal with no recent activity.
+B: How often to review? => Weekly.
+B: What must each deal have? => A next step.
+B: What is weighted pipeline? => Value × probability.
+I: Coverage: pipeline ₹10,00,000 and target ₹4,00,000. => 2.5x.
+I: Why balance stages? => Future months.
+I: How do you forecast? => Weighted by close month.
+I: What do you do with a deal past its close date? => Update or close.
+I: Why record lost reasons? => Learning.
+A: Plan a pipeline review agenda. => Cover stages and values, deals without next steps, deals past close date, stale deals, coverage versus target and actions.
+A: Coverage is 1.2x. What do you do? => Increase prospecting, speed up qualification of early-stage leads and review the largest deals for ways to move them forward.
+A: Clean 60 deals. => Review each deal's stage, amount and next step, close dead deals with reasons, set dates on live deals and fix missing data.
+A: Evaluate forecast accuracy. => Compare forecasts at the start of each period with actual results, find where probabilities were off and adjust them.
+A: Present pipeline status to a manager. => Show stage counts, weighted value, coverage, risks and the actions you will take this week.
+iv: How do you manage your pipeline?|What is a healthy pipeline?
+asg: Review crm_deals_60.csv: stage counts, weighted forecast, stale deals and actions.
+sol: Counts and totals match the key and actions are specific.
+====
+id: 12.07
+title: Team Collaboration and Hand-overs
+level: 12-SALES-PERFORMANCE
+intro: Sales is a team sport. Good collaboration shares learning and keeps customers well served.
+obj: Share wins and objections; Hand over leads with notes; Support colleagues
+expl: **Share:** objections and responses, best emails, call recordings (with consent), market insights.
+**Hand-over notes:** need, stakeholders, promises, dates, risks, next step.
+**Meetings:** daily stand-up, weekly review.
+**Respect:** credit others, avoid lead-stealing, follow assignment rules.
+**Help juniors:** mentor and share templates.
+**Conflict:** discuss facts; escalate if needed.
+why: Teams that share improve faster.
+ex: Sales teams hold weekly call-review sessions.
+demo: Hand-over note: "Mr Rao, owner, 120 students, wants demo Thu 4 pm, budget ₹2,000 a month, competitor FeeEasy."
+pro: "I share objections and what worked."|"My hand-over notes are complete."
+mist: Hoarding information; Poor hand-overs; Taking credit; Ignoring juniors
+best: Share; Notes; Credit; Mentor
+B: What belongs in a hand-over note? => Need, stakeholders, promises, dates.
+B: Why share objections? => Team learning.
+B: What is a stand-up? => A short daily meeting.
+B: Should you take credit for others' work? => No.
+B: How do you help juniors? => Mentor and share.
+I: Write a hand-over note. => As in the demo.
+I: What is lead-stealing? => Taking another's lead.
+I: How do you handle conflict? => Facts and respect.
+I: Why record calls with consent? => Learning.
+I: What does a weekly review cover? => Numbers and learnings.
+A: Run a 20-minute call-review session. => Set an agenda: goal, a short call clip, feedback against a rubric, one improvement for next week and one shared tip.
+A: Two BDAs claim the same lead. Resolve. => Check rules and CRM.
+A: Build a shared objection library. => Create a table with objection, stage, root cause, effective response, example and result, and review it monthly.
+A: Evaluate a hand-over. => Check that the hand-over includes need, stakeholders, promises, dates, risks, next step and CRM notes.
+A: Mentor a new joiner for 30 days. => Plan week one shadowing, week two co-calling, week three supervised calls and week four independent calls with weekly feedback.
+iv: How do you work in a team?|Tell me about a time you helped a colleague.
+asg: Write a hand-over note and a shared objection log template.
+sol: Notes are complete; template has fields.
+====
+id: 12.08
+title: Reporting to Managers
+level: 12-SALES-PERFORMANCE
+intro: A good daily or weekly report is short, factual and useful. It builds trust and brings help when you need it.
+obj: Write a concise report; Include blockers and asks; Be honest with numbers
+expl: **Daily report format:** activity (calls, connected, qualified, meetings), outcomes, follow-ups done, blockers, tomorrow's plan, help needed.
+**Example:** "Calls 58, connected 19, qualified 4, meetings 2, follow-ups done 12 of 12. Blocker: wrong numbers in list B. Tomorrow: 5 demo preps, 40 calls to list C."
+**Weekly report:** targets vs actual, pipeline, wins, risks, learnings.
+**Honesty:** report misses with plans; never inflate.
+**Asking for help:** be specific: "Could we review two demos?"
+why: Managers coach and plan from reports.
+ex: Sales teams send end-of-day reports.
+demo: Write today's report in five lines.
+pro: "I am at 60 percent of target with 8 days left; the gap is demo-to-proposal."|"Could we review two demos?"
+mist: Long reports; Inflated numbers; No plan; No ask
+best: Facts; Short; Plan; Ask
+B: What goes in a daily report? => Activity, outcomes, blockers, plan.
+B: Should you inflate? => No.
+B: How long should it be? => Short.
+B: What to ask for? => Specific help.
+B: What is a weekly report? => Targets, pipeline, wins, risks.
+I: Write a daily report. => As in the example.
+I: Why report blockers? => Get help.
+I: How do you report a miss? => With a plan.
+I: What is a leading indicator in a report? => Activity.
+I: How do you present a pipeline? => By stage.
+A: Write a weekly report for a week with a missed target. => State the actual numbers against target, the main causes, what you learned and your recovery plan with dates and requested help.
+A: Your manager wants you to adjust numbers. Respond. => Explain that accurate reporting matters, offer to show the data and suggest a fair way to present challenges.
+A: Create a report template. => Include date, activity numbers, outcomes, follow-ups, blockers, tomorrow's plan and help needed.
+A: Evaluate a report. => Check that it is concise, accurate, matches CRM data, highlights blockers and states clear next actions.
+A: Present results in a 1:1. => Bring numbers, two wins, two issues with causes and specific requests for coaching or resources.
+iv: How do you report to your manager?|What do you do when you are behind?
+asg: Write a daily and a weekly report using sample numbers.
+sol: Reports are factual with blockers and plan.
+====
+id: 12.09
+title: Professional Ethics in Sales
+level: 12-SALES-PERFORMANCE
+intro: Ethics protects customers, your reputation and the company. Honest selling is also effective selling.
+obj: Apply honesty, privacy and fairness; Spot ethical risks; Escalate concerns
+expl: **Principles:** truthful claims; clear terms; respect for customer choice; privacy and confidentiality; fair treatment of competitors; no bribery or conflicts of interest; accurate reporting.
+**Red flags:** pressure to exaggerate, hide fees, mislead, use data without consent.
+**What to do:** refuse politely, offer an honest alternative, record, escalate to a manager or compliance.
+**Gifts and hospitality:** follow company policy.
+**Whistleblowing:** know the company's process.
+why: Trust is the long-term asset.
+ex: Companies publish codes of conduct.
+demo: A manager suggests claiming "only 2 seats left" when untrue. You decline and propose an honest message.
+pro: "I will not state that; here is an accurate alternative."|"I will check with compliance."
+mist: Small lies; Hiding terms; Misusing data; Staying silent
+best: Honest; Documented; Escalate; Know policy
+B: Name an ethical principle. => Honesty.
+B: What do you do with a red flag? => Refuse and escalate.
+B: Is hiding fees ethical? => No.
+B: What data rule applies? => Use with consent.
+B: Where to find company rules? => Code of conduct.
+I: Why is honesty effective? => Builds trust.
+I: What about gifts? => Follow policy.
+I: How to refuse politely? => Offer an honest alternative.
+I: What is a conflict of interest? => A situation where personal gain affects judgement.
+I: How do you report concerns? => Via manager or compliance.
+A: A customer asks you to hide a fee on an invoice. Respond. => Decline politely, explain that you can only invoice the real amount, and report the request to your manager if the customer insists.
+A: Draft an honest alternative message to a false claim. => Replace the false claim with an accurate statement that you can support, for example give the real seat count and the real deadline, and say it plainly.
+A: Evaluate a scenario for ethics. => Apply the decision test: is it truthful, fair, within policy and acceptable if the customer, your manager and a regulator saw it, and identify any red flags to escalate.
+A: Build a personal code. => Write five short rules, such as tell the truth, disclose fees and terms, respect a no, protect data and report problems early.
+A: Handle pressure from peers. => Stay firm and polite, explain the risk to the customer and the company, offer an honest alternative and escalate if the pressure continues.
+iv: What are your ethics in sales?|What would you do if asked to mislead a customer?
+asg: Write a personal code of conduct and respond to three ethical scenarios.
+sol: Code lists clear rules; responses are honest and constructive.
+====
+id: 12.10
+title: Customer Relationship Management Habits
+level: 12-SALES-PERFORMANCE
+intro: Relationship habits turn customers into loyal advocates: remembering details, thanking, helping and following up.
+obj: Build a relationship routine; Use CRM notes; Ask for feedback and referrals
+expl: **Habits:** thank after purchase; check in regularly; remember context from CRM; solve problems fast; share useful content; ask feedback; ask for referrals after success.
+**Calendar:** touches for key accounts.
+**Problems:** respond quickly, own it, fix, follow up.
+**Respect:** privacy, preferences, time.
+**Measure:** retention, referrals, satisfaction.
+why: Relationships drive repeat revenue.
+ex: Account managers run regular check-ins.
+demo: A quarterly check-in message: "How is it working? Here is a tip to get more from reports."
+pro: "How can we help you reach your goals?"|"If you know others who may benefit, I would value an introduction."
+mist: Only contacting to sell; Slow problem handling; Forgetting context; Asking referrals too soon
+best: Calendar; Notes; Help; Thanks
+B: Name a relationship habit. => Regular check-ins.
+B: When to ask for referrals? => After success.
+B: What helps remember context? => CRM notes.
+B: How to handle problems? => Quickly.
+B: What do you measure? => Retention.
+I: Write a check-in message. => As in the demo.
+I: Why thank customers? => Appreciation.
+I: What is feedback used for? => Improvement.
+I: How do you respect preferences? => Use preferred channels.
+I: How do you handle a complaint? => Own, fix, follow up.
+A: Plan a 12-month calendar. => Set dated touches across the year: thanks and onboarding, month-one check, quarterly value reviews, renewal preparation, renewal and a referral ask after success.
+A: A key customer is silent. What do you do? => Reach out with a short helpful message, try another channel, mention something useful, ask a simple question and involve the account manager if needed.
+A: Build a referral request. => Make it specific and easy: thank them for their success, describe the type of person who would benefit, offer to write the introduction and respect a no.
+A: Evaluate relationship health. => Look at usage, response times, complaints, renewals, payments and feedback, and mark accounts healthy, watch or at risk.
+A: Hand over to an account manager. => Write a summary of goals, stakeholders, promises, history, risks and next steps, introduce the new owner in person and stay available during the transition.
+iv: How do you build customer relationships?|How do you ask for referrals?
+asg: Create a 12-month relationship calendar for three customers.
+sol: Calendar has dated touches and purposes.
+====
+id: 12.11
+title: BDA KPIs and How Performance Is Measured
+level: 12-SALES-PERFORMANCE
+intro: KPIs and review processes vary by company. This topic explains typical measures and how to prepare, without assuming any company's numbers or pay structure.
+obj: List typical BDA KPIs; Understand quantity and quality measures; Prepare for reviews
+expl: **Typical KPIs (examples, not promises):** calls made per day; connect rate; qualified leads per week; meetings booked and held; demos completed; conversions; revenue against target; CRM completeness; follow-up completion; call-quality scores.
+**Review rhythm:** daily numbers, weekly one-to-ones, monthly target reviews, quarterly growth discussions.
+**Quality:** call reviews, customer feedback, ethical compliance.
+**Ask your employer:** targets, ramp-up period, lead sources, tools, training, how incentives (if any) work. Do not assume.
+**Prepare:** keep a log of results and learnings; bring examples.
+why: Knowing the scorecard lets you focus.
+ex: Companies share scorecards during onboarding.
+demo: Self-review: numbers against targets, two wins, two improvements, support needed.
+pro: "What are the key metrics for this role?"|"Here is my log of results and learnings."
+mist: Assuming metrics; Ignoring quality; No records; Not asking
+best: Ask; Track; Balance quantity and quality; Prepare
+B: Name three BDA KPIs. => Calls, meetings, revenue.
+B: What are quality measures? => Call reviews and CRM completeness.
+B: Should you assume incentive details? => No.
+B: What is a review rhythm? => Daily, weekly, monthly, quarterly.
+B: What should you ask at onboarding? => Targets and how performance is measured.
+I: Difference between quantity and quality KPIs. => Volume vs standard.
+I: What is a ramp-up period? => Initial period with lower targets.
+I: How do you prepare for a review? => Log and examples.
+I: Why track follow-up completion? => Discipline.
+I: What is a scorecard? => List of measures and targets.
+A: Design a scorecard for a BDA. => List areas such as activity, pipeline, outcomes, quality and conduct, choose measures for each, assign weights and define how each is calculated.
+A: A manager only measures calls. Suggest improvements. => Add quality and outcomes.
+A: Prepare a self-review. => Compare results with targets, give two wins with evidence, two improvement areas with plans, the support you need and a clear learning.
+A: Compare KPIs for a BDA and an AE. => A BDA is usually measured on qualified leads and meetings booked, while an AE is mainly measured on revenue and win rate.
+A: Evaluate fairness. => Territory and lead quality.
+iv: What KPIs do you expect in this role?|How do you measure your own performance?
+asg: Draft a BDA scorecard and a self-review template.
+sol: Scorecard balances activity, outcomes and quality; template includes wins and improvements.
+====
+id: 12.12
+title: Building Your 30-Day Improvement Plan
+level: 12-SALES-PERFORMANCE
+intro: Improvement needs a plan. A 30-day plan converts feedback into measurable habits.
+obj: Set three measurable goals; Plan weekly actions; Review and adjust
+expl: **Steps:** pick the weakest skill (for example objection handling); set a measurable goal (practice score from 62 to 75); plan weekly actions (daily role-play, record, review); get feedback; review weekly; celebrate progress.
+**Template:** goal, metric, baseline, weekly actions, support, review date.
+**Examples:** raise connect rate by testing times; reduce fillers per minute; achieve 100 percent follow-up completion.
+**Accountability:** share with a mentor.
+**Adjust** if progress stalls.
+why: Deliberate practice drives growth.
+ex: Coaches use improvement plans in one-to-ones.
+demo: Plan: improve call scores from 62 to 72 in 30 days using five role-plays a week and weekly review.
+pro: "My 30-day goal is a call score of 72."|"I review progress weekly."
+mist: Vague goals; Too many goals; No measurement; No feedback
+best: Three goals; Metrics; Weekly review; Support
+B: How many goals? => Around three.
+B: What makes a goal measurable? => A number and a date.
+B: What is a baseline? => The starting value.
+B: Who can support you? => Mentor.
+B: When to review? => Weekly.
+I: Write a measurable goal. => As in the demo.
+I: How do you choose the weakest skill? => From scores and feedback.
+I: What if progress stalls? => Adjust actions.
+I: How do you track? => A simple log.
+I: Why get feedback? => Objective view.
+A: Build a 30-day plan for objection handling. => Choose the weakest skill, record a baseline score, set a target, plan weekly practice, review recordings, apply on live calls and measure again at day 30.
+A: Compare two plans. => Compare how realistic each plan is: time available, measurable goals, feedback and support, and choose the one you can actually sustain.
+A: Present your plan to a manager. => Present your goals, baseline, weekly actions, the support you need and the dates when you will report progress.
+A: Evaluate results after 30 days. => Compare the final score and behaviours with your baseline, note what worked and what did not, and decide what to keep or change.
+A: Plan the next 30 days. => Review the 30-day results, pick the next weakest skill or a higher target, adjust actions based on what worked and set new review dates.
+iv: How do you improve your skills?|What is your development plan?
+asg: Write a 30-day improvement plan with baseline, goals and weekly actions.
+sol: Plan has numbers, actions and review dates.

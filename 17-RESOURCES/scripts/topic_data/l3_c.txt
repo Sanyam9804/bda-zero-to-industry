@@ -1,0 +1,376 @@
+id: 3.11
+title: Discovery Calls
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A discovery call is a structured conversation to understand a prospect's situation, problems, goals and buying process before you pitch anything.
+obj: Run a 20-minute discovery with a clear agenda; Ask questions from situation to impact; Summarise and secure a next step
+expl: **Agenda (20 minutes):**
+1. Rapport and purpose (2 min): "Thanks for your time. I would like to understand how you handle X, share what we do if relevant, and agree on next steps."
+2. Current situation (4 min): process, tools, team.
+3. Problems and impact (6 min): what goes wrong, how often, what it costs.
+4. Goals and success (3 min): what would a good result look like in numbers?
+5. Decision process, budget range, timeline (3 min).
+6. Summary and next step (2 min).
+**Question tips:** one at a time; follow the answer; ask "why" gently; quantify ("how many hours", "how often").
+**Record** answers in CRM fields so that the demo can be tailored.
+why: Discovery is where deals are won or lost; a strong one makes the demo, proposal and price discussion easier.
+ex: SaaS account executives at Indian software firms typically use a discovery template with fields for pain, impact, stakeholders and timeline.
+demo: "How do you track enquiries today?" - "Excel." - "What happens when one is missed?" - "We lose the student." - "How many in a month?" - "Maybe ten." - "At ₹24,000 per student that is a lot. What would fix this for you?"
+pro: "Let me summarise what I heard; please correct me."|"Who else would need to see this before a decision?"
+mist: Pitching in the first five minutes; No agenda; Stacking questions; Not recording answers
+best: Prepare 8-12 questions; Share the agenda; Summarise; Send a recap email
+B: What is the purpose of discovery? => To understand needs, problems, goals and the buying process.
+B: How long should a first discovery call be? => About 20 minutes.
+B: What should you do at the end? => Summarise and agree on a next step.
+B: Should you pitch first? => No, ask first.
+B: Where do you store notes? => In the CRM.
+I: Why quantify problems? => Numbers justify value and price.
+I: How do you ask about the decision process? => "Who else is involved and what are the steps to approve?"
+I: How do you ask about budget gently? => Ask for a range and explain why.
+I: What is a recap email? => A short written summary after the call.
+I: How do you handle vague answers? => Probe with examples and numbers.
+A: Write 10 discovery questions for a travel-agency CRM. => Cover process, problems, impact, goals, stakeholders, timeline.
+A: The prospect wants to jump to price in minute two. => Acknowledge, give a range if allowed, then return to discovery.
+A: Multiple stakeholders join unexpectedly. => Re-confirm roles and adapt questions.
+A: How would you coach a new BDA on discovery? => Record calls, review question quality and talk ratio.
+A: How do you transition from discovery to demo? => Summarise pains and goals, then propose a demo that addresses them.
+iv: How do you run a discovery call?|Give me five discovery questions.
+asg: Create a discovery guide and run a recorded mock call; score it with the rubric.
+sol: The guide has an agenda, 10-12 questions in logical order and a summary script; the recording shows listening and a clear next step.
+====
+id: 3.12
+title: Product Demonstrations
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A demonstration shows the product solving the customer's actual problem. It is not a tour of every feature.
+obj: Structure a demo as Recap-Show-Prove-Check-Next; Tailor to needs; Handle questions and failures
+expl: **Structure:**
+1. Recap: restate their top two problems and goals.
+2. Show: two or three flows that solve those problems, using their data or realistic samples.
+3. Prove: a number, a customer example (true) or a result.
+4. Check: "Does this solve it?" "What is missing?"
+5. Next: trial, proposal, or stakeholder meeting with a date.
+**Preparation:** test the setup, prepare sample data, rehearse timing, have a backup recording.
+**Handling a missing feature:** be honest, explain workarounds or roadmap only if confirmed, ask how critical it is.
+**Measure:** demo show-up rate, demo-to-next-step rate.
+why: A tailored demo moves the buyer from interest to confidence.
+ex: Software firms commonly run 20-30 minute video demos with recordings shared afterwards.
+demo: Recap: "You said missed follow-ups cost you students." Show: lead entry, automatic reminder, daily task list. Prove: "A similar centre cut missed follow-ups from ten to two a month" (only if true). Check: "Is this what you need?" Next: "Shall we start a 14-day trial on Monday?"
+pro: "Let me show the part that matters to your team."|"I do not have that feature yet; here is how others manage it."
+mist: Feature dumps; No recap; Ignoring questions; Running over time
+best: Tailor; Keep it short; Involve the customer; Send a follow-up with a recording
+B: What is a demo? => A demonstration of the product solving the customer's problem.
+B: What should you do before showing features? => Recap their needs.
+B: What should you do at the end? => Agree a next step.
+B: Should you show every feature? => No.
+B: Why have a backup? => Technology can fail.
+I: What if a key feature is missing? => Be honest and explore workarounds or alternatives.
+I: What does "prove" mean in a demo? => Provide evidence like numbers or real customer outcomes.
+I: How do you involve the audience? => Ask questions and let them click or choose scenarios.
+I: How do you reduce no-shows? => Reminders and a short, clear agenda.
+I: What goes in the follow-up email? => Summary, recording or links, next step.
+A: Plan a 10-minute demo outline for a payroll product. => Recap, attendance import, payslip run, report, next step.
+A: A technical person questions security. => Answer what you know, bring in technical colleagues for the rest.
+A: The audience is distracted. => Ask a question, change the pace, link to their problem.
+A: How do you measure demo quality? => Next-step rate, trial activation, feedback.
+A: Handle two stakeholders with different goals. => Cover both sets of needs briefly and confirm priorities.
+iv: How do you run a product demo?|What if the product cannot do something the customer needs?
+asg: Script and record a 10-minute demo for a product; include recap, three flows, proof and next step.
+sol: Demo is tailored, time-boxed and ends with a specific ask; claims are truthful.
+====
+id: 3.13
+title: Follow-ups
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Most deals need several contacts. Follow-up is how you stay present without becoming a nuisance.
+obj: Plan follow-ups in the CRM; Add value to each touch; Re-engage or close respectfully
+expl: **Rules:**
+1. Follow up within 24 hours of any conversation.
+2. Every touch needs a purpose: a summary, an answer, a resource or a question.
+3. One ask per message.
+4. Vary channels (call, email, WhatsApp with permission).
+5. Put the next follow-up date in the CRM before ending the task.
+**Post-demo sequence:** same day recap; day 2 resource; day 4 call; day 7 proposal check-in; day 14 closing-the-loop message.
+**When there is no reply:** change the angle, shorten the message, offer an easy choice; after the policy limit, send a polite closing message.
+**Measure:** follow-up completion rate and replies per follow-up.
+why: Silence after a demo kills many deals that were winnable.
+ex: Sales teams use CRM tasks and sequences so that no follow-up is missed.
+demo: "Hi Mr Rao, thank you for the demo today. Summary: 1) reminders, 2) payment links, 3) reports. I will send the quote by Wednesday. Could we speak Friday at 11 to review?"
+pro: "As promised, here is the checklist."|"If the timing is not right, no problem; shall I check back in March?"
+mist: Following up without a reason; Vague asks; No date in the CRM; Giving up after one try
+best: Set tasks immediately; Add value; Be brief; Close the loop politely
+B: When should you follow up after a call? => Within 24 hours.
+B: What should each follow-up include? => A purpose and one ask.
+B: Where do you set reminders? => In the CRM.
+B: Name a way to add value. => Share a useful resource or answer a question.
+B: What is a closing-the-loop message? => A polite final message when there is no response.
+I: Write a follow-up subject line after a demo. => "Summary and next step from today's demo".
+I: What if the customer says "I will call you"? => Agree a date to check in anyway.
+I: How many touches are reasonable? => Follow company policy; commonly several over a few weeks.
+I: How do you avoid nagging? => Vary content and keep messages useful.
+I: Why summarise in writing? => It avoids misunderstandings.
+A: Create a 14-day post-demo plan with five touches. => Same day recap, resource, call, proposal check-in, closing message.
+A: A prospect went silent after a proposal. What now? => Short message offering to answer questions, ask for a decision date, escalate to another stakeholder if appropriate.
+A: How do you re-engage a lead cold for 3 months? => Reference the earlier chat and share something new and relevant.
+A: Use data to improve follow-ups. => Compare reply and meeting rates by touch number and content.
+A: How do you balance persistence with respect? => Honour requests to stop; use spacing and relevance.
+iv: How do you follow up without being pushy?|What do you do when a prospect ghosts you?
+asg: Create a follow-up plan with all messages for a proposal-stage deal.
+sol: Plan has dated touches, different channels, value in each and a polite closing message.
+====
+id: 3.14
+title: Objection Handling in the Sales Process
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Objections appear at every stage. Handled well, they show interest and let you address real concerns.
+obj: Identify objection types; Apply LAAR; Log objections to improve your approach
+expl: **Five root causes:** trust, need, money, timing, authority.
+**LAAR:** Listen fully; Acknowledge ("That is a fair concern"); Ask a clarifying question ("What are you comparing with?"); Respond briefly with value; then confirm ("Does that help?").
+**Stage patterns:** early - "not interested", "send details"; middle - "too expensive", "already using another tool"; late - "need to consult", "need time".
+**Log** the objection, your response and the result in the CRM; review monthly.
+**Never:** argue, lie, criticise competitors, give unauthorised discounts. Level 5 has ten full objection cards.
+why: Objection handling is the visible skill that separates beginners from professionals.
+ex: Insurance and EdTech teams maintain objection libraries updated from call reviews.
+demo: Customer: "It is expensive." BDA: "I understand. What are you comparing it with?" Customer: "A cheaper app." BDA: "Fair. What would that app not do for you?" ... "Let me show how ours handles that and what it saves."
+pro: "That is a fair point; may I ask what concerns you most?"|"Let me check and confirm by 4 pm."
+mist: Defensive tone; Answering the wrong objection; Making claims you cannot prove; Not logging
+best: Pause two seconds; Empathise; Ask; Answer briefly; Confirm
+B: What does LAAR stand for? => Listen, Acknowledge, Ask, Respond.
+B: Name two root causes of objections. => Trust, need, money, timing, authority (any two).
+B: Should you argue? => No.
+B: What do you do after responding? => Confirm the concern is resolved.
+B: Where do you log objections? => In the CRM.
+I: Classify "I need to ask my partner". => Authority.
+I: Classify "Not now". => Timing.
+I: Why ask a clarifying question? => To find the real concern.
+I: How do you respond to a competitor mention? => Ask how it works for them, avoid criticism, compare on value.
+I: Why log objections? => To improve scripts and training.
+A: A customer says "too expensive" three times. => Change approach: explore value, offer options or end politely.
+A: Build an objection log table. => Columns: objection, stage, root cause, response used, result.
+A: Handle two objections together. => Prioritise trust first, then price.
+A: Role-play an authority objection. => Ask who else decides and offer a joint call.
+A: Use objection data to adjust pitch. => Address common objections earlier.
+iv: How do you handle objections?|Give an example from a role-play.
+asg: Write LAAR responses for five objections and test them in role-plays.
+sol: Each response includes all four steps, uses honest claims and ends with a question.
+====
+id: 3.15
+title: Negotiation in the Sales Process
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Negotiation happens when price, scope or terms are discussed. The aim is a fair deal that protects value for both sides.
+obj: Prepare ideal, target and walk-away points; Trade concessions; Confirm agreements in writing
+expl: **Preparation:** know your ideal, your target and your walk-away (set by your company, not by you); list what you can trade (term length, payment timing, scope, training); know what matters to the customer; know alternatives.
+**During:** confirm the value first; listen for interests behind demands; trade, do not give ("If X, then Y"); concede small amounts late; use silence; stay calm.
+**After:** summarise, send written confirmation, update CRM.
+**Ethics:** no false quotes from competitors, no fake deadlines.
+Level 5 covers pricing and value selling in depth.
+why: Good negotiation protects margin and relationships.
+ex: B2B contract talks commonly trade term length and payment schedule for price.
+demo: Customer: "Give 20 percent off." BDA: "I cannot do 20, but if you sign for 12 months and pay quarterly in advance, I can request 8 percent and include training. Would that work?"
+pro: "What would make this a clear yes for you?"|"I will confirm with my manager and revert by 5 pm."
+mist: Discounting first; Showing weak confidence; Agreeing verbally only; Over-promising approvals
+best: Prepare; Trade; Document; Escalate honestly
+B: What is negotiation? => A discussion to reach an agreement on terms.
+B: What is a walk-away point? => The limit beyond which the company will not agree.
+B: What does "trade, don't give" mean? => Concede only in exchange for something.
+B: Should you confirm agreements in writing? => Yes.
+B: Who sets your discount limit? => Your company or manager.
+I: Name two things you can trade other than price. => Contract length, payment terms, scope, training.
+I: Why use silence? => It encourages the other side to reveal more or reconsider.
+I: What is the difference between interest and position? => Position is what they demand; interest is the reason behind it.
+I: Why concede late and small? => It signals limits and avoids giving away value early.
+I: What do you do if you lack authority? => Say so and escalate with a timeline.
+A: Prepare a negotiation sheet for a 2,00,000 deal. => Ideal, target, walk-away, trades, questions, value story.
+A: A customer says a competitor is cheaper. => Ask for specifics, compare scope, and focus on value rather than matching price blindly.
+A: How do you recover after quoting a wrong price? => Own it quickly, correct in writing and apologise.
+A: How do you handle a demand for a discount before value is clear? => Return to value and needs.
+A: How do you keep relationships healthy after tough negotiations? => Be respectful, deliver on promises, check in after the start.
+iv: How do you negotiate?|Would you offer a discount?
+asg: Prepare a negotiation sheet and role-play a 10-minute discount discussion.
+sol: The sheet lists limits, trades and questions; the role-play shows trades instead of unilateral concessions.
+====
+id: 3.16
+title: Proposal Preparation
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A proposal turns the conversation into a written offer. It confirms understanding and makes it easy to say yes.
+obj: Structure a 1-3 page proposal; Present options and price well; Follow up after sending
+expl: **Sections:**
+1. Summary of their situation and goals, in their words.
+2. Proposed solution and what it does for them.
+3. Scope and deliverables.
+4. Price, options and what is included.
+5. Timeline and onboarding.
+6. Terms: validity, payment terms, cancellation (follow company templates).
+7. Next step with a date.
+**Pricing tip:** offer two or three options (basic, standard, premium) so the decision becomes "which" not "whether".
+**Before sending:** check approvals, spelling, numbers, validity date.
+**After sending:** call within 24-48 hours to review, not just "did you get it?".
+why: A clear proposal reduces back-and-forth and shows professionalism.
+ex: Vendors send short proposals after discovery and demo; larger deals use longer documents with approvals.
+demo: Summary: "You need automatic fee reminders across two branches." Options: Basic ₹1,999/month; Standard ₹3,499 with reports; Premium ₹5,999 with training. Valid till 20 Dec. Next step: confirm by 18 Dec for 1 Jan start.
+pro: "As discussed, this proposal covers..."|"If you approve by Friday, we can go live on the 1st."
+mist: Generic proposals; Hidden terms; Wrong numbers; Sending without discussing
+best: Use their words; Keep it short; Confirm before sending; Follow up
+B: What is a proposal? => A written offer with solution, price and terms.
+B: Name three sections. => Summary, solution, price, timeline, terms (any three).
+B: Why offer options? => Makes choosing easier.
+B: What should you check before sending? => Numbers, spelling, approvals and validity.
+B: When to follow up? => Within 24-48 hours.
+I: Why use the customer's words? => It shows you listened.
+I: What is validity? => The date until which the offer is valid.
+I: Why discuss before sending? => To avoid surprises and align expectations.
+I: What happens if the customer wants changes? => Update, re-confirm approvals and send a new version.
+I: Where do you store the proposal? => In the CRM linked to the deal.
+A: Write a one-page proposal outline for a payroll deal. => Sections with specific numbers.
+A: How do you price options for a 100-employee company? => Per-employee pricing tiers with features.
+A: The buyer asks for a lower price in the proposal. => Trade for term or scope.
+A: How do you handle a proposal to several stakeholders? => Executive summary plus details for each stakeholder.
+A: How do you track proposal outcomes? => Stage in CRM, close date and lost reasons.
+iv: What goes into a proposal?|How do you present price?
+asg: Draft a 2-page proposal with three options for a fictional customer.
+sol: Proposal reflects discovery notes, has clear pricing and next step with a date.
+====
+id: 3.17
+title: Closing Techniques
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Closing is asking for a decision when the customer is ready. Ethical closing helps people decide; it does not pressure them.
+obj: Use five closing techniques; Recognise buying signals; Handle "no" and "not yet"
+expl: **Buying signals:** questions about price, start dates, onboarding, contract terms; introducing colleagues; asking for references.
+**Techniques:**
+- Summary close: recap benefits and ask.
+- Alternative-choice close: "Would you like to start on the 1st or the 15th?"
+- Trial close: "How does this look so far?"
+- Next-step close: agree a decision meeting date.
+- Deadline close: only with a real deadline, such as an offer end date set by the company.
+**After the ask:** be quiet and let them answer.
+**If no:** ask what would need to change; if it is not a fit, accept and leave on good terms.
+**After yes:** confirm in writing, share payment steps, hand over to onboarding.
+why: Many deals stall because no one asks for a decision.
+ex: Account executives use mutual action plans so the decision date is agreed in advance.
+demo: "Based on what you told me - two branches, automatic reminders, payment links - the Standard plan fits. Shall we start on the 1st?"
+pro: "What would you need to feel comfortable moving ahead?"|"Shall I send the agreement today?"
+mist: Closing too early; Fake urgency; Talking after the ask; No written confirmation
+best: Confirm fit first; Ask clearly; Wait; Document
+B: What is closing? => Asking for a purchase decision.
+B: Name a buying signal. => The customer asks about start date or onboarding.
+B: What is an alternative-choice close? => Offering two options both of which mean yes.
+B: Is fake urgency acceptable? => No.
+B: What do you do after the ask? => Stay silent and let them respond.
+I: What is a trial close? => A question that checks readiness.
+I: What if they say "not yet"? => Ask what is missing and set a next step.
+I: Why confirm in writing? => It prevents misunderstandings.
+I: When is a deadline close ethical? => When the deadline is real and disclosed.
+I: What should you do after a "no"? => Learn why, leave on good terms and log the reason.
+A: Practise closing lines for three situations. => Summary, alternative and next-step closes.
+A: A customer is positive but avoids deciding. => Explore the real concern, agree on a decision date.
+A: How do you close a multi-stakeholder deal? => Align all roles, then ask the economic buyer.
+A: Compare closing in B2B and B2C. => B2B: process and approvals; B2C: trust and family decisions.
+A: Create a mutual action plan. => Dated steps shared with the customer.
+iv: How do you close a deal?|What if the customer says no?
+asg: Write five closing lines and role-play each with a different customer reaction.
+sol: Lines are honest and clear; role-plays show silence after the ask and a sensible response to each reaction.
+====
+id: 3.18
+title: Payment Follow-up
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: A sale is complete when the company is paid. Payment follow-up must be firm, polite and well documented.
+obj: Share clear invoices; Run a reminder sequence; Escalate within policy
+expl: **Before the invoice:** agree payment terms in writing (amount, due date, method).
+**Sequence (example):**
+- Day 0: send invoice with due date and payment steps.
+- Two days before due: friendly reminder.
+- Due date: short message with payment link.
+- 3 days after: polite call; ask if there is an issue.
+- 7+ days after: escalate according to company policy.
+**Tone:** assume good faith; offer help; avoid threats or harassment.
+**Record** each contact and promise in the CRM.
+why: Unpaid invoices hurt cash and relationships; a respectful process protects both.
+ex: Subscription companies automate payment reminders and keep a human call for exceptions.
+demo: "Dear Mr Rao, a gentle reminder that invoice 1023 for ₹16,560 is due on 15 Dec. Here is the payment link. Please let me know if you face any problem."
+pro: "Is there anything blocking the payment that I can help with?"|"Thank you for confirming the transfer date."
+mist: Aggression; Vague dates; No records; Waiting too long
+best: Clear terms upfront; Reminder before due; Document; Escalate on time
+B: Why is payment follow-up important? => The sale is complete only when paid.
+B: When do you send the first reminder? => Before the due date.
+B: What tone should you use? => Polite and professional.
+B: What should you record? => Each contact, promise and date.
+B: Who handles escalation? => Per company policy, usually a manager or finance team.
+I: What should an invoice reminder include? => Invoice number, amount, due date, payment link.
+I: A customer disputes the invoice. => Listen, check facts and involve the right team.
+I: How do you handle a partial payment? => Confirm what was received and agree on a date for the balance.
+I: Why agree terms early? => It avoids disputes.
+I: What do you do if a customer promises but does not pay? => Record, follow up, escalate by policy.
+A: Write a three-message reminder sequence. => Friendly, firm, final with escalation path.
+A: A customer in genuine hardship asks for time. => Offer options within policy and document the new agreement.
+A: How do you measure payment follow-up? => Days sales outstanding and overdue rate.
+A: How do you prevent late payments? => Clear terms, prepayment or auto-debit and early reminders.
+A: What are ethical limits? => No harassment, no threats, respect privacy.
+iv: How do you follow up on payments?|What do you do about late payments?
+asg: Write a three-step reminder sequence and a call script.
+sol: Sequence escalates politely; call script listens first and agrees a payment date.
+====
+id: 3.19
+title: Customer Onboarding
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Onboarding is the first 30-90 days after purchase. It determines whether the customer gets value and renews.
+obj: Hand over a deal with clear notes; Build an onboarding checklist; Spot early risk
+expl: **Handover note includes:** customer goals, stakeholders, promises made, data or setup needs, dates, risks.
+**Onboarding checklist:** welcome email; kickoff call; success goals in numbers; setup and data import; training; first-use check at day 7; review at day 30.
+**Early-risk signs:** no login in a week, missed training, unresolved questions, slow payment.
+**Sales role:** stay available as a friendly contact; do not make new promises on behalf of onboarding.
+why: Customers who succeed early tend to renew and refer.
+ex: SaaS companies track activation (first key action) in the first week.
+demo: Day 1 welcome; day 3 kickoff; day 7 first-use check; day 14 training; day 30 review with usage numbers.
+pro: "Welcome aboard. Here is your plan for the first 30 days."|"Your onboarding lead is Priya; I will remain your contact for questions."
+mist: No handover; Over-promising; Disappearing after the sale; Ignoring early warnings
+best: Write good notes; Set goals; Check in; Celebrate first wins
+B: What is onboarding? => The process of helping a new customer get started.
+B: What goes in a handover note? => Goals, stakeholders, promises, dates, risks.
+B: When is a good first check-in? => Around day 7.
+B: What is activation? => The customer's first meaningful use.
+B: Why does onboarding matter? => It drives renewals.
+I: Name an early-risk sign. => No login or training attendance.
+I: Why set goals in numbers? => To measure success.
+I: What should sales avoid during onboarding? => New promises that the delivery team cannot keep.
+I: Who owns onboarding? => Usually a customer success or onboarding team.
+I: How do you collect feedback? => Short check-in questions and surveys.
+A: Build a 30-day onboarding plan for a payroll product. => Dated tasks with owners.
+A: A customer hasn't logged in after 10 days. => Contact with help and offer training.
+A: How do you measure onboarding success? => Activation rate, time to value, satisfaction.
+A: A promise made in sales cannot be delivered. => Inform the customer honestly and fix with the team.
+A: How would you ask for a referral after onboarding? => After a clear win, in a specific, low-pressure way.
+iv: What happens after you close a deal?|How do you ensure a smooth handover?
+asg: Create a handover note template and a 30-day onboarding checklist.
+sol: Template covers goals, stakeholders, promises, risks and dates; checklist has dated tasks with owners.
+====
+id: 3.20
+title: Relationship Management
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Relationship management keeps customers happy and growing. It creates renewals, upsells and referrals.
+obj: Plan regular touches; Share value; Ask for referrals and feedback
+expl: **Cadence example:** monthly short check-in for key accounts; quarterly value review; renewal conversation 60-90 days before expiry; occasional helpful content.
+**Value review:** show what the customer achieved, discuss goals and next steps.
+**Handling problems:** respond fast, own the issue, fix, follow up.
+**Asking for referrals:** after a success, be specific: "Do you know another centre owner who struggles with fees?"
+**Record** preferences, birthdays or key dates only if appropriate and consented; respect privacy.
+**Know when to hand off** to account management.
+why: Existing customers are the cheapest source of revenue and referrals.
+ex: Account managers at SaaS firms run quarterly business reviews.
+demo: Quarter review: "You sent 3,000 reminders and collected 90 percent on time. Next quarter, shall we enable reports for your trustees?"
+pro: "How can we help you reach your goals this quarter?"|"If you know someone who would benefit, I would be grateful for an introduction."
+mist: Contacting only to sell; Ignoring complaints; Missing renewals; Asking referrals too early
+best: Calendar of touches; Share results; Listen; Thank customers
+B: Why manage relationships? => To retain customers and generate referrals.
+B: When should renewals be discussed? => 60-90 days before expiry.
+B: What is a value review? => A meeting showing results and next goals.
+B: When to ask for referrals? => After a clear success.
+B: Where do you record notes? => In the CRM.
+I: How often should you contact key accounts? => Regularly, such as monthly or quarterly.
+I: What should you do after a complaint? => Fix it and follow up to confirm satisfaction.
+I: What is an at-risk account? => One showing low usage, complaints or late payments.
+I: Why share data in reviews? => It proves value.
+I: Why respect privacy? => Trust and legal compliance.
+A: Build a 12-month relationship calendar for 20 accounts. => Plan touches per account type: onboarding, monthly or quarterly check-ins, value reviews, renewal conversations and referral asks, with dates and owners.
+A: A long-time customer wants to leave. => Understand reasons, offer solutions and decide based on fit.
+A: How do you design a referral request? => Specific, easy and optional.
+A: How do you measure relationship health? => NPS, renewal rate, usage, support tickets.
+A: How do you share the account with colleagues? => Clear notes in CRM and agreed ownership.
+iv: How do you keep customers happy?|How do you ask for referrals?
+asg: Create a 12-month calendar of touches for three customer types.
+sol: Calendar includes check-ins, reviews, renewal dates, referral asks and responsibilities.

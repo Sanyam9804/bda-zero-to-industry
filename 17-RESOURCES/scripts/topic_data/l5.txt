@@ -1,0 +1,520 @@
+id: 5.01
+title: Objection - "It Is Too Expensive"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Price objections are the most common objection. They rarely mean "I cannot pay"; they usually mean "I do not yet see enough value" or "I am comparing with something cheaper".
+obj: Decode what a price objection may mean; Respond using value and options; Avoid damaging phrases
+expl: **Customer statement:** "This is too expensive."
+**What they may mean:** budget limit; value not clear; comparing with a cheaper option; negotiating; needing an approval.
+**Best response (LAAR):** Acknowledge: "I understand cost matters." Ask: "May I ask what you are comparing it with?" Respond: show what is included and what it saves. Offer options (smaller plan, longer term) within authority.
+**Follow-up question:** "What range had you planned for this?"
+**What not to say:** "It is actually cheap." "Everybody pays this." "You get what you pay for." "I can give any discount."
+**Value framing:** price compared with cost of the problem. Example: 8 hours saved a month at ₹300 an hour equals ₹2,400, more than a ₹1,999 plan.
+**Role-play:** Customer is a gym owner who says it is expensive. BDA must find the comparison, quantify value and agree on a next step. Success: the customer names a budget or agrees to a demo.
+why: Handling price well protects margin and builds trust.
+ex: Insurance and software teams use ROI sheets and tiered plans to respond to price concerns.
+demo: Customer: "Too expensive." BDA: "I understand. What are you comparing it with?" Customer: "A free app." BDA: "Good point. What would the free app not do for you?" ... "Let me show how automatic reminders save your team about eight hours a month."
+pro: "I understand cost matters; let me show what you get for it."|"What range feels comfortable?"
+mist: Defending the price emotionally; Dropping the price at once; Not asking the comparison; Making unprovable claims
+best: Ask first; Quantify value; Offer options; Trade, do not give
+B: What does a price objection often mean? => The customer does not yet see enough value or is comparing.
+B: What is the first step in LAAR? => Listen.
+B: Name a phrase to avoid. => "It is actually cheap."
+B: What question helps? => "What are you comparing it with?"
+B: What can you offer besides a discount? => A smaller plan or a different term.
+I: Compute value: 8 hours at ₹300 saved against a ₹1,999 plan. => ₹2,400 saved; net ₹401 positive plus faster collection.
+I: Why not discount immediately? => It signals weak value and reduces margin.
+I: What if the budget is truly low? => Offer a smaller option or defer.
+I: How do you confirm the concern is resolved? => Ask "Does that help?"
+I: What should you log? => The objection, the comparison and the result.
+A: Customer repeats "too expensive" three times. What do you do? => Explore what exactly feels costly and whether the real concern is trust or timing.
+A: Your manager limits discounts to 10 percent. The customer wants 25. => Explain limits, trade for a longer term, and escalate honestly.
+A: Build an ROI line for a CRM costing ₹3,000 a month. => Estimate extra deals or hours saved.
+A: How do you handle a competitor quote? => Compare scope and total cost.
+A: How do you discuss price with a procurement team? => Present options and value summary.
+iv: A customer says your product is expensive. What do you do?|How do you justify price?
+asg: Role-play the price objection five times with different customers and record your best answer in your own words.
+sol: Answers acknowledge, ask, quantify value and offer an option without unauthorised discounts.
+====
+id: 5.02
+title: Objection - "Not Interested"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: "Not interested" is often a reflex to end a call. Sometimes it is genuine. A polite question can tell the difference.
+obj: Decode "not interested"; Ask a respectful learning question; Exit gracefully when it is a real no
+expl: **Customer statement:** "Not interested."
+**May mean:** bad timing; no need; irritation at the interruption; already satisfied; wants to end the call quickly.
+**Best response:** "Understood, thank you for being direct. Is it timing, or is this just not relevant for you?"
+**Follow-up question:** "If things change, would it be okay to check back in a few months?"
+**What not to say:** "But you have not even heard what we offer." "Everyone says that." "You are making a mistake."
+**If they confirm a firm no:** thank them, log the reason and any do-not-contact request.
+**Role-play:** Customer is polite but firm. Success: learn the reason and leave a good impression, or secure permission for a future contact.
+why: Many no's are soft; a respectful question keeps doors open without pressure.
+ex: Outbound teams record "not interested" reasons to refine lists and scripts.
+demo: "Not interested." "Understood, thank you. Is it timing or relevance?" "Timing; we are busy with admissions." "That makes sense. May I check back in January?" "Sure." Log: "Revisit January."
+pro: "Thank you for being clear."|"May I check back later in the year?"
+mist: Arguing; Pitching again; Sounding hurt; Ignoring do-not-contact requests
+best: One respectful question; Accept the answer; Log reasons; Respect opt-outs
+B: What might "not interested" mean? => Bad timing, no need or a reflex.
+B: Name a good response. => "Is it timing or relevance?"
+B: What should you not say? => "But you have not even heard the offer."
+B: What do you do after a firm no? => Thank them and log it.
+B: What if they ask not to be contacted? => Stop and record it.
+I: Why ask one question only? => More could feel pushy.
+I: How do you ask to check back later? => "May I check back in March?"
+I: What if they say "we already have one"? => Ask how it is working.
+I: How do you log the reason? => CRM reason code.
+I: What tone helps? => Calm and friendly.
+A: Role-play five different "not interested" replies. => Practise five scenarios, such as a busy, a polite, a firm, a sarcastic and a satisfied customer, using one respectful question each.
+A: A customer says "Not interested" before you finish the opening. What now? => Short polite exit with a reason question.
+A: Evaluate the share of soft vs firm no's from your log. => Use data to refine targeting.
+A: How do you avoid the reflex no? => Make the opening more relevant, shorter and linked to a specific trigger so the person sees why the call matters to them.
+A: How do you handle repeated rejection from the same company? => Respect it and update records.
+iv: How do you handle "not interested"?|What do you do when a customer refuses to talk?
+asg: Write five replies to "not interested" for different situations and role-play them.
+sol: Replies are respectful, ask one question, accept a firm no and log the reason.
+====
+id: 5.03
+title: Objection - "Call Me Later"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: "Call me later" may be a genuine scheduling request or a polite way to end the call. Your job is to convert it into a specific time.
+obj: Tell genuine from polite brush-offs; Secure a dated callback; Prepare for the second call
+expl: **Customer statement:** "Call me later."
+**May mean:** busy now; avoiding; not interested; needs to check something.
+**Best response:** "Of course. What day and time work best? Shall I call Thursday at 11?"
+**Follow-up question:** "Is there anything specific you would like me to prepare for that call?"
+**What not to say:** "When exactly is later?" in a sarcastic tone, or "I will keep calling."
+**After agreeing:** log the callback with date and time; send a short confirmation message if permitted.
+**On the second call:** reference the agreed time: "As we agreed, I am calling at 11."
+**Role-play:** Customer is rushing to a meeting; success is a fixed callback and CRM entry.
+why: A specific time raises the chance of a real conversation.
+ex: Sales dialers schedule callbacks automatically.
+demo: "Call me later." "Of course. Would Thursday at 11 or Friday at 4 suit you better?" "Thursday at 11." "Perfect; I will call then."
+pro: "What time would suit you better?"|"I will call on Thursday at 11."
+mist: Accepting vague "later"; Forgetting to log; Calling at a different time; Calling repeatedly the same day
+best: Offer two times; Log it; Keep the appointment; Prepare
+B: What might "call me later" mean? => Busy, avoiding or a real request.
+B: What do you ask for? => A specific day and time.
+B: Where do you log it? => In the CRM with a task.
+B: What do you do at the callback? => Reference the agreement.
+B: Should you call repeatedly? => No.
+I: Write a two-option callback question. => "Would Thursday at 11 or Friday at 4 suit you?"
+I: What if they refuse to give a time? => Thank them and ask permission to send a short note.
+I: How do you prepare for the second call? => Review notes and goal.
+I: How do you reduce the chance of ghosting? => Send a brief confirmation.
+I: What if they are not available at the agreed time? => Reschedule politely.
+A: A customer says "later" thrice. What do you do? => Ask if it is a good fit and consider closing.
+A: Set a callback system for 30 leads. => Create CRM tasks with the agreed callback time for each lead, set reminders and review today's callbacks each morning.
+A: How do you measure callbacks that convert? => Track how many callbacks happen on time and how many lead to a conversation or meeting, and compare with other leads.
+A: How do you open a callback call? => Mention the agreed time.
+A: How do you handle a callback when the decision-maker is absent? => Ask for the best time.
+iv: How do you respond to "call me later"?|How do you ensure callbacks happen?
+asg: Practise ten callback requests and record them with confirmation messages.
+sol: Each ends with a dated callback, CRM entry and confirmation.
+====
+id: 5.04
+title: Objection - "We Already Use a Competitor"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: A competitor in place is not a closed door. It means a need exists. Your goal is to learn how satisfied they are and whether a gap exists.
+obj: Ask about the current solution respectfully; Find gaps without criticising competitors; Offer a low-pressure comparison
+expl: **Customer statement:** "We already use another tool."
+**May mean:** satisfied; locked into a contract; switching cost fear; polite brush-off.
+**Best response:** "That is good to hear. Which one do you use, and how is it working for you?"
+**Follow-up question:** "If you could change one thing about it, what would it be?"
+**What not to say:** "They are bad." "You are wasting money." "We are better."
+**Positioning:** compare on outcomes that matter to them; offer a short comparison, a second opinion or a future check-in.
+**Role-play:** Customer is mildly satisfied with a competitor; success is learning one gap or agreeing to a 10-minute comparison.
+why: Many deals are displacement deals; understanding the incumbent helps you position honestly.
+ex: SaaS teams create battlecards with fair comparisons.
+demo: "We use FeeEasy." "Good tool. How is it working?" "Fine, but reports are slow." "Reports matter. May I show how ours handles reports? Ten minutes, no obligation."
+pro: "What do you like most about it?"|"If it ever stops meeting your needs, may I share an alternative?"
+mist: Criticising the competitor; Pushing a switch immediately; Not asking questions; Making unprovable comparisons
+best: Ask first; Acknowledge strengths; Focus on a gap; Offer a low-pressure step
+B: What does "we use a competitor" show? => A need exists.
+B: What should you ask? => What they use and how it works.
+B: Should you criticise the competitor? => No.
+B: What follow-up helps? => "What would you change?"
+B: What low-pressure step can you offer? => A short comparison.
+I: Why are switching costs a barrier? => Data, training and contracts make change hard.
+I: How do you learn contract timing? => Ask when it renews.
+I: How do you compare honestly? => On outcomes that matter to them.
+I: What if they are very happy? => Ask for permission to check back at renewal.
+I: What do you log? => Competitor, satisfaction and renewal date.
+A: Build a fair comparison table. => Features, price, support, sources.
+A: A customer is locked in for two years. What now? => Stay in touch and plan around renewal.
+A: Handle "we love our vendor". => Respect it and leave the door open.
+A: Prepare a battlecard. => Include the competitor's strengths, weaknesses, pricing sources and good questions to ask, with dates and honest comparisons.
+A: Ethical limits of comparisons. => Only public, verified information.
+iv: What do you say when a customer already uses a competitor?|How do you compete without criticising?
+asg: Create a one-page competitor battlecard (fictional) and role-play the objection.
+sol: Battlecard is fair and sourced; role-play asks questions and avoids criticism.
+====
+id: 5.05
+title: Objection - "I Need to Consult My Family"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: In B2C sales, especially education, insurance and property, decisions are shared. This objection can be genuine or a polite delay.
+obj: Respect family decision-making; Involve the family without pressure; Provide materials that help them decide
+expl: **Customer statement:** "I need to discuss with my family."
+**May mean:** genuine joint decision; fear of deciding alone; polite delay; concern about cost or trust.
+**Best response:** "That makes sense; this is an important decision. Who will be part of it, and what questions might they have?"
+**Follow-up question:** "Would it help if I joined a short call with them or sent a simple summary they can share?"
+**What not to say:** "You should decide yourself." "The offer ends today" (false pressure).
+**Materials:** one-page summary with fees, terms, outcomes and refund policy.
+**Follow-up:** agree a day to call back and answer their questions.
+**Role-play:** EdTech: a parent says they will talk to their spouse; success is a family call or a dated follow-up.
+why: Respecting the family's role builds trust and increases the chance of a real decision.
+ex: Education counselling teams often schedule second calls with parents.
+demo: "I need to talk to my husband." "Of course. What questions do you think he will ask?" ... "Would it help if I join a call this evening, or send a summary? I will call you tomorrow at 6."
+pro: "Who else will be involved?"|"Shall I send a summary you can share?"
+mist: Pressuring; Ignoring other decision-makers; Sending nothing in writing; Not following up
+best: Identify decision-makers; Offer a joint call; Send a summary; Set a date
+B: Why do families consult? => Decisions affect everyone and involve money.
+B: What do you ask? => Who is involved and what they may ask.
+B: What can you offer? => A joint call or a summary.
+B: What should you avoid? => False urgency.
+B: What do you agree at the end? => A follow-up time.
+I: What goes in a family summary? => Fees, terms, outcomes, next step.
+I: Why involve other decision-makers early? => To avoid last-minute surprises.
+I: How do you handle a request to wait a month? => Agree a check-in date and keep in touch.
+I: What if the spouse has concerns you cannot answer? => Note them and reply honestly.
+I: How do you log this? => Decision-makers and callback date.
+A: Plan a joint call agenda for a parent and student. => Goals, options, fees, questions.
+A: A parent says "We will think" but never calls back. What do you do? => Follow up kindly and offer help.
+A: How do you adapt for a joint family? => Respect roles and clarify the payer.
+A: Evaluate pressure-free closing in this context. => Offer information, not urgency.
+A: How do you ask for a decision date? => "What date shall I check back?"
+iv: What do you do when the customer says they will talk to their family?|How do you involve decision-makers?
+asg: Role-play a family-consultation objection and write the summary message you would send.
+sol: Role-play includes questions about decision-makers; the summary is clear and honest.
+====
+id: 5.06
+title: Objection - "I Do Not Trust the Company"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Trust objections are emotional and serious. They may come from bad past experiences, unknown brands or fear of hidden charges.
+obj: Acknowledge trust concerns without defensiveness; Offer verifiable reassurance; Avoid empty "trust me" claims
+expl: **Customer statement:** "I do not trust your company."
+**May mean:** previous bad experience; unfamiliar brand; fear of fraud or hidden fees; pressure from earlier salespeople.
+**Best response:** "I appreciate you saying that; trust has to be earned. What would help you feel more comfortable?"
+**Follow-up question:** "Would reading the written terms, speaking to a current customer, or starting with a small trial help?"
+**What not to say:** "Trust me." "We are the best." "Why would you not trust us?"
+**Reassurance options (only what is real):** written terms, refund policy, company registration details, references with permission, trial, clear invoicing.
+**Role-play:** a sceptical customer burned by another vendor; success is an agreed reassurance step.
+why: Trust is a prerequisite to every sale, and honesty is the only durable way to earn it.
+ex: Financial and EdTech firms publish refund and complaint policies to reduce trust friction.
+demo: "I do not trust online courses." "That is a fair concern; there are some poor ones. What would make you comfortable?" "Seeing real student results." "I can share verified student stories with their permission and you can attend a free demo class."
+pro: "What would help you feel comfortable?"|"Here is the written policy; please read it before deciding."
+mist: Getting defensive; Overpromising; Hiding terms; Using fake testimonials
+best: Listen; Share verifiable proof; Offer small steps; Be transparent
+B: What may trust objections come from? => Bad past experience or unfamiliarity.
+B: What should you say first? => Acknowledge the concern.
+B: What should you not say? => "Trust me."
+B: Name a reassurance option. => Written terms or a trial.
+B: Why must proof be real? => Fake proof destroys trust.
+I: What is a low-risk first step? => A small trial or demo.
+I: Why is transparency important? => It reduces fear of hidden costs.
+I: How do you handle a customer who mentions a scam? => Acknowledge, share verifiable facts and let them verify.
+I: What should be in writing? => Fees, terms, refund policy.
+I: What do you log? => Concern and reassurance given.
+A: Craft a response for a customer burned by a vendor. => Acknowledge, ask, offer verification.
+A: A manager asks you to use unverified testimonials. => Refuse and use real ones.
+A: Build a trust pack for a product. => Gather verifiable items such as terms, refund policy, registration details, permitted references and FAQs into one pack to share on request.
+A: Measure trust objections over time. => Count how often trust is raised and the reasons, then check whether new proof materials reduce the number over time.
+A: How do you rebuild trust after a mistake? => Own it, fix it, follow up.
+iv: How do you handle a customer who does not trust you?|What builds trust in sales?
+asg: Prepare a one-page trust pack for a fictional company and role-play the objection.
+sol: Pack contains verifiable items; role-play acknowledges and offers proof without pressure.
+====
+id: 5.07
+title: Objection - "I Do Not Need This Product"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Sometimes the customer truly has no need. Sometimes they have not seen the problem. Good questions tell you which.
+obj: Explore need respectfully; Accept a true no; Reposition when a hidden need exists
+expl: **Customer statement:** "We do not need this."
+**May mean:** no problem exists; problem not noticed; priority is elsewhere; misunderstanding of the product.
+**Best response:** "Fair enough. May I ask how you handle [relevant task] today?"
+**Follow-up question:** "What would make a tool like this worth considering?"
+**What not to say:** "You do need it." "Everyone needs it."
+**Exploring:** ask about recent issues, time spent, errors or customer complaints.
+**Accepting:** if there is no need, thank them and leave on good terms.
+**Role-play:** a firm customer; success is either uncovering a gap or politely exiting.
+why: Pushing a product on someone who does not need it creates complaints and churn.
+ex: Consultative sellers decline unfit deals to protect reputation.
+demo: "We do not need software." "Understood. How do you track payments today?" "A notebook." "How often are entries missed?" "Sometimes." "That is exactly what this addresses; would it be worth a ten-minute look?"
+pro: "How do you handle that today?"|"If your needs change, I would be glad to help."
+mist: Arguing; Inventing problems; Overpromising; Ignoring honest feedback
+best: Ask about current process; Respect a true no; Log reasons
+B: What may "no need" mean? => No problem or unnoticed problem.
+B: What should you ask? => How they handle it today.
+B: Should you insist? => No.
+B: What do you do if there is truly no need? => Thank them and move on.
+B: What should you log? => Reason and future potential.
+I: How do you uncover a hidden need? => Ask about recent issues and costs.
+I: Why avoid inventing problems? => It is dishonest and damages trust.
+I: What is the risk of selling to no-need customers? => Churn and complaints.
+I: How do you leave on good terms? => Thank and offer future help.
+I: What if they say "maybe later"? => Agree a date to check.
+A: Role-play a customer with a hidden need. => Ask about recent problems, time spent and errors, and let the customer discover the gap instead of telling them they need it.
+A: Decide when to walk away. => When no need after fair exploration.
+A: Handle a customer who has a need but no priority. => Explore cost of delay.
+A: Use customer stories honestly. => Use only real examples with permission, describe typical rather than guaranteed results and avoid exaggerating.
+A: Evaluate a call where you pushed too hard. => Identify moments where you ignored signals, repeated the pitch or argued, and plan a replacement response such as asking a question and accepting a no.
+iv: What do you do if a customer says they do not need your product?|When do you walk away?
+asg: Write and role-play two scenarios: one with a hidden need, one with a true no.
+sol: Hidden-need scenario uncovers a gap with questions; true-no scenario ends politely.
+====
+id: 5.08
+title: Objection - "Send Me Details First"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: "Send me details" can be a real request or a polite brush-off. Respond in a way that keeps control of the next step.
+obj: Ask what details matter; Send a tailored message; Fix a follow-up time
+expl: **Customer statement:** "Send me details."
+**May mean:** genuine interest; wanting to end the call; needing something to share internally.
+**Best response:** "Happy to. So I send what is useful, which matters most: pricing, features or how setup works?"
+**Follow-up question:** "I will send it today by 5; may I call Thursday at 11 to answer questions?"
+**What not to say:** "Sure" followed by a generic brochure; "I will send everything."
+**Send:** short message with 3 bullets and a link; only on a permitted channel.
+**Follow up:** call at the agreed time.
+**Role-play:** customer deflects; success is a specific request and a dated follow-up.
+why: Without a follow-up time, information gets ignored.
+ex: SDRs use a "send and schedule" habit.
+demo: "Send details." "Happy to. Is it pricing or features you want to see first?" "Pricing." "I will send the plan comparison today. May I call Thursday at 11 to answer questions?"
+pro: "What should I include?"|"I will call you on Thursday at 11."
+mist: Sending generic PDFs; No follow-up time; Sending to the wrong channel; Long messages
+best: Ask what to include; Keep it short; Fix a follow-up; Use permitted channels
+B: What might this mean? => Interest or a brush-off.
+B: What question do you ask? => What details matter most.
+B: What must you agree? => A follow-up time.
+B: What should the message include? => A short summary and link.
+B: Should you send everything? => No.
+I: Write a WhatsApp message after this request. => Short summary, link, follow-up time.
+I: What if they refuse a follow-up time? => Send it and add a CRM reminder.
+I: How do you stand out in their inbox? => Specific subject.
+I: What do you log? => What was sent and follow-up date.
+I: What if they never respond? => Follow the cadence and close politely.
+A: Convert "send details" to a meeting. => Offer a ten-minute walkthrough instead.
+A: Write a one-page summary that works for sharing. => Problem, solution, price, next step.
+A: Evaluate how many sends lead to calls. => Track how many sent details lead to a call or meeting and compare with calls where a follow-up time was fixed.
+A: How do you handle multiple recipients? => Ask who will see it.
+A: Compliance for messaging. => Make sure you have permission for the channel, identify yourself, keep messages relevant and stop when asked.
+iv: How do you respond when a customer says "send me details"?|How do you ensure follow-up?
+asg: Create a short details message and a follow-up script for this objection.
+sol: Message is brief and tailored; script references the agreed time.
+====
+id: 5.09
+title: Objection - "I Need Time to Think"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Needing time is reasonable. The risk is vagueness: without a named concern or date, the deal drifts.
+obj: Honour the need for time; Identify what needs thinking; Agree a decision date
+expl: **Customer statement:** "I need time to think."
+**May mean:** unresolved concern (price, risk, trust); approval needed; comparing options; stalling.
+**Best response:** "Absolutely. To help your thinking, what part would you like to think about most: cost, setup or results?"
+**Follow-up question:** "Would it help if we spoke again on Monday so you can ask questions?"
+**What not to say:** "What is there to think about?" "The price will go up tomorrow" (unless true).
+**Provide:** a summary, answers to likely concerns and a date.
+**Role-play:** customer is polite but vague; success is a named concern and a dated follow-up.
+why: Naming the concern lets you address it; a date keeps momentum.
+ex: Enterprise sellers use mutual action plans with agreed decision dates.
+demo: "I need time." "Of course. What part are you thinking about?" "Mostly the cost." "Let me show a smaller plan and the savings; shall we speak Monday?"
+pro: "What would you like to think through?"|"Shall we talk on Monday at 11?"
+mist: Pressuring; Accepting vagueness; No follow-up; Disappearing
+best: Ask the concern; Offer help; Set a date; Send a summary
+B: What might "need time" mean? => A real or unspoken concern.
+B: What question do you ask? => What they want to think about.
+B: What should you agree? => A date.
+B: What should you send? => A summary.
+B: Should you pressure? => No.
+I: Write a follow-up message after this objection. => Summary and proposed call time.
+I: What if the concern is price? => Offer options.
+I: What if the concern is approval? => Ask about the process and offer support.
+I: How do you avoid ghosting? => Stay in touch with value.
+I: What do you log? => Concern and date.
+A: Customer wants two weeks. What do you do? => Agree a date and offer information in between.
+A: Handle "I need to compare options". => Offer a comparison sheet.
+A: Create a mutual plan. => List the steps, owners and dates to reach a decision, such as a demo, pilot, legal review and signature, and share it with the customer.
+A: Evaluate a stalled deal. => Review concern and next step.
+A: Ethical urgency. => Use urgency only when a real, disclosed deadline exists, such as a published offer end date, and never invent one.
+iv: How do you respond to "I need time"?|How do you keep a deal moving?
+asg: Role-play this objection with three different concerns and write the follow-up messages.
+sol: Each role-play names a concern and sets a date; messages are brief.
+====
+id: 5.10
+title: Objection - "Your Competitor Is Cheaper"
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: A cheaper competitor changes the conversation to value. Your job is to compare fairly and help the customer see the total picture.
+obj: Compare price and scope honestly; Reframe to total value; Respond within your authority
+expl: **Customer statement:** "Your competitor is cheaper."
+**May mean:** price is the main criterion; they have not seen differences; negotiating.
+**Best response:** "Thank you for telling me. May I understand what is included in their price so we can compare fairly?"
+**Follow-up question:** "Beyond price, what matters most: support, setup, reports?"
+**What not to say:** "Then buy from them." "They are low quality." "They are lying."
+**Value comparison:** list scope, support, training, hidden costs, contract terms.
+**Options:** adjust scope or term; do not match blindly.
+**Role-play:** customer holds a competitor quote; success is a scope-based comparison and agreement on next step.
+why: Price comparisons are common; honest comparisons build trust.
+ex: B2B vendors use comparison sheets.
+demo: "Their plan is ₹1,500 and yours is ₹1,999." "Thank you. What does theirs include?" "Reminders only." "Ours includes payment links and reports. Would you like a side-by-side?"
+pro: "Let me compare what is included."|"What matters most beyond price?"
+mist: Criticising competitor; Matching price blindly; Making unverified claims; Defensiveness
+best: Ask what is included; Compare total cost; Offer options; Stay honest
+B: What may this objection mean? => Price focus or negotiation.
+B: What do you ask first? => What is included.
+B: What should you avoid? => Criticising the competitor.
+B: What should you compare? => Scope, support, terms, total cost.
+B: Should you match the price automatically? => No.
+I: Create a comparison list. => Features, support, setup, terms.
+I: Why consider total cost? => Hidden fees and effort.
+I: What if their product is truly better for the customer? => Be honest.
+I: What if the price gap is large? => Offer a smaller plan.
+I: What do you log? => Competitor quote and result.
+A: Build a comparison table for a given quote. => List scope, support, training, hidden costs and terms for both offers, cite each source and show the total cost fairly.
+A: Customer demands a price match. => Trade for term or scope within limits.
+A: Handle a procurement-driven comparison. => Provide documents such as scope, terms and references, explain differences factually and propose trades within your limits.
+A: Evaluate when to walk away. => When margin falls below limits.
+A: Explain value beyond price. => Describe outcomes, support, reliability and total cost of ownership, using the customer's own priorities.
+iv: What do you do if a customer says a competitor is cheaper?|How do you win on value?
+asg: Create a side-by-side comparison for a fictional quote and role-play the objection.
+sol: Comparison is fair and sourced; role-play offers a trade within limits.
+====
+id: 5.11
+title: Negotiation Fundamentals
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Negotiation is a structured conversation to reach an agreement both parties can accept. Preparation matters more than clever lines.
+obj: Prepare ideal, target and walk-away points; Understand interests; Trade concessions
+expl: **Preparation checklist:** your ideal outcome; target; walk-away (set by your company); items you can trade (term, payment timing, scope, training); the customer's likely interests; alternatives (BATNA).
+**During:** confirm value; ask questions; listen for interests behind positions; propose packages; concede small and late; use silence; stay calm.
+**Trading:** "If you commit to 12 months, I can include training."
+**After:** summarise in writing and update the CRM.
+**Ethics:** truthful claims, no fake competitors or deadlines.
+why: A disciplined approach protects margin and relationships.
+ex: B2B contracts commonly trade price against term and payment.
+demo: Customer: "Reduce the price by 20 percent." BDA: "I cannot do 20, but with an annual plan and quarterly prepayment I can request 8 percent and waive setup. Does that work?"
+pro: "What would make this a clear yes?"|"If I can do X, can you do Y?"
+mist: Discounting first; Revealing limits; Anger; Unwritten agreements
+best: Prepare; Trade; Document; Escalate honestly
+B: What is negotiation? => A conversation to reach agreement.
+B: What is a walk-away point? => The limit beyond which you will not agree.
+B: What does "trade" mean? => Give in exchange for something.
+B: Who sets your limits? => Your company.
+B: What should follow an agreement? => A written summary.
+I: What is BATNA? => Best alternative to a negotiated agreement.
+I: What is the difference between positions and interests? => Demand vs reason.
+I: Why concede late and small? => It signals limits.
+I: What can you trade besides price? => Term, payment, scope, support.
+I: Why is silence useful? => It prompts the other side.
+A: Prepare a negotiation sheet for a ₹2,00,000 deal. => Ideal, target, walk-away, trades.
+A: A customer threatens to leave. What do you do? => Ask about interests and offer options within authority.
+A: Respond to a final "take it or leave it" offer. => Check authority, summarise and decide.
+A: How do you negotiate without authority? => Say so and escalate with a timeline.
+A: Evaluate a negotiation recording. => Check whether you prepared limits, explored interests, traded concessions, stayed calm and confirmed the agreement in writing.
+iv: How do you negotiate?|Tell me about a time you negotiated.
+asg: Prepare a negotiation sheet and role-play a discount request for 10 minutes.
+sol: Sheet shows limits and trades; role-play uses "if...then" trades.
+====
+id: 5.12
+title: Pricing Discussions
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Price is a conversation about value, options and fairness. How and when you present it matters.
+obj: Present price after value; Use tiered options; Handle price questions early
+expl: **When to present:** after you understand needs and have shown value. If asked early, give a range and explain that the exact price depends on needs.
+**Structure:** options (basic, standard, premium) with clear inclusions; recommend one.
+**Phrase:** "Based on what you told me, I recommend the Standard plan at ₹3,499 a month, which includes X and Y."
+**Handling "what is the price?" on the first call:** "It starts from ₹1,999 a month; to recommend the right plan, may I ask a few questions?"
+**Transparency:** disclose taxes, setup fees, renewal terms.
+**Silence after price:** let the customer respond.
+why: Clear, confident pricing reduces haggling.
+ex: SaaS firms publish plan tiers.
+demo: "The Basic plan is ₹1,999, Standard ₹3,499 with reports, Premium ₹5,999 with training. For your two branches I suggest Standard."
+pro: "Here are three options."|"Let me explain what is included."
+mist: Apologising for price; Hiding extra charges; Quoting before understanding needs; Rambling after stating price
+best: Value first; Options; Transparency; Pause
+B: When should you present price? => After understanding needs and showing value.
+B: What is a tier? => A plan level with defined inclusions.
+B: What should you do after stating price? => Pause.
+B: What should be disclosed? => Taxes, fees and terms.
+B: Should you recommend an option? => Yes.
+I: What if asked price in the first minute? => Give a range and ask to understand needs.
+I: Why offer three options? => Easier choice.
+I: How do you explain a higher tier? => Link to needs.
+I: What is anchoring? => First number sets expectations.
+I: How do you present price in writing? => Clear table.
+A: Design three tiers for a CRM. => Differentiate by features and support.
+A: A customer says "price is not shown on your website". What do you do? => Explain and give a range.
+A: Handle a request for a custom price. => Check policy and scope.
+A: Compare monthly vs annual pricing. => Annual plans usually offer a discount for commitment and cash upfront, while monthly gives flexibility at a higher price per month.
+A: Evaluate your price conversation. => Value, options and pause.
+iv: How do you discuss price?|How do you quote confidently?
+asg: Create a three-tier pricing sheet and a 60-second price conversation script.
+sol: Tiers have clear inclusions; script presents value first, recommends one option and pauses.
+====
+id: 5.13
+title: Value Selling
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: Value selling means showing that the benefit of your solution exceeds its cost for this customer. Price is judged against value, not in isolation.
+obj: Quantify value in rupees, time or risk; Build a simple ROI; Present value in the customer's language
+expl: **Value types:** time saved, money saved, revenue gained, risk reduced, quality improved.
+**Quantify:** use customer numbers from discovery. Example: 3 days a month at ₹1,500 a day = ₹4,500 saved per month.
+**ROI:** (benefit − cost) ÷ cost × 100. Benefit ₹4,500, cost ₹2,000: net ₹2,500; ROI 125 percent per month.
+**Present:** "You told me X; here is how that translates in rupees."
+**Be conservative:** state assumptions; invite the customer to adjust.
+**Proof:** pilot, references.
+why: Value framing justifies price and shortens decisions.
+ex: B2B software firms provide ROI calculators.
+demo: "You spend 8 hours monthly on reminders. At ₹300 an hour that is ₹2,400. Our plan is ₹1,999, plus you collect earlier."
+pro: "Let me quantify that."|"Please correct my assumptions."
+mist: Inflated claims; Ignoring customer numbers; Complex models; Promising guaranteed results
+best: Use their numbers; Be conservative; Show assumptions; Pilot
+B: What is value selling? => Selling based on benefit versus cost.
+B: Name a value type. => Time saved.
+B: What is the ROI formula? => (Benefit − cost) ÷ cost × 100.
+B: Whose numbers should you use? => The customer's.
+B: Should claims be conservative? => Yes.
+I: Compute ROI: benefit ₹4,500, cost ₹2,000. => 125 percent.
+I: Why invite corrections? => Builds credibility.
+I: What if they cannot quantify? => Use ranges.
+I: How do pilots help? => Prove value.
+I: What is a non-financial value? => Reduced stress or risk.
+A: Build a value case for a school-fee app. => Time, collection speed, errors.
+A: A customer disputes your assumptions. => Listen, ask which assumption seems wrong, adjust the numbers together and show that the case still holds or change the offer.
+A: Present value to a CFO. => Use ROI, payback period and risk reduction, with conservative assumptions and numbers the CFO can verify.
+A: Present value to an owner. => Focus on control, growth and time freed, using simple numbers and a short pilot to prove it.
+A: Evaluate when value is unclear. => Offer a small pilot with agreed success measures so the customer can see value before committing.
+iv: How do you sell value, not price?|How do you justify cost?
+asg: Create a value calculation for a product using realistic assumptions and present it in 60 seconds.
+sol: Calculation is clear, assumptions are stated and the pitch invites adjustment.
+====
+id: 5.14
+title: Closing Techniques for Negotiation Stage
+level: 05-OBJECTION-HANDLING-AND-NEGOTIATION
+intro: After objections and negotiation, you must ask for the decision and confirm it. Ethical closing helps customers act on a choice they have already made.
+obj: Use summary, alternative and next-step closes; Confirm agreements in writing; Handle a final no
+expl: **Techniques**
+- Summary close: restate needs, solution, price, then ask.
+- Alternative close: "Shall we start on the 1st or the 15th?"
+- Next-step close: set a decision meeting date.
+- Concession close: "If I can include training, can we confirm today?" (only with real authority).
+- Deadline close: only with a real deadline.
+**Buying signals:** questions about start date, onboarding, contract terms.
+**After yes:** written confirmation, invoice, handover.
+**After no:** ask what would change, accept and keep the relationship.
+why: A clear ask converts agreement into action.
+ex: Account executives send order forms or agreements immediately after a verbal yes.
+demo: "To confirm: Standard plan for two branches, ₹3,499 a month, setup waived, start on the 1st. Shall I send the agreement?"
+pro: "Shall we go ahead?"|"I will send the confirmation now."
+mist: Closing too early; Fake urgency; Talking after the ask; No written confirmation
+best: Confirm fit; Ask clearly; Be silent; Document
+B: What is a summary close? => Restating key points then asking for the decision.
+B: What is an alternative close? => Offering two options both of which mean yes.
+B: Name a buying signal. => A question about start date.
+B: What follows a yes? => Written confirmation.
+B: Is fake urgency acceptable? => No.
+I: Write a summary close. => "Based on X, Y and Z, shall we go ahead?"
+I: What if they say no at the end? => Ask what would change and accept.
+I: What is a concession close? => Offer a small concession for immediate commitment.
+I: Why wait after the ask? => It gives them space.
+I: How do you confirm in writing? => Email the terms.
+A: Practise closes for three personalities. => Adapt the close to a direct, a cautious and a friendly personality, using a clear summary for the first, evidence for the second and warmth for the third.
+A: The customer agrees but delays the paperwork. => Ask what is pending.
+A: A last-minute demand appears. => Check whether you have the authority, evaluate the cost, trade something in return and escalate if needed.
+A: Compare closing in B2B and B2C. => B2B: process; B2C: trust.
+A: Evaluate a closing recording. => Review whether the ask was clear, honest and unpressured and whether you confirmed the agreement in writing.
+iv: How do you close a deal?|What do you do after a yes?
+asg: Role-play three closes with different reactions and write the confirmation message.
+sol: Closes are honest and clear; confirmation lists all agreed terms.

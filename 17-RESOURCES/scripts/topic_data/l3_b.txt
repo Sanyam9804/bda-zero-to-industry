@@ -1,0 +1,336 @@
+id: 3.21
+title: AIDA Framework
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: AIDA stands for Attention, Interest, Desire, Action. It structures persuasive messages from first glance to response.
+obj: Explain the four steps; Write an AIDA email; Know when AIDA fits
+expl: Attention: a specific subject or opening that stops scrolling. Interest: a relevant fact about their situation. Desire: a benefit with proof that makes them want the result. Action: one clear next step. Best for emails, ads, landing pages and short pitches.
+why: It gives beginners a reliable structure for outreach copy.
+ex: D2C brands use AIDA in WhatsApp campaigns and ads: a hook, a benefit, social proof and a buy or enquire button.
+demo: Subject: "Fewer lost leads in 14 days?" Interest: "Your enquiry form is live." Desire: "Teams using reminders miss fewer follow-ups." Action: "10-minute demo Thursday?"
+pro: "Quick question about your enquiry follow-ups."|"Would Thursday at 4 pm suit you for a short walkthrough?"
+mist: Weak attention line; Features without benefits; Several CTAs
+best: One idea per message; Real proof; Clear single CTA
+B: Expand AIDA. => Attention, Interest, Desire, Action.
+B: Which step is the CTA? => Action.
+B: Best use? => Emails and short pitches.
+B: What builds Desire? => Benefits and proof.
+B: How many CTAs? => One.
+I: Write an attention line for a payroll app. => "Payroll errors cost you hours every month."
+I: Difference between Interest and Desire. => Interest says it is relevant; desire makes them want the outcome.
+I: Which proof is acceptable? => True, checkable customer results.
+I: Where does AIDA fail? => Complex consultative sales needing discovery.
+I: Convert a feature to desire. => Add the benefit and outcome.
+A: Critique an email with three CTAs. => Remove two; keep one action.
+A: Build an AIDA WhatsApp message. => Hook, relevant line, proof, link or question.
+A: Adapt AIDA for a CFO. => Cost, risk and ROI in the desire step.
+A: Compare AIDA and PAS. => AIDA builds interest stepwise; PAS starts from pain.
+A: Measure AIDA effectiveness. => Reply rate, meeting rate by version.
+iv: Which frameworks do you use for writing?|Explain AIDA with an example.
+asg: Write AIDA versions of one email for two audiences and compare.
+sol: Two emails that differ in attention hook and desire proof, each with a single CTA.
+====
+id: 3.22
+title: SPIN Selling
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: SPIN is a questioning method by Neil Rackham: Situation, Problem, Implication, Need-payoff.
+obj: Write all four question types; Run a SPIN conversation; Avoid interrogation
+expl: Situation questions gather facts. Problem questions reveal difficulties. Implication questions explore consequences and cost. Need-payoff questions let the customer state the value of a solution. Use few situation questions (research first) and more implication questions.
+why: Strong in medium to complex sales where needs are not obvious.
+ex: Enterprise software and services teams train on SPIN-style discovery.
+demo: S: "How do you manage attendance?" P: "What errors occur?" I: "How many hours does fixing errors take and what if salaries are late?" N: "If errors dropped, how would that help?"
+pro: "What happens when that occurs?"|"How would solving that help your team?"
+mist: Too many situation questions; Rapid-fire questions; Skipping implication
+best: Research first; Conversational tone; Summarise
+B: Expand SPIN. => Situation, Problem, Implication, Need-payoff.
+B: Which gathers facts? => Situation.
+B: Which explores consequences? => Implication.
+B: Who lets the customer state value? => Need-payoff.
+B: Is SPIN a script? => No, a guide.
+I: Write a problem question. => "What is hardest about your current process?"
+I: Why limit situation questions? => Research shows them; customers tire.
+I: Implication example. => "What does a missed lead cost per month?"
+I: Need-payoff example. => "How valuable would automatic reminders be?"
+I: Where does SPIN fit best? => Complex consultative sales.
+A: Design 8 SPIN questions for school software. => Write two questions for each type: situation (current process), problem (difficulties), implication (impact) and need-payoff (value of a fix).
+A: Fix an interrogation call. => Mix statements and paraphrases.
+A: Combine with MEDDIC. => SPIN finds pain; MEDDIC organises deal facts.
+A: Handle a customer who says there is no problem. => Explore implications of the status quo.
+A: Evaluate a call recording for SPIN balance. => Count situation, problem, implication and need-payoff questions; a balanced call has few situation questions and more implication questions.
+iv: What is SPIN selling?|Which question type matters most?
+asg: Prepare and run a SPIN discovery role-play with a partner.
+sol: Balanced questions, paraphrases and a clear need-payoff summary.
+====
+id: 3.23
+title: BANT Qualification
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: BANT is a quick qualification checklist: Budget, Authority, Need, Timeline. It originated at IBM and remains popular for fast-moving sales. This topic shows how to ask the four questions naturally and when to use a different method.
+obj: Ask each BANT question conversationally; Score and record BANT in the CRM; Know BANT's limits and alternatives
+expl: **The four elements and sample questions**
+- Need: "What problem are you trying to solve?" "What happens today when that occurs?"
+- Authority: "Who else will be involved in choosing a solution?" "How are decisions like this usually made?"
+- Budget: "To suggest the right plan, what range have you set aside?" (explain why you ask)
+- Timeline: "When would you like this to be working?" "What is driving that date?"
+**Best order:** Need first (it earns the right to ask the rest), then Timeline, Authority, Budget. Order is flexible.
+**Scoring:** give 0-2 for each element: 0 unknown, 1 partly confirmed, 2 confirmed. 7-8 hot, 4-6 warm, 0-3 cold.
+**Recording:** BANT fields in CRM with the customer's own words.
+**Limits:** budget can be created once value is clear; many buyers share authority; enterprise deals need deeper methods such as MEDDIC; rigid checklists feel like interrogations.
+why: It lets a BDA decide in one conversation whether to book a demo, nurture or stop.
+ex: SaaS SDR teams commonly use BANT-style criteria to decide which leads go to account executives.
+demo: BDA: "What made you look at a billing app?" Lead: "GST filing takes my staff two days." BDA: "Who decides on tools like this?" Lead: "Me and my accountant." BDA: "When would you like it running?" Lead: "Before the next quarter." BDA: "To suggest the right plan, what range feels comfortable?" Lead: "Around ₹2,000 a month." Score: need 2, authority 2, timeline 2, budget 2 = 8 hot. Book the demo.
+pro: "So I can recommend the right plan, may I ask what range you have in mind?"|"Who else should join the demo so we answer everyone's questions?"
+mist: Opening with the budget question; Reading BANT like a checklist; Ignoring influencers; Writing nothing in the CRM
+best: Need first; Explain why you ask; Paraphrase answers; Record scores and quotes
+B: What does BANT stand for? => Budget, Authority, Need, Timeline.
+B: Which element do you usually ask about first? => Need.
+B: What is authority? => The power to decide or approve the purchase.
+B: Where should you record BANT answers? => In the CRM.
+B: Why explain why you ask a budget question? => It makes the question feel helpful instead of intrusive.
+I: Score a lead with confirmed need, unknown budget, partial authority and a vague timeline. => Need 2, budget 0, authority 1, timeline 1 = 4, warm.
+I: What do you do if the lead has need but no authority? => Find the decision-maker and offer a joint call.
+I: Write a natural budget question. => "To suggest the right plan, what range have you planned for this?"
+I: Why is BANT weak for enterprise deals? => Many stakeholders and approval stages need deeper tracking.
+I: What if the lead refuses to share budget? => Move on, discuss value and options, and revisit later.
+A: Create BANT questions for a school ERP. => Need: fee/attendance pain; authority: principal/trustees; budget: annual range; timeline: academic year start.
+A: A lead has need and budget but no timeline. What next? => Treat as warm, explore the trigger and set a check-in date.
+A: How would you validate BANT scoring? => Compare scores of won and lost deals and adjust the thresholds.
+A: When do you switch from BANT to MEDDIC? => When deal value, stakeholders and cycle length grow.
+A: How do you avoid sounding like an interrogator? => Use paraphrases, link each question to helping them, and share information in return.
+iv: How do you qualify using BANT?|What are BANT's weaknesses?
+asg: Write natural BANT questions for a product, run three role-plays and record the scores in a table.
+sol: Questions flow conversationally, scores are justified with customer quotes and each lead has a next action.
+====
+id: 3.24
+title: FAB Framework
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: FAB stands for Feature, Advantage, Benefit. It converts product facts into the value a specific customer cares about. Customers buy outcomes, not features.
+obj: Convert features into benefits using the FAB chain; Build a FAB table for your product; Avoid feature dumping and unprovable claims
+expl: **The chain**
+- Feature: what it is or has. ("Automatic payment reminders")
+- Advantage: what it does better or differently. ("Reminders go out without anyone remembering")
+- Benefit: what it means for this customer. ("Your team saves hours each month and fees arrive earlier")
+**Bridge phrases:** "which means", "so you can", "that helps you".
+**Link to need:** use the customer's own words from discovery. Only present the features that matter to them.
+**Prove it:** back benefits with numbers, trials or references that are true.
+**FAB table (example):**
+| Feature | Advantage | Benefit |
+|---|---|---|
+| Payment links in reminders | Parents can pay instantly | Faster collection |
+| Parent receipts by message | No manual receipts | Less admin and fewer disputes |
+| Monthly reports | Auto-generated | Owner sees dues in minutes |
+**Use when:** pitching, demo, writing proposals, answering "what is different?"
+why: Feature lists bore customers; benefits tied to their pain move them to act.
+ex: Telecom and consumer-electronics sales staff turn specifications into everyday benefits.
+demo: Customer: "Our staff waste time chasing parents." BDA: "Our app sends reminders automatically with payment links, which means your staff no longer chase each parent, so you get back the hours and collect earlier."
+pro: "That means your team spends less time on follow-ups."|"Based on what you told me, this feature matters most."
+mist: Listing features only; Generic benefits; Claims you cannot prove; Pitching features the customer did not ask about
+best: Start with their need; Use "which means"; Quantify; Verify claims
+B: What does FAB stand for? => Feature, Advantage, Benefit.
+B: Which part matters most to the customer? => The benefit.
+B: Give a feature of a water bottle. => Double-wall insulation.
+B: Give the benefit for that feature. => Cold water stays cold all day at work.
+B: What bridge phrase links feature to benefit? => "Which means".
+I: Convert "cloud-based" to a benefit. => You can access it from anywhere without installing servers.
+I: Why should FAB use the customer's words? => It shows you listened and makes the benefit relevant.
+I: What makes a benefit credible? => Numbers, trials or real references.
+I: When is FAB most useful? => In pitches, demos and proposals.
+I: Why avoid pitching every feature? => It overwhelms and hides what matters.
+A: Build a 5-row FAB table for a CRM aimed at tutors. => Rows such as reminders, notes, reports with advantages and benefits.
+A: A customer says "I do not need that feature." What do you do? => Ask what matters instead and re-align.
+A: Adapt a FAB for an owner and an accountant. => Owner: revenue and control; accountant: accuracy and time.
+A: How do you avoid false claims in benefits? => Use verified data and say "typically" only if supported.
+A: Critique this pitch: "We have 50 features". => Replace with 2-3 needs-linked FAB statements.
+iv: Explain features versus benefits.|Pitch a pen using FAB.
+asg: Create a FAB table of eight features for a product and write two spoken pitches using it.
+sol: Each row has a customer-relevant benefit and each spoken pitch uses "which means" and one verified proof.
+====
+id: 3.25
+title: PAS Framework
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: PAS stands for Problem, Agitate, Solution. You name a real problem, show honestly what it costs the customer, and then present your offer. It is common in cold emails, ads and openers.
+obj: Write PAS messages; Agitate truthfully without scaring; Decide when PAS is the right tool
+expl: **Steps**
+1. Problem: name a pain the customer recognises. ("Following up with parents on late fees takes hours.")
+2. Agitate: explain the consequences, using facts. ("Late fees delay salaries and create awkward conversations.")
+3. Solution: show how your offer removes it. ("BrightPay sends reminders and payment links automatically.")
+4. Ask: one soft CTA.
+**Ethics:** the agitation must be proportionate and true; do not invent risks or pressure.
+**When PAS works:** the pain is real and widely felt; cold outreach with little time.
+**When it fails:** the customer does not feel the pain; complex deals needing discovery.
+**Call opener version:** "Many centres tell me chasing fees takes hours and delays salaries. Is that something you deal with?"
+why: Pain-led messages get attention quickly because they start from the customer's world.
+ex: Tax-filing apps remind users of deadlines and penalties, then offer guided filing.
+demo: Email: "Hi Mr Rao, chasing late fees can take your team hours each month (problem) and delays payments you depend on (agitate). BrightPay automates reminders and payment links (solution). Would a 15-minute walkthrough on Thursday help?"
+pro: "Is chasing payments taking up your team's time?"|"Here is a simple way to reduce that."
+mist: Fear-mongering; Naming the wrong problem; Weak link between problem and solution; Stacking many problems
+best: Validate the pain with research; Keep agitation factual; One problem per message; End with a soft ask
+B: What does PAS stand for? => Problem, Agitate, Solution.
+B: What does "agitate" mean here? => Show the consequences of the problem.
+B: Is exaggeration acceptable? => No, keep it true.
+B: When does PAS work best? => When the pain is real and widely felt.
+B: What should follow the solution? => One clear, soft ask.
+I: Write a PAS line for late payroll. => Problem: payroll errors; agitate: staff complaints and rework; solution: automated payroll.
+I: How do you check that the problem exists? => Research and early discovery questions.
+I: Compare PAS and AIDA. => PAS starts from pain; AIDA builds interest in steps.
+I: Turn PAS into a call opener. => Ask a question about the pain.
+I: What if the prospect says "that is not an issue"? => Ask how they handle it and adjust.
+A: Write two PAS emails for different problems of a school. => One about fees, one about attendance reports.
+A: A manager asks you to exaggerate the risk. Respond. => Explain you will keep claims accurate and offer a truthful alternative.
+A: How do you quantify agitation? => Use hours, rupees or delays from discovery.
+A: Combine PAS with FAB. => Use PAS for the opener and FAB in the solution.
+A: Measure PAS email performance. => Reply and meeting rates against a different framework.
+iv: What is PAS?|Give a PAS example.
+asg: Write three PAS cold emails for three problems and review each for honesty.
+sol: Each email names a real problem, agitates proportionately, links a solution and has one soft CTA.
+====
+id: 3.26
+title: MEDDIC Fundamentals
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: MEDDIC is a qualification and deal-management method for complex B2B sales. It helps sellers know whether a deal is real, who matters, and what is missing.
+obj: Define the six MEDDIC elements; Complete a MEDDIC sheet for a deal; Use gaps to plan next actions
+expl: **The six letters**
+- Metrics: the measurable value the customer expects (hours saved, revenue gained, cost reduced).
+- Economic buyer: the person with budget authority who can say yes.
+- Decision criteria: what they will judge options on (price, security, integration, support).
+- Decision process: steps, people and timing to approve (demo, pilot, legal, finance).
+- Identify pain: the business problem and its cost.
+- Champion: an internal person who wants you to win and helps you navigate.
+**Using it:** after each call update the sheet; any blank or uncertain field is a risk and a next action ("meet the economic buyer").
+**Deal review questions:** Who signs? What number proves value? What are the steps and dates? Who is helping us?
+**Fit:** high-value deals with several stakeholders; for smaller deals BANT is enough.
+why: It improves forecast accuracy and keeps BDAs and AEs honest about deal health.
+ex: Enterprise software and services teams ask for MEDDIC fields before moving a deal to a late stage.
+demo: Deal: payroll for a 120-person manufacturer. Metrics: save 3 days a month. Economic buyer: Finance Head. Criteria: price, attendance integration, support. Process: demo, pilot, finance approval, agreement. Pain: month-end errors. Champion: HR Manager. Gap: Finance Head not met yet, so the next step is a joint call.
+pro: "Who signs off on a decision like this?"|"What would success look like in numbers?"
+mist: Treating the champion as the buyer; Skipping the decision process; No metrics; Filling the sheet with guesses
+best: Update after every call; Mark unknowns honestly; Use gaps to plan next steps; Verify with the buyer
+B: What does MEDDIC stand for? => Metrics, Economic buyer, Decision criteria, Decision process, Identify pain, Champion.
+B: Who is the economic buyer? => The person who controls the budget.
+B: Who is a champion? => An internal supporter who helps you win.
+B: What kind of deals use MEDDIC? => Complex B2B deals.
+B: What does a blank field mean? => A risk and a next action.
+I: Difference between decision criteria and decision process. => Criteria are what they judge; process is the steps and people.
+I: Give a metric example. => Hours saved per month.
+I: How do you test a champion? => See whether they take actions for you, such as arranging meetings.
+I: Why is meeting the economic buyer important? => They can approve or veto.
+I: How does MEDDIC compare to BANT? => It is deeper and better for complex deals.
+A: Fill a MEDDIC sheet for a school-ERP deal. => All six fields with evidence and gaps.
+A: Your champion has no influence. What do you do? => Help them build a case and seek access to the buyer.
+A: How would you present MEDDIC in a forecast meeting? => Show completed fields and gaps with dates.
+A: What if the economic buyer refuses to meet? => Use the champion to understand concerns and find alternative routes.
+A: How do you keep MEDDIC sheets honest? => Use evidence and customer quotes.
+iv: What is MEDDIC?|Which method for enterprise deals?
+asg: Complete a MEDDIC sheet for a fictional deal and list three next actions from the gaps.
+sol: All six fields filled with evidence, gaps clearly labelled and each gap converted into a dated action.
+====
+id: 3.27
+title: Consultative Selling
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: In consultative selling, the seller acts as a trusted advisor: they diagnose first, recommend what fits and sometimes advise against buying. The relationship matters more than a single sale.
+obj: Practise advisor behaviours; Make honest recommendations; Build long-term trust and referrals
+expl: **Core behaviours**
+1. Prepare: research the customer's situation.
+2. Ask more than tell; listen to understand.
+3. Diagnose: separate symptoms from causes.
+4. Recommend what fits, even if smaller or later.
+5. Be transparent about limits, risks and costs.
+6. Follow up and help after the sale.
+**Contrast:** a transactional seller pushes the product on offer; a consultative seller starts with the customer's goal.
+**Where it fits:** education counselling, financial advice, enterprise software, healthcare services, any complex or high-trust purchase.
+**Trade-offs:** slower; needs knowledge; results show in retention and referrals.
+**Ethics:** advice must benefit the customer; disclose conflicts of interest.
+why: Trust shortens future sales cycles and reduces churn.
+ex: Mutual-fund distributors and education counsellors recommend based on goals and risk, and referrals follow.
+demo: Customer asks for the premium plan. BDA asks about team size and goals, then says: "Based on what you told me, the standard plan covers your needs. The premium features may not add value yet; you can upgrade later."
+pro: "Based on your goal, I would suggest..."|"This may not be the best fit right now, and here is why."
+mist: Hidden agendas; Overselling; Ignoring concerns; Talking more than listening
+best: Be honest; Needs first; Document advice; Follow up
+B: What is consultative selling? => Selling as a trusted advisor.
+B: Should you ask more or tell more? => Ask more.
+B: Do you always recommend the biggest plan? => No.
+B: What does it build? => Trust and referrals.
+B: Where does it fit well? => Complex, high-trust sales.
+I: How does it differ from transactional selling? => It starts with the customer's goal, not the product.
+I: Give a sign of honesty. => Admitting limits or advising against a purchase.
+I: What do you document? => Needs and advice given.
+I: What is a disadvantage? => It can be slower.
+I: How do referrals relate? => Trusted advisors get recommended.
+A: Advise against a sale. Write what you would say. => Explain fit, give alternatives and keep the relationship.
+A: Balance targets with ethics. => Aim for fit customers, escalate pressure and keep honesty.
+A: How do you build expertise quickly? => Study products, customers and industry.
+A: How do you show consultative behaviour in a recording? => Questions, summaries, tailored recommendations.
+A: Compare consultative and solution selling. => Consultative stresses advisory relationship; solution selling stresses diagnosing a business problem and outcome.
+iv: What is consultative selling?|Would you ever turn down a sale?
+asg: Role-play a consultation where the best answer is a smaller option, and write a recap message.
+sol: Role-play shows diagnosis, an honest recommendation and a recap that explains the reasoning.
+====
+id: 3.28
+title: Solution Selling
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: Solution selling starts with a business problem and sells the outcome, not the product. The seller diagnoses the problem, quantifies its cost and shows how the offer delivers a measurable result.
+obj: Diagnose and quantify a problem; Link features to outcomes; Build a simple ROI case
+expl: **Steps**
+1. Identify the problem and its owner.
+2. Quantify the cost (time, money, risk).
+3. Define the desired outcome in measurable terms.
+4. Design the solution that delivers it (may include services, not only a product).
+5. Prove: pilot, case study or references.
+6. Agree on success measures and a plan.
+**ROI formula (simple):** (benefit − cost) ÷ cost × 100.
+**Example:** a payroll error problem costs 3 days a month of an accountant at ₹1,500 a day = ₹4,500 a month; the solution costs ₹2,000 a month and removes 80 percent of the effort, saving ₹3,600; net benefit ₹1,600 a month.
+**Stakeholders:** align the user (saves time), the finance head (saves money) and IT (fits systems).
+**Pitfalls:** over-customising, promising results you cannot control, ignoring change effort.
+why: Outcome-based selling justifies price and builds credibility with senior buyers.
+ex: Logistics and manufacturing software firms sell reduced delays or downtime, not just software.
+demo: "You said errors cost your accountant three days a month, about ₹4,500. Our system removes most of that for ₹2,000 a month. Shall we test it on one month's data to confirm?"
+pro: "What is this problem costing you each month?"|"Let us agree how we will measure success."
+mist: Skipping diagnosis; Vague outcomes; Promising what you cannot control; Over-customising
+best: Quantify; Pilot; Align stakeholders; Document success measures
+B: What is solution selling? => Selling an outcome that solves a diagnosed problem.
+B: What is the first step? => Identify the problem.
+B: Why quantify the problem? => To show the value of solving it.
+B: What can prove the solution? => A pilot or case study.
+B: Is product-first the right approach? => No.
+I: Compute net benefit: saving ₹3,600 monthly for a cost of ₹2,000. => ₹1,600 a month.
+I: Compute ROI for that case. => 1,600 ÷ 2,000 = 80 percent monthly.
+I: Why align several stakeholders? => Each cares about different outcomes.
+I: What is a success measure? => A metric agreed to judge results.
+I: What is a pitfall? => Over-promising results.
+A: Build an ROI case for a fee-reminder app saving 8 hours at ₹300 an hour for a ₹1,999 plan. => Savings ₹2,400; net ₹401 monthly; plus faster collection.
+A: The prospect says there is no problem. What do you do? => Explore costs and risks of the status quo or move on.
+A: How do you defend price using outcomes? => Compare cost with quantified benefits.
+A: Plan a pilot with success criteria. => Scope, duration, metrics, review date.
+A: Compare solution and consultative selling. => Solution: outcome and ROI; consultative: advisory relationship.
+iv: What is solution selling?|How do you justify your price?
+asg: Build an ROI case for a sample deal including assumptions, calculations and a pilot plan.
+sol: ROI numbers are correct, assumptions are stated and the pilot has metrics and dates.
+====
+id: 3.29
+title: Challenger Sale Fundamentals and Choosing a Framework
+level: 03-SALES-PROCESS-AND-METHODOLOGY
+intro: The Challenger approach teaches customers something new, tailors the message and takes respectful control of the conversation. This topic also summarises when to use each framework.
+obj: Explain Teach-Tailor-Take control; Use insight ethically; Choose among frameworks
+expl: Teach: share a relevant insight backed by data. Tailor: adapt to the person's role. Take control: guide the conversation to a decision, respectfully. Choosing: AIDA/PAS for writing, FAB for pitching, BANT for quick qualification, SPIN for discovery, MEDDIC for enterprise, consultative or solution selling for advice-led deals, Challenger when customers are stuck in the status quo.
+why: A BDA who chooses the right tool saves time.
+ex: Enterprise teams use insight-led outreach about hidden costs.
+demo: "Most teams assume payroll errors are small; here is a way to estimate yours."
+pro: "Here is something many firms overlook."|"May I show how to measure it?"
+mist: Challenging rudely; Unsupported insights; Using one method everywhere
+best: Back insights with data; Tailor; Respect
+B: Expand the Challenger steps. => Teach, tailor, take control.
+B: Is rudeness required? => No.
+B: Insight must be? => True and useful.
+B: Best for? => Status-quo customers.
+B: Which method for quick qualification? => BANT.
+I: Which for discovery? => SPIN.
+I: Which for writing? => AIDA/PAS.
+I: Which for enterprise? => MEDDIC.
+I: Tailor how? => By role.
+I: Risk of Challenger. => Over-assertive.
+A: Choose a framework for a 40 lakh ERP deal. => Use MEDDIC to qualify and manage the deal, and SPIN questions in discovery to uncover pain and its implications.
+A: Choose for a 500 rupee app. => Use AIDA in short messages and ads, because a low-priced app needs a quick attention-to-action path, not long discovery.
+A: Combine methods. => Use SPIN for discovery, FAB for the pitch, BANT for quick screening and MEDDIC for enterprise tracking, switching as the deal grows.
+A: Evaluate effectiveness. => Compare win rates, cycle length and conversion by method over a meaningful number of deals, and keep what works.
+A: Handle pushback. => Respond with evidence, stay respectful and tailor the message, so the customer can test your insight rather than feel attacked.
+iv: Which framework would you use and why?|What is Challenger?
+asg: Build a framework decision table for five scenarios.
+sol: Justified choices.

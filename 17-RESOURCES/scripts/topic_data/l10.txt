@@ -1,0 +1,425 @@
+id: 10.01
+title: Leads Generated
+level: 10-BUSINESS-ANALYTICS
+intro: Leads generated counts the new potential customers added in a period. It is a top-of-funnel activity metric, so quality matters as much as quantity.
+obj: Define a lead consistently; Count leads by source; Interpret volume together with quality
+expl: **Definition:** a record with a name, role, company and a way to contact, plus a fit reason. Write it down so everyone counts the same way.
+**Excel:** =COUNTA(A2:A201) counts leads; =COUNTIF(source_range,"Referral") counts by source.
+**Reading:** compare week to week; compare by source; combine with conversion to see quality.
+**Example (practice data):** 200 leads: Website 35, Referral 28, LinkedIn 27, Cold Call 29, Event 30, Directory 21, Ads 30.
+**Caution:** more leads is not better if conversion falls.
+why: Without leads there is no pipeline.
+ex: Marketing and BD teams report weekly lead counts.
+demo: The 200-lead dataset shows Website as the largest source (35) but Referral had zero wins, so volume alone misleads.
+pro: "I track leads by source and quality."|"I define a lead before counting it."
+mist: Counting unqualified contacts as leads; Changing definitions; Ignoring duplicates; Celebrating volume only
+best: Write a definition; Dedupe; Track by source; Pair with conversion
+B: What is a lead count? => New potential customers added.
+B: Which Excel function counts non-blank records? => COUNTA.
+B: How do you count Referral leads? => COUNTIF on the source column.
+B: Why define a lead? => Consistent counting.
+B: What does volume alone miss? => Quality.
+I: How many Website leads in the practice data? => 35.
+I: Why dedupe before counting? => Avoid inflated numbers.
+I: Why compare by source? => To find effective channels.
+I: What is a weekly lead target based on? => Deals needed divided by conversion rates.
+I: How do you show trend? => Line chart by week.
+A: Leads rose 30 percent but meetings were flat. Diagnose. => Quality fell or follow-up lagged.
+A: Define a qualified lead for a payroll product. => ICP fit plus confirmed need.
+A: Plan a lead target for 12 deals at 3 percent. => Divide deals by conversion: 12 ÷ 0.03 = 400 leads. Check it against your own historical rate and your lead sources, and split the 400 across channels by their conversion.
+A: Build a source summary. => Count and percent by source.
+A: How do you report lead quality? => Show leads, wins and conversion rate by source for the same date range, with the definition of a lead and a note on small samples, so quality is visible next to volume.
+iv: How do you measure lead generation?|What counts as a lead?
+asg: Count leads by source in leads_200.csv and write two observations.
+sol: Counts match the key; observations discuss volume versus wins.
+====
+id: 10.02
+title: Calls Made
+level: 10-BUSINESS-ANALYTICS
+intro: Calls made is the basic activity metric for a calling BDA. It shows effort but must be read with outcomes.
+obj: Track calls per day and per week; Set sensible activity targets; Avoid the quantity-only trap
+expl: **Definition:** outbound dials placed (define whether voicemails count).
+**Excel:** =SUM(C2:C391) over a calls column; SUMIFS by BDA or month.
+**Target setting:** work backwards from meetings: e.g., 36 meetings at 3 percent of calls need about 1,200 calls.
+**Reading:** compare with connect rate and meetings; look at the time of day.
+**Practice data (Sep-Nov team):** see the dashboard answer key for totals.
+**Caution:** calls without quality are noise.
+why: Activity is a leading indicator you can control.
+ex: Contact centres monitor calls per hour.
+demo: A BDA who makes 70 calls with a 10 percent connect rate talks to 7 people; one who makes 50 calls with 30 percent connects to 15.
+pro: "I track calls and what they produce."|"My calls are in blocks."
+mist: Chasing call counts; Not logging; Ignoring quality; Counting duplicates
+best: Define; Pair with outcomes; Time blocks; Review
+B: What is calls made? => Outbound dials placed.
+B: Is it an activity or outcome metric? => Activity.
+B: What should you read it with? => Connect rate and meetings.
+B: How do you sum it in Excel? => SUM or SUMIFS.
+B: Why define it clearly? => Consistency.
+I: Compare two BDAs: 70 calls at 10 percent connect and 50 at 30 percent. => 7 and 15 conversations.
+I: How do you set a target? => Work backwards from meetings.
+I: What is a time block? => A dedicated calling period.
+I: What is a risk of a calls-only KPI? => Low quality.
+I: How do you chart calls? => Line chart by day.
+A: A BDA makes 900 calls and 12 meetings; another 600 calls and 18 meetings. Compare. => Meetings per 100 calls: 1.3 versus 3.0.
+A: Plan call targets for a new joiner. => Start with a lower target in month one, rising each week as skills and confidence grow, linked to learning goals such as calls reviewed and a minimum quality score.
+A: Use SUMIFS to get calls by month. => By month helper column.
+A: Investigate low calls on Fridays. => Look at schedule and tasks.
+A: Balance volume and quality. => Set a minimum activity floor and a minimum standard for each connected call, such as one discovery question and a next step, then judge BDAs mostly on outcomes.
+iv: How many calls do you make and why?|Why is calls made not enough?
+asg: Compute calls per BDA from the daily activity CSV and meetings per 100 calls.
+sol: Totals match the keys and ratios are correct.
+====
+id: 10.03
+title: Calls Connected and Connect Rate
+level: 10-BUSINESS-ANALYTICS
+intro: Connect rate shows how often your dials become conversations. It reflects list quality, timing and number accuracy.
+obj: Compute connect rate; Compare by time and list; Improve it
+expl: **Formula:** connected ÷ calls × 100.
+**Excel:** =D2/C2 formatted as %; team: =SUM(D)/SUM(C).
+**Practice data:** connect rate across the three months is in the dashboard (about 33.0 percent (7,678 connected of 23,290 calls)).
+**Improve:** call at better times, clean lists, verify numbers, vary days, use local presence where allowed.
+**Compare:** by list source, day and hour.
+**Caution:** definitions of "connected" must be clear (spoke to the right person?).
+why: Low connect rates hide great scripts.
+ex: Dialers report answer rates by list.
+demo: 640 connected out of 2,000 calls is 32 percent.
+pro: "I test call times to lift connect rate."|"I verify numbers before calling."
+mist: Counting voicemail as connected; Ignoring list quality; No time tests; Not logging outcomes
+best: Define; Test times; Clean lists; Track
+B: What is connect rate? => Connected calls divided by calls made.
+B: Compute 640 of 2,000. => 32 percent.
+B: What affects it? => List quality and timing.
+B: Which Excel formula? => =connected/calls.
+B: Why define "connected"? => Consistency.
+I: How can you improve it? => Better timing and cleaner data.
+I: Compare lists: A 25 percent, B 40 percent. => B is better quality.
+I: What is a wrong-number rate? => Share of invalid numbers.
+I: How do you test times? => Compare by hour.
+I: What if connect rate is high but meetings are low? => Improve conversation.
+A: Design a test for best call time. => Equal numbers by slots.
+A: Decide on a list based on connect rates. => Prefer higher with similar fit.
+A: What if you reach many gatekeepers? => Ask politely for the right person or best time, vary call times, verify the list and consider email or LinkedIn to reach the decision-maker directly.
+A: Relate connect rate to targets. => Work backwards: target meetings divided by meetings per connected call gives connected calls needed, and dividing by connect rate gives dials needed.
+A: Chart connect rate by BDA. => Use a bar chart with BDAs on the axis and connect rate as the value, add the team average as a line and label values so differences are clear.
+iv: What is your connect rate and how do you improve it?|Why track connect rate?
+asg: Compute connect rate by BDA from the daily activity CSV and rank them.
+sol: Rates computed with SUMIFS and ranked.
+====
+id: 10.04
+title: Qualified Leads and Meetings Booked
+level: 10-BUSINESS-ANALYTICS
+intro: Qualified leads and meetings booked are the middle-of-funnel outputs a BDA is judged on most often.
+obj: Define qualified and meeting booked; Compute ratios; Use them to coach
+expl: **Qualified lead:** meets agreed criteria (fit, need, authority access, timing).
+**Meeting booked:** confirmed time with a relevant person.
+**Ratios:** qualified ÷ connected; meetings ÷ qualified; meetings per 100 calls.
+**Show-up rate:** meetings held ÷ booked.
+**Excel:** COUNTIFS on status and dates; SUM on activity columns.
+**Example:** 360 connected, 72 qualified (20 percent), 36 meetings (50 percent of qualified).
+**Coaching:** low qualified rate means discovery or targeting; low meeting rate means asking.
+why: These show pipeline creation.
+ex: SDR teams are measured on qualified meetings.
+demo: Compute the three ratios for a BDA from the dashboard.
+pro: "I track qualified leads and show-up rate."|"I measure meetings per 100 calls."
+mist: Counting unqualified meetings; No show-up tracking; Vague definitions; Ignoring decision-maker
+best: Define; Track show-ups; Coach on ratios; Record
+B: What is a qualified lead? => One meeting agreed criteria.
+B: What is a meeting booked? => A confirmed time with a relevant person.
+B: What is show-up rate? => Meetings held divided by booked.
+B: Compute 72 of 360. => 20 percent.
+B: Compute 36 of 72. => 50 percent.
+I: What does a low meeting rate suggest? => Weak asks or follow-up.
+I: How do you reduce no-shows? => Reminders and value.
+I: How do you compute meetings per 100 calls? => Meetings ÷ calls × 100.
+I: Why involve decision-makers? => Better outcomes.
+I: How do you record meetings? => CRM.
+A: A BDA has many meetings but low show-up. What do you do? => Add reminders and a short agenda, confirm one day before, check that the right decision-maker is invited, and qualify more tightly so only interested people book.
+A: Compare two BDAs on ratios. => Place their funnel ratios side by side, find where each is stronger (for example qualified rate versus meeting rate) and use that to share practices and set coaching goals.
+A: Design a qualified-lead definition. => Write the criteria in plain words: fits the ICP, need confirmed, decision-maker identified or reachable, and a timeline within an agreed window, then record each in the CRM.
+A: How do you forecast meetings? => Multiply planned calls by connect rate, qualified rate and meeting rate; for example 1,000 calls × 30% × 20% × 50% gives about 30 meetings.
+A: Coach discovery for low qualified rate. => Review recordings, practise open and probing questions in role-plays, check list fit and add a short question guide so each call confirms need and timing.
+iv: How do you measure qualification?|What is a good meeting?
+asg: Compute qualified and meeting ratios for each BDA and write one coaching tip each.
+sol: Ratios computed and tips matched to weak ratios.
+====
+id: 10.05
+title: Conversion Rate and Lead-to-Customer Ratio
+level: 10-BUSINESS-ANALYTICS
+intro: Conversion rates measure movement between stages. The lead-to-customer ratio is the overall yield of the funnel.
+obj: Compute stage and overall rates; Compare by source and BDA; Plan with ratios
+expl: **Stage rate:** outcome ÷ start. **Lead-to-customer:** customers ÷ leads.
+**Practice data:** 16 won of 200 leads = 8.0 percent overall; by source: Website 4 of 35 = 11.4 percent; Cold Call 3 of 29 = 10.3 percent; Event 3 of 30 = 10.0 percent; Ads 3 of 30 = 10.0 percent; LinkedIn 2 of 27 = 7.4 percent; Directory 1 of 21 = 4.8 percent; Referral 0 of 28 = 0 percent.
+**Caution:** small samples; time lag between lead and customer.
+**Use:** plan leads needed.
+why: Conversions show what to fix.
+ex: SaaS funnels report MQL to SQL to won.
+demo: Needed leads for 12 customers at 8 percent: 150.
+pro: "My lead-to-customer ratio is 8 percent."|"I compare by source."
+mist: Tiny samples; Ignoring time; Wrong denominators; Comparing unlike periods
+best: Define; Segment; Use enough data; Plan
+B: What is lead-to-customer ratio? => Customers divided by leads.
+B: Compute 16 of 200. => 8 percent.
+B: What is a stage rate? => Outcome over start.
+B: Which source had zero wins? => Referral.
+B: Why watch sample size? => Small numbers mislead.
+I: Needed leads for 12 customers at 8 percent. => 150.
+I: Why does time lag matter? => Leads may convert later.
+I: How do you compare sources? => Rates and value.
+I: What is the best source by rate in the data? => Website (11.4 percent).
+I: How do you chart rates? => Bar chart.
+A: Interpret Referral 0 of 28. => Check follow-up, quality and sample.
+A: Build a conversion table in Excel. => Use COUNTIFS to count leads and won leads per source in a small table, divide wins by leads with IFERROR, format as percentage and add a bar chart.
+A: Plan next month's leads. => Divide next month's customer target by your conversion rate to get the leads needed, split by source in proportion to past performance and set weekly lead targets.
+A: Explain differences between sources to a manager. => Present rates side by side with sample sizes, say which differences are reliable and which are not, and recommend a test rather than a major change.
+A: Improve the weakest source. => Review its list quality, message and follow-up, change one element at a time, run it on a meaningful number of leads and compare the results.
+iv: How do you calculate conversion?|What is your funnel conversion?
+asg: Compute conversion by source from leads_200.csv and write three insights.
+sol: Rates match the key and insights mention sample-size caveats.
+====
+id: 10.06
+title: Revenue Generated and Average Deal Size
+level: 10-BUSINESS-ANALYTICS
+intro: Revenue and average deal size are the main outcome metrics. Deal size shows whether growth comes from volume or value.
+obj: Compute revenue and average deal; Break down by BDA and month; Read the trade-off between volume and size
+expl: **Revenue:** sum of won deal values. **Average deal size:** revenue ÷ number of deals.
+**Excel:** =SUMIFS(value,status,"Won"); =revenue/deals.
+**Practice data (Sep-Nov):** team revenue and BDA totals are in the dashboard key. For example Priya Nair ₹957,000 versus Rohan Das ₹187,000.
+**Monthly:** Sep ₹984,000; Oct ₹1,166,500; Nov ₹752,000 (team).
+**Reading:** compare to target; look at deal size and count.
+**Caution:** one large deal can distort.
+why: Revenue pays the bills; deal size guides pricing and targeting.
+ex: Sales leaders review revenue and ASP monthly.
+demo: ₹2,16,000 from 9 deals gives an average of ₹24,000.
+pro: "I track average deal size."|"I review monthly revenue."
+mist: Ignoring deal count; Over-reliance on one deal; No target comparison; Mixed currencies or taxes
+best: Report both; Segment; Compare to target
+B: What is revenue? => Sum of won deal values.
+B: What is average deal size? => Revenue divided by deals.
+B: Compute ₹2,16,000 over 9 deals. => ₹24,000.
+B: Which function sums conditionally? => SUMIFS.
+B: Why compare with target? => Context.
+I: Which month had the highest team revenue? => October (₹1,166,500).
+I: Which BDA had the highest revenue? => Priya Nair.
+I: Why can one big deal distort? => It skews totals.
+I: How do you chart monthly revenue? => Column chart.
+I: What affects average deal size? => Product mix and discounts.
+A: Two BDAs have equal revenue but different deal counts. Interpret. => The BDAs may use different strategies: one closes fewer, larger deals while another closes many smaller ones; compare average deal size, cycle time and repeatability.
+A: Raise average deal size ethically. => Offer packages that match real needs, add relevant services, qualify for larger customers and avoid pressuring customers into more than they need.
+A: Compute revenue per call. => Divide each BDA's revenue by their calls made; for example ₹957,000 ÷ 3,884 calls is about ₹246 per call.
+A: Explain November's drop. => Investigate activity and deals.
+A: Present revenue by BDA to the team. => Use a ranked bar chart of revenue with a line for target, add revenue per call and deal counts, and explain the main takeaway in one sentence.
+iv: What is your average deal size?|How do you analyse revenue?
+asg: Compute revenue and average deal size per BDA from the dataset and discuss.
+sol: Revenue per BDA matches the key; discussion links volume and size.
+====
+id: 10.07
+title: Sales Target Achievement
+level: 10-BUSINESS-ANALYTICS
+intro: Target achievement compares results with the goal and shows where you stand and what remains.
+obj: Compute achievement % and shortfall; Classify status; Forecast to month-end
+expl: **Formulas:** achievement = achieved ÷ target; shortfall =MAX(0,target−achieved); status with IFS.
+**Run-rate forecast:** achieved so far ÷ days elapsed × total days.
+**Example:** the six monthly targets in the Targets sheet add up to ₹24,70,000 (4,50,000 + 3,80,000 + 5,00,000 + 3,20,000 + 4,20,000 + 4,00,000). November team revenue was ₹7,52,000, which is about 30 percent of that team target.
+**Status:** Achieved ≥100 percent; Near target ≥80 percent; Behind below 80.
+**Action:** compute needed activity to close the gap.
+why: Shows progress and triggers action.
+ex: Managers review attainment weekly.
+demo: BDA with ₹3,00,000 target and ₹2,16,000 achieved is at 72 percent; shortfall ₹84,000.
+pro: "I track attainment weekly."|"I plan the gap with ratios."
+mist: Waiting until month-end; Ignoring run-rate; Excusing misses; No action plan
+best: Weekly check; Forecast; Gap plan
+B: What is achievement percent? => Achieved ÷ target.
+B: Compute 2,16,000 of 3,00,000. => 72 percent.
+B: What is shortfall? => Target minus achieved if positive.
+B: What status for 72 percent? => Behind (below 80).
+B: What is run-rate? => Rate of progress projected forward.
+I: Shortfall for 72 percent of 3,00,000. => ₹84,000.
+I: How many deals needed to close ₹84,000 at ₹24,000? => 3.5, so 4.
+I: Forecast: ₹1,20,000 after 10 of 20 days. => ₹2,40,000.
+I: How do you adjust for working days? => Use working days.
+I: How do you present attainment? => Chart and status.
+A: Team targets sum for six BDAs. => The six monthly targets (4,50,000 + 3,80,000 + 5,00,000 + 3,20,000 + 4,20,000 + 4,00,000) add up to ₹24,70,000 a month.
+A: A BDA is at 60 percent midmonth. Plan. => Increase activity and coaching.
+A: Build an attainment table in Excel. => Formulas and conditional formatting.
+A: Explain stretch versus committed. => A committed target is the number you are expected to deliver; a stretch target is a more ambitious number that motivates but carries less certainty.
+A: Handle a missed target conversation. => State the actual numbers and causes calmly, own your part, show your recovery plan with activities and dates, and ask for specific help.
+iv: How do you track your targets?|What do you do when you are behind?
+asg: Build an attainment table for six BDAs for one month and compute status and shortfall.
+sol: Percentages and shortfalls computed with formulas.
+====
+id: 10.08
+title: Follow-up Success Rate
+level: 10-BUSINESS-ANALYTICS
+intro: Follow-up success rate measures how many follow-ups move a lead forward. It shows whether your follow-ups are effective, not just frequent.
+obj: Define follow-up success; Compute completion and success rates; Improve follow-up quality
+expl: **Completion rate:** follow-ups done on time ÷ follow-ups due.
+**Success rate:** follow-ups that led to progress (reply, meeting, stage move) ÷ follow-ups made.
+**Excel:** COUNTIFS on task status and outcome.
+**Example:** 40 follow-ups, 12 led to replies: 30 percent.
+**Improve:** add value, change channel, better timing, shorter messages.
+**Track:** by touch number and channel.
+why: Follow-up discipline drives conversions.
+ex: Sales ops teams report task completion.
+demo: Follow-up tracker with 40 open leads shows 27 overdue and 1 due (answer key). Completion rate would be low.
+pro: "I track completion and outcomes."|"I review which follow-ups work."
+mist: Counting activity only; Missing overdue; Ignoring channel; No analysis
+best: Define success; Track by touch; Test
+B: What is follow-up completion rate? => Done on time ÷ due.
+B: What is success rate? => Follow-ups that led to progress ÷ made.
+B: Compute 12 of 40. => 30 percent.
+B: How many overdue in the practice tracker? => 27.
+B: Why track by channel? => Compare effectiveness.
+I: How do you improve success rate? => Add value and vary channel.
+I: What is progress? => Reply, meeting or stage move.
+I: How do you count overdue in Excel? => COUNTIF on the flag.
+I: Why overdue matters? => Leads cool.
+I: What is touch number analysis? => Results by follow-up sequence number.
+A: A BDA has 90 percent completion but 5 percent success. Diagnose. => The follow-ups may be on time but not useful: check message quality, value added, channel and timing, and review examples of the best-performing follow-ups.
+A: Plan a test of message styles. => Split the same list into two groups, change only the message style, send both on the same days and compare reply rates after a meaningful sample.
+A: Clear 27 overdue follow-ups. => Sort overdue items by deal value and closeness to a decision, contact the highest-value first with a short helpful message, and close dead items with a reason.
+A: Build a follow-up dashboard. => Build a small dashboard with counts of due, done and overdue tasks, completion and success rates, and a table by touch number and channel.
+A: Set a standard for follow-up timing. => Aim to follow up within 24 hours of any conversation and within the time promised to the customer, with the next date recorded in the CRM.
+iv: How do you measure follow-up effectiveness?|What is follow-up discipline?
+asg: Compute completion and success rates from a sample task list and propose two improvements.
+sol: Rates computed correctly; improvements target the weak area.
+====
+id: 10.09
+title: Customer Acquisition Cost in Analytics
+level: 10-BUSINESS-ANALYTICS
+intro: CAC links sales effort to cost. Analytics ties it to channels and payback.
+obj: Compute CAC and payback; Compare channels; Interpret with retention
+expl: **CAC** = (sales and marketing cost) ÷ new customers. **Payback months** = CAC ÷ monthly gross profit per customer.
+**Example:** ₹3,00,000 ÷ 30 = ₹10,000; monthly gross profit ₹1,750; payback about 5.7 months.
+**Excel:** =cost/customers; =CAC/monthly_gross_profit.
+**By channel:** compute separately.
+**Interpretation:** short payback and long retention are healthy.
+why: Shows if growth is affordable.
+ex: Subscription firms track CAC payback.
+demo: Channel A ₹2,00,000 for 25 customers = ₹8,000; Channel B ₹1,50,000 for 15 = ₹10,000.
+pro: "I compare CAC by channel."|"I look at payback."
+mist: Excluding salaries; Blended only; Ignoring churn; Short periods
+best: Include costs; Segment; Use payback
+B: What is CAC? => Cost to acquire a customer.
+B: Compute ₹3,00,000 ÷ 30. => ₹10,000.
+B: What is payback? => Months to recover CAC.
+B: Compute payback for ₹10,000 and ₹1,750. => About 5.7 months.
+B: Why segment by channel? => To compare efficiency.
+I: Which channel is cheaper: A or B above? => A.
+I: What affects CAC? => Conversion and cost.
+I: Why include salaries? => Real cost.
+I: What if churn is high? => CLV falls.
+I: How do you chart CAC? => Bar by channel.
+A: Recommend a budget shift between channels. => Move to the cheaper with similar quality.
+A: A discount lowers CAC but increases churn. Evaluate. => Compare the lifetime value of discounted customers against others; if they churn sooner, the lower CAC may not be worth it.
+A: Compute CAC for a BDA team. => Add the sales team's salaries, ad spend, tools and commissions for the period and divide by the number of new customers in the same period.
+A: Plan reduction of CAC by 10 percent. => Pick the biggest levers: improve qualification, increase referrals, shorten the sales cycle and cut low-yield spend, then estimate each change's effect in numbers.
+A: Present CAC to a manager. => Show a small table of CAC by channel with payback months and one chart, then give a recommendation about where to shift spend.
+iv: What is CAC?|How would you reduce it?
+asg: Compute CAC and payback for three channels from sample data and recommend a plan.
+sol: Correct numbers with a recommendation considering quality.
+====
+id: 10.10
+title: Monthly Recurring Revenue
+level: 10-BUSINESS-ANALYTICS
+intro: MRR is the predictable monthly revenue from active subscriptions. It is the base metric for subscription businesses.
+obj: Compute MRR and ARR; Track new, expansion and churned MRR; Read it from a customer table
+expl: **MRR** = sum of monthly fees of active customers. **ARR** = MRR × 12.
+**Excel:** =SUMIFS(fee,active,"Yes").
+**Practice data:** crm_customers_40.csv: 36 active customers with MRR ₹216,964; ARR ₹2,603,568.
+**Movements:** new MRR, expansion MRR (upgrades), churned MRR, net new MRR.
+**Churn rate:** churned ÷ starting.
+**Reading:** growth with low churn is strong.
+why: MRR makes revenue predictable.
+ex: SaaS and OTT firms report MRR.
+demo: 36 active customers pay ₹216,964 a month in total; ARR is ₹2,603,568.
+pro: "I track MRR and churn."|"I forecast renewals."
+mist: Counting one-time fees; Including churned; Mixing annual and monthly; Ignoring downgrades
+best: Active only; Separate movements; Monthly review
+B: What is MRR? => Monthly recurring revenue.
+B: How do you get ARR? => MRR × 12.
+B: What is MRR of the active customers in the dataset? => ₹216,964.
+B: How many active customers? => 36.
+B: Which Excel function? => SUMIFS.
+I: ARR from ₹216,964 MRR. => ₹2,603,568.
+I: What is expansion MRR? => Increase from upgrades.
+I: What is churned MRR? => Lost monthly revenue.
+I: Why exclude one-time fees? => They are not recurring.
+I: How do you treat annual plans? => Divide by 12.
+A: Compute net new MRR with ₹20,000 new, ₹5,000 expansion, ₹8,000 churn. => New 20,000 plus expansion 5,000 minus churn 8,000 equals net new MRR of ₹17,000.
+A: Forecast renewals in 60 days. => Filter customers whose renewal date is within 60 days of the as-of date and who are active, then plan outreach and value reviews for each.
+A: Evaluate effect of 5 percent monthly churn on MRR. => MRR falls by about 5 percent each month if nothing offsets it; after 12 months only about 54 percent of the original MRR remains.
+A: Build an MRR table. => Customer list and sum.
+A: Compare plans by MRR share. => Group customers by plan with a pivot or SUMIFS, sum monthly fees per plan and divide by total MRR to see each plan's share.
+iv: What is MRR?|How do you track subscription revenue?
+asg: Compute MRR, ARR and MRR by plan from crm_customers_40.csv.
+sol: MRR ₹216,964 and ARR ₹2,603,568 with plan breakdown.
+====
+id: 10.11
+title: Sales Cycle Length
+level: 10-BUSINESS-ANALYTICS
+intro: Sales cycle length is the average time from first contact or deal creation to close. It shows speed and helps forecasting.
+obj: Compute average cycle; Spot stuck deals; Use cycle length in forecasts
+expl: **Formula:** average of (close date − created date) for won deals.
+**Example:** cycles of 20, 35, 28, 50 and 42 days average 35 days.
+**Excel:** =AVERAGE(close−created) or helper column.
+**Deal age:** as-of date − created for open deals; compare with the average to find stuck deals.
+**Segment:** by deal size and source.
+**Improve:** faster follow-up, mutual action plans, early involvement of decision-makers.
+why: Cycle length sets expectations for when revenue arrives.
+ex: Enterprise deals take longer than SME deals.
+demo: A deal open 70 days compared with a 35-day average is likely stuck.
+pro: "I track deal age."|"I flag deals older than twice the average."
+mist: Using created date inconsistently; Ignoring lost deals; Mixing segments; No action on old deals
+best: Standard dates; Segment; Review old deals
+B: What is sales cycle length? => Time from creation to close.
+B: Average of 20, 35, 28, 50, 42. => 35 days.
+B: What is deal age? => Days since creation.
+B: How do you find stuck deals? => Compare age with average.
+B: Why segment? => Different deals differ.
+I: Why does cycle length matter for forecasting? => Timing of revenue.
+I: How do you calculate in Excel? => Date subtraction and AVERAGE.
+I: What shortens cycles? => Early decision-maker access.
+I: Should lost deals be included? => Analyse separately.
+I: What if cycles lengthen? => Investigate causes.
+A: Deal age is 70 days, average 35. Plan. => Re-engage with a specific next step and decision date, involve the economic buyer, offer a pilot or close the deal with a reason if there is no response.
+A: Compare SME and enterprise cycles. => Small deals usually close faster with fewer decision-makers, while enterprise deals involve more stakeholders, approvals and longer cycles, so plan follow-ups accordingly.
+A: Build a deal-age flag in Excel. => IF age over threshold.
+A: Use cycle length to time outreach for quarter-end. => Start enterprise deals months earlier, aiming to reach the proposal stage well before quarter-end, because approvals and legal reviews take time.
+A: Present cycle analysis. => Show a chart of average cycle by deal size band with the number of deals in each band, mention outliers and give one action for slow segments.
+iv: What is a typical sales cycle in your product?|How do you spot stuck deals?
+asg: Compute average cycle from five sample won deals and flag open deals older than twice that.
+sol: Average 35 days and flags for deals older than 70.
+====
+id: 10.12
+title: Analytics Case Studies for BDAs
+level: 10-BUSINESS-ANALYTICS
+intro: Case studies train you to move from numbers to decisions. Use the three cases below with Excel.
+obj: Diagnose a BDA's funnel; Evaluate unit economics; Make recommendations
+expl: **Case 1 – BDA Rohan:** calls 1,200; connected 360; qualified 72; meetings 36; deals 9; revenue ₹2,16,000; target ₹3,00,000. Connect 30 percent; qualified 20 percent of connected; meetings 50 percent of qualified; deals 25 percent of meetings; average deal ₹24,000; revenue per call ₹180; achievement 72 percent. Gap: volume. To reach ₹3,00,000 at ₹24,000 per deal he needs 13 deals, about 52 meetings at 25 percent, so about 16 more meetings, or about 530 more calls at the current meetings-per-call rate of 3 percent.
+**Case 2 – CAC and MRR:** spend ₹3,00,000 on 30 customers paying ₹2,500 a month at 70 percent margin. CAC ₹10,000; new MRR ₹75,000; monthly gross profit per customer ₹1,750; payback about 5.7 months.
+**Case 3 – Cycle:** won deals took 20, 35, 28, 50 and 42 days (average 35). A deal open 70 days needs attention.
+**Method:** compute ratios; find the weakest; propose two actions; estimate impact.
+why: Real work is interpretation.
+ex: Sales ops analysts run such diagnostics weekly.
+demo: Apply the method to Case 1 and write a three-line recommendation.
+pro: "Ratios are healthy; the gap is volume."|"Payback is under six months."
+mist: Blaming effort; Ignoring ratios; Not quantifying; Overly many actions
+best: Compute; Diagnose; Recommend; Estimate
+B: What is Rohan's connect rate? => 30 percent.
+B: What is his average deal size? => ₹24,000.
+B: What is his achievement? => 72 percent.
+B: What is CAC in Case 2? => ₹10,000.
+B: What is average cycle in Case 3? => 35 days.
+I: How many deals does Rohan need? => 13 (12.5 rounded up).
+I: Payback in Case 2? => About 5.7 months.
+I: Meetings per call for Rohan? => 3 percent.
+I: Why is Rohan's gap volume, not ratios? => Ratios are healthy.
+I: What action for the stuck deal? => Re-engage or close.
+A: Redo Case 1 with connect rate 25 percent. => Connected 300, qualified 60, meetings 30, deals 7.5, revenue about ₹1.8 lakh (60 percent).
+A: Case 2 with 60 percent margin. => Profit ₹1,500; payback about 6.7 months.
+A: Recommend actions for Case 1. => More calls or higher deal size.
+A: Build a dashboard for all three cases. => Build one sheet per case with inputs, formulas and a summary chart, then link a front page showing key ratios and a short recommendation for each.
+A: Present your recommendations in two minutes. => Lead with the headline, give three key numbers, name the weakest stage with a likely cause, and propose two actions with expected impact.
+iv: Walk me through how you would diagnose a low-performing BDA.|How do you use numbers to make decisions?
+asg: Solve the three cases in Excel and write a half-page recommendation for each.
+sol: Calculations match the explanation and recommendations are specific.

@@ -1,0 +1,527 @@
+id: 11.01
+title: EdTech - Selling Courses and Understanding Student Needs
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: EdTech selling is advice-led. Students and parents make a significant, trust-heavy decision. Ethics matter: no guaranteed jobs, no false rankings, clear fees and refund terms.
+obj: Discover a student's goal, level and constraints; Match a programme honestly; Record needs in the CRM
+expl: **Discovery areas:** goal (job switch, exam, skill), current level, time per week, budget and who pays, learning style, deadline.
+**Questions:** "What do you want to achieve in 12 months?" "What is your background?" "How many hours a week can you give?" "What worries you most?"
+**Match:** map goal and level to the programme; explain who it suits and who it does not.
+**Outcomes honesty:** results depend on effort and the job market; never promise placement or salary.
+**CRM notes:** goal, level, time, budget, decision-makers, objections, next step.
+**Referral:** if the programme is not a fit, say so.
+why: Needs-based selling reduces refunds and builds referrals.
+ex: Online-learning platforms and local coaching centres use counsellors with structured intake forms.
+demo: Student: "I want a data job." BDA asks background, hours and goal, then recommends the 6-month evening programme and explains typical effort and what the programme cannot guarantee.
+pro: "From what you shared, this programme fits; it may not suit you if you cannot give ten hours a week."|"I cannot promise a job, but I can show what the programme covers."
+mist: Guaranteeing jobs; Pushing the costliest option; Ignoring time constraints; Not involving the payer
+best: Needs first; Honest outcomes; Two options; Written summary
+B: What should you ask first in EdTech? => The student's goal.
+B: Name two intake questions. => Background and hours per week.
+B: Can you promise placement? => No.
+B: Who may decide besides the student? => Parents or the payer.
+B: What goes in the CRM? => Goal, level, time, budget and next step.
+I: Why mention who the programme does not suit? => Honesty and fewer refunds.
+I: How do you record needs? => Structured CRM notes.
+I: What if the student's goal does not match the course? => Say so and suggest alternatives.
+I: What is a written summary for? => To share with family.
+I: Why give two options? => It supports fit and choice.
+A: Write ten intake questions for a coding bootcamp. => Cover goal, level, time, budget.
+A: A student has 3 hours a week but wants a six-month job-ready course. Advise. => Honest about limits and suggest a slower path.
+A: How do you handle a student pushed by parents? => Speak to the student's interest and involve both.
+A: Evaluate a call for needs discovery. => Count questions and listening.
+A: Create a counselling note template. => Include fields for goal, current level, weekly time, budget and payer, decision-makers, concerns, programme fit, honest outcome notes and next step with date.
+iv: How do you counsel a student?|How do you avoid mis-selling a course?
+asg: Role-play a student discovery call and write the CRM note.
+sol: Note includes goal, level, time, budget, decision-makers and next step.
+====
+id: 11.02
+title: EdTech - Parent Counselling
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Parents decide or influence most education purchases for younger learners. Their concerns are trust, safety, return and affordability.
+obj: Address parent concerns respectfully; Involve parents without pressure; Provide clear written information
+expl: **Typical concerns:** Will it help get a job? Is the institute genuine? Is online learning safe and effective? Can we afford it? What if the child loses interest?
+**Approach:** acknowledge, ask what matters most, give facts, offer proof (verifiable), explain refund and support policies.
+**Joint call:** include the student; ask the student's view too.
+**Materials:** one-page summary with fees, schedule, outcomes (honest), refund policy and contact.
+**Boundaries:** no pressure; allow time for family discussion.
+why: Trust with parents decides conversion and referrals.
+ex: Counselling teams schedule second calls with parents.
+demo: Parent: "I do not trust online courses." BDA: "That is a fair concern. What would help you feel comfortable?" ... "You can attend a demo class and read the written policy."
+pro: "That is a fair concern."|"Let me share the written policy so you can read it with your family."
+mist: Overpromising; Ignoring the student; Pressure; Unclear fees
+best: Listen; Written summary; Joint call; Allow time
+B: What do parents worry about? => Trust, cost and outcomes.
+B: What should you provide? => A written summary.
+B: Should you pressure? => No.
+B: Who should be on the call? => Parent and student.
+B: What proof is acceptable? => Verifiable.
+I: How do you respond to "Is it worth it?" => Ask what worth means and show facts.
+I: What goes in the summary? => Fees, schedule, policy.
+I: How do you handle cost? => Be transparent and explore options.
+I: What if parents disagree? => Offer a joint discussion.
+I: How do you follow up? => Agree a date.
+A: Plan a parent call agenda. => Goals, programme, fees, questions.
+A: A parent asks for a placement guarantee. Respond. => Explain that no one can honestly guarantee a job; share what the programme covers, what support exists and what results depend on, and offer verifiable information.
+A: Handle a parent who wants a discount. => Explain the fee structure and the options allowed by policy, such as instalments or a smaller course, and avoid offering unapproved discounts.
+A: Compare B2C parent and B2B buyer decision-making. => In B2C education the payer and the learner differ and family trust matters; in B2B a committee evaluates ROI and risk through a formal process.
+A: Evaluate a parent-call recording. => Check whether you listened, acknowledged concerns, answered honestly, avoided pressure, summarised and agreed a next step.
+iv: How do you handle a worried parent?|What do you do when parents and students disagree?
+asg: Role-play a parent counselling call and write the summary message.
+sol: Call shows empathy and facts; summary lists terms honestly.
+====
+id: 11.03
+title: EdTech - Education Product Pitching
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Pitching an educational product means connecting the learner's goal to a programme's structure, support and evidence, without exaggeration.
+obj: Pitch with goal, fit, structure and proof; Explain curriculum simply; Use honest outcomes
+expl: **Pitch flow:** goal → fit → curriculum in plain words → support (mentors, projects) → evidence (real, permitted) → fees and options → next step.
+**Plain language:** "You will learn Excel, SQL and Python by building three projects."
+**Evidence:** syllabus, sample class, learner stories with permission, policies.
+**Avoid:** "100 percent placement", rankings you cannot show, comparisons that disparage others.
+**Close:** invite to a demo class or a counselling call with family.
+why: A clear pitch builds confidence.
+ex: Platforms use demo classes to convert.
+demo: "Based on your goal, the six-month evening programme fits. You will build three projects with mentor feedback. Would you like to attend a demo class on Saturday?"
+pro: "You will build three projects."|"Results depend on your effort."
+mist: Guarantees; Jargon; Disparaging competitors; Skipping fees
+best: Plain words; Real proof; Fit-first; Next step
+B: What starts the pitch? => The learner's goal.
+B: Should you use jargon? => No.
+B: What proof is good? => Syllabus and real stories with permission.
+B: Is a guarantee okay? => No.
+B: What next step can you offer? => A demo class.
+I: Explain a curriculum in one sentence. => Plain, project-based.
+I: Why not disparage competitors? => Integrity.
+I: How do you present fees? => Clearly with inclusions.
+I: What if the learner is unsure? => Offer a demo.
+I: How do you adapt for a beginner? => Slower and simpler.
+A: Write a 60-second pitch for a data course. => Goal, fit, structure, proof, ask.
+A: Handle "Is it the best?" => Explain fit and avoid superlatives.
+A: Create an FAQ for parents. => List ten likely parent questions, such as fees, schedule, support, refund policy, outcomes, safety and teacher quality, and write accurate answers for each.
+A: Evaluate a pitch for honesty. => Compare every claim with a document or data you can show, remove superlatives and guarantees and keep only statements you can support.
+A: Prepare a demo class agenda. => Welcome, mini-lesson, Q and A.
+iv: Pitch a course to me.|What do you say about placement?
+asg: Write and record a 60-second course pitch and an FAQ of five questions.
+sol: Pitch is honest and structured; FAQ answers are accurate.
+====
+id: 11.04
+title: EdTech - Handling Fee Objections
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Fees are a large commitment for families. Handle fee objections with transparency, options and respect for financial limits.
+obj: Explain fees clearly; Offer options within policy; Know when to say it is not affordable
+expl: **Steps:** acknowledge → ask what range or comparison → explain what is included → show options (instalments, shorter course, later batch) → give written terms.
+**Instalments or financing:** explain who provides it, charges and obligations; do not push loans.
+**Value:** link to the learner's goal, not to fear.
+**Refund policy:** state it before payment.
+**Respect:** if it is beyond means, suggest a lighter path or later start.
+why: Honest fee conversations reduce disputes.
+ex: Institutes publish fee structures and refund terms.
+demo: "Fees are high." "I understand. What range were you thinking of? The programme includes live classes, mentor hours and projects. There is also a shorter course at a lower fee; which sounds more comfortable?"
+pro: "What range were you thinking of?"|"Here are the options and the refund policy in writing."
+mist: Pushing loans; Hiding charges; Pressure; Quoting before understanding needs
+best: Clear inclusions; Options; Written terms; Respect limits
+B: What do you do first with a fee objection? => Acknowledge and ask.
+B: What should you disclose about instalments? => Provider, charges and obligations.
+B: Should you push loans? => No.
+B: When state the refund policy? => Before payment.
+B: What if it is unaffordable? => Suggest alternatives.
+I: Write a response to "too expensive". => As in the demo.
+I: What does the fee include? => List.
+I: How do you compare with cheaper courses? => On outcomes and support.
+I: What is a shorter course option? => A lower-cost entry path.
+I: Why written terms? => Clarity.
+A: A family cannot afford the fee. Advise. => Lighter path or later.
+A: Manager wants you to close today. Respond. => Say you will not pressure the customer, explain the family's right to time, and offer to follow up on an agreed date while escalating concerns if needed.
+A: Compute instalments: ₹60,000 in 6 equal parts. => ₹10,000 each if no extra charges.
+A: Handle a discount demand. => Use the approved discount policy, ask what they would trade, such as paying earlier or enrolling for a longer course, and document the agreement.
+A: Evaluate fee conversation ethics. => Check that all fees, instalments and refund terms are disclosed, no pressure or loans are pushed, and the customer can decide without being rushed.
+iv: How do you handle fee objections?|What would you do if a family cannot afford it?
+asg: Role-play a fee objection and write a written fee summary.
+sol: Role-play uses options and respect; summary lists fees and policy.
+====
+id: 11.05
+title: EdTech - Counselling Calls and Enrolment Conversion
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: A counselling call structures the whole journey from goal to enrolment. Conversion should come from fit and trust, not pressure.
+obj: Run a counselling call flow; Confirm fit; Complete enrolment steps ethically
+expl: **Flow:** warm-up → goal discovery → gap analysis → programme fit → honest outcomes → fees and options → questions → decision plan.
+**Enrolment steps:** confirm choice, share terms and refund policy, share payment steps, collect only required details, confirm schedule, welcome message.
+**Follow-up:** within 24 hours; allow family time.
+**CRM:** stage updates, reasons for loss.
+**Ethics:** no false urgency; no guarantees.
+why: Consistent flow improves quality and conversion.
+ex: Counselling teams use call scripts and quality scoring.
+demo: End: "To confirm: the six-month evening programme, ₹60,000 or two instalments, refund policy as per the document. Would you like to enrol today, or shall we speak after you discuss with your family?"
+pro: "Take the time you need."|"I will send everything in writing."
+mist: Pressure; Skipping terms; Poor follow-up; Collecting unnecessary data
+best: Flow; Written terms; Family time; Log
+B: What starts a counselling call? => Warm-up and goal discovery.
+B: What must be shared before payment? => Terms and refund policy.
+B: When follow up? => Within 24 hours.
+B: Is urgency okay? => Only if real.
+B: What do you record? => Stage and loss reasons.
+I: Write a closing line. => As in the demo.
+I: What data do you collect at enrolment? => Only required details.
+I: What is a loss reason? => Why the lead did not enrol.
+I: How do you handle a decision delay? => Date and support.
+I: What is a welcome message? => Confirmation with next steps.
+A: Plan a counselling script with timings. => Allocate time to warm-up, goals, gap, fit, fees and questions (for example 3, 7, 4, 6, 4, 3 and 3 minutes) and note one key question for each segment.
+A: Conversion fell. What do you check? => Lead quality, discovery, fees.
+A: Evaluate a call for ethics. => Check for guarantees, hidden fees, false urgency and pressure, and confirm the family had time and written terms.
+A: Build an enrolment checklist. => List steps: confirm programme and batch, state fees and instalments, share refund policy, collect required details, share payment steps and send a welcome message.
+A: Compare counselling and sales. => Counselling is advice-led and fit-first with a longer, trust-based process, whereas general sales may be more transactional and shorter.
+iv: Walk me through a counselling call.|How do you close ethically?
+asg: Complete Project 5 (EdTech simulation) and review it against the rubric.
+sol: Recording and notes meet the rubric without guarantees or pressure.
+====
+id: 11.06
+title: SaaS - Software Product Sales and B2B Prospecting
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: SaaS sells software by subscription. The cycle runs from prospecting to demo, trial, proposal, onboarding and renewal.
+obj: Prospect B2B accounts; Qualify with ICP and BANT; Hand off to demos
+expl: **Prospecting:** ICP accounts, trigger events, multi-touch cadence (calls, email, LinkedIn).
+**Qualification:** problem, current tools, team size, decision-maker, timeline.
+**Language:** outcomes (hours saved, errors reduced), not features.
+**Hand-off:** notes to the account executive with pain, stakeholders and agreed next step.
+**Metrics:** meetings booked, show-up rate, demo-to-trial.
+why: SaaS pipelines depend on consistent outbound and qualification.
+ex: Indian SaaS companies run SDR teams that book demos for AEs.
+demo: Call a manufacturer: "How do you run payroll and attendance today?" "Excel." "How many hours does month-end take?" "Three days." Book a demo.
+pro: "What tools do you use today?"|"I will share notes with my colleague for the demo."
+mist: Feature-first pitches; Poor hand-off; Ignoring technical stakeholders; No trial criteria
+best: ICP; Notes; Outcomes; Metrics
+B: What is SaaS? => Software sold by subscription.
+B: What is a trigger event? => A reason to buy now.
+B: What goes in a hand-off? => Pain, stakeholders, next step.
+B: Name a SaaS metric. => Meetings booked.
+B: Who runs demos often? => Account executives.
+I: Write a discovery question for payroll software. => "How do you capture attendance today?"
+I: What is show-up rate? => Meetings held divided by booked.
+I: Why avoid feature-first? => Customers buy outcomes.
+I: How do you involve IT? => Ask about security and integration early.
+I: What is demo-to-trial? => Demos that become trials.
+A: Plan a 10-day cadence for HR managers. => Plan email, call and LinkedIn touches across ten days, personalising each for HR managers and adding a useful checklist in the middle of the sequence.
+A: A lead says "we use Excel and it is fine." Respond. => Explore errors and time.
+A: Build a hand-off template. => Include account, contact, pain, current tools, stakeholders, timeline, budget range, agreed next step and risks.
+A: Evaluate a SDR call. => Review whether the SDR asked open questions, listened, qualified properly, booked a clear next step and recorded accurate notes.
+A: Compare SaaS and field sales. => SaaS selling is mostly remote and scalable with lower cost per contact, whereas field sales relies on in-person visits and suits higher-value or relationship-heavy deals.
+iv: How do you prospect for SaaS?|What do you hand over to an AE?
+asg: Create a SaaS prospecting plan with ICP, cadence and hand-off template.
+sol: Plan includes measurable ICP, a cadence and complete hand-off fields.
+====
+id: 11.07
+title: SaaS - Decision-Makers and Product Demonstrations
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: SaaS purchases involve several roles. A good demo speaks to each role's concern.
+obj: Map champion, economic buyer, technical evaluator and blocker; Tailor a demo; Define trial success criteria
+expl: **Roles:** champion (user), economic buyer (budget), technical (IT), procurement or legal (blocker).
+**Demo:** recap pain → show two or three flows → tie to metrics → check → next step; 20-30 minutes.
+**Trial:** agree success criteria (for example run payroll for 20 staff in 30 minutes) and dates.
+**Security questions:** answer what you know, escalate the rest.
+**Follow-up:** recap with recording and next step.
+why: Without the buyer and clear criteria, trials stall.
+ex: SaaS firms use trial plans with success criteria.
+demo: Demo for HR (time saved) and Finance (compliance reports) in one session, each with a short segment.
+pro: "Who needs to approve this?"|"Let us agree what success looks like in the trial."
+mist: One-person view; Feature dumps; No criteria; Overpromising on integrations
+best: Map roles; Tailor; Criteria; Honest answers
+B: Who is the economic buyer? => The budget holder.
+B: Who is the champion? => The internal supporter.
+B: What is trial success criteria? => Agreed measures of success.
+B: How long is a demo? => About 20-30 minutes.
+B: What do you do with unknown security answers? => Escalate.
+I: Why tailor demos to roles? => Different concerns.
+I: Write one success criterion. => Run payroll for 20 staff in 30 minutes.
+I: How do you handle a missing feature? => Be honest.
+I: What is a blocker? => Someone who may stop the deal.
+I: Why send a recap? => Alignment.
+A: Plan a demo for HR and Finance. => Give each role a segment: show HR the workflow that saves time and show Finance the reports and accuracy, then agree a joint next step.
+A: Champion is enthusiastic but has no budget. Plan. => Help the champion build a business case and arrange a call with the budget holder, offering a short summary and ROI to share.
+A: Create a trial plan. => Set the trial dates, the users involved, the success criteria in numbers, the review meeting and the decision date, and share it in writing.
+A: Handle an IT objection on data location. => Share facts and involve technical team.
+A: Evaluate a demo. => Judge whether the demo addressed their stated pain, used their data or scenarios, answered questions and ended with a clear next step.
+iv: How do you run a demo?|How do you find the decision-maker?
+asg: Create a demo outline and a trial success-criteria sheet for a fictional SaaS.
+sol: Outline is tailored and criteria are measurable.
+====
+id: 11.08
+title: SaaS - Subscription Models, Renewal and Upselling
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Subscription revenue depends on renewals and expansion. Understanding the models and renewal timing helps BDAs set expectations.
+obj: Explain pricing models; Compute ARR; Plan renewals and upsells
+expl: **Models:** per user per month, tiered plans, usage-based, annual versus monthly (annual often discounted).
+**ARR** = MRR × 12; example: 120 customers at ₹3,000 a month = ₹36,000 a month, ₹43.2 lakh a year.
+**Renewal:** start 60-90 days before; review usage; show value; propose renewal terms; state auto-renewal clearly.
+**Upsell and cross-sell:** relevant add-ons based on usage; never pressure.
+**Churn signals:** low usage, complaints, late payments.
+**Hand-offs:** BDAs pass accurate notes to account managers.
+why: Healthy renewals make growth sustainable.
+ex: SaaS companies track gross and net revenue retention.
+demo: 120 customers at ₹3,000 a month: MRR ₹3,60,000; ARR ₹43,20,000.
+pro: "Your plan renews on 15 January; shall we review usage first?"|"This add-on may help based on your usage."
+mist: Surprise price rises; Hidden auto-renewal; Ignoring low usage; Pushy upsells
+best: Early renewal talks; Show value; Be transparent; Relevant add-ons
+B: What is a subscription model? => Recurring payment for access.
+B: Name a pricing model. => Per user per month.
+B: What is ARR? => Annual recurring revenue.
+B: When do renewals start? => 60-90 days before.
+B: What is an upsell? => A higher plan.
+I: Compute MRR for 120 customers at ₹3,000. => ₹3,60,000.
+I: Compute ARR. => ₹43,20,000.
+I: Why state auto-renewal clearly? => Transparency.
+I: What is a churn signal? => Low usage.
+I: What is cross-sell? => Selling an additional product.
+A: Plan a renewal conversation. => Usage review, value, options.
+A: A customer wants to cancel. What do you do? => Ask reasons and offer fits.
+A: Price increase communication. => Give advance notice, explain the reasons clearly, show the value they receive and offer options such as a locked rate for an earlier renewal if policy allows.
+A: Compute net revenue change with 5 percent churn and 10 percent expansion. => Net +5 percent roughly.
+A: Evaluate upsell relevance. => Offer add-ons only when usage or needs show a genuine fit, and explain the benefit without pushing.
+iv: What is churn?|How do you handle renewals?
+asg: Build a renewal plan for ten customers and compute ARR.
+sol: Plan lists dates and talking points; ARR is computed correctly.
+====
+id: 11.09
+title: Banking and Financial Services - Product Knowledge and Customer Acquisition
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Financial products affect people's savings and security. This is a regulated field; this topic gives awareness only. Your employer's training and the rules of regulators such as RBI, SEBI and IRDAI govern what you may say or sell.
+obj: Learn product facts accurately; Acquire customers ethically; Respect KYC and consent
+expl: **Product knowledge:** savings and current accounts, fixed deposits, loans, credit cards, insurance, mutual funds: features, charges, eligibility, risks and documents. Use official product notes; do not guess.
+**Acquisition:** referrals, walk-ins, salary-account tie-ups, digital campaigns; verify identity (KYC) per process; follow consent and DND rules.
+**Fact sheets:** keep a one-page sheet per product with fees and key terms.
+**Certifications:** many roles need regulatory certifications; check requirements.
+**Do not:** quote returns for market-linked products as guaranteed.
+why: Accuracy protects customers and your licence.
+ex: Banks and insurers train staff on product notes and disclosures.
+demo: Fixed deposit: explain tenure, interest rate (as per the bank's current sheet), penalty for early withdrawal and documents.
+pro: "Here is the product note with fees and terms."|"I will confirm the exact rate from the official sheet."
+mist: Guessing facts; Over-promising; Skipping KYC; Ignoring consent
+best: Use official sheets; Disclose charges; Follow process
+B: What is KYC? => Know Your Customer identity verification.
+B: Name a bank product. => Fixed deposit.
+B: Where do you find correct product facts? => Official product notes.
+B: Are returns on market-linked products guaranteed? => No.
+B: What should you provide in writing? => Fees and terms.
+I: What is a typical risk of an FD? => Early withdrawal penalty (check terms).
+I: Why check consent rules? => Compliance.
+I: What is a fact sheet? => One-page summary.
+I: Why get certifications? => Required for certain products.
+I: What is a referral lead? => Introduced by a customer.
+A: Build a one-page fact sheet for a savings product. => Features and charges from an official source.
+A: A customer asks for guaranteed returns on a mutual fund. Respond. => Explain risk and avoid guarantees.
+A: Plan a salary-account tie-up pitch. => Employee benefits and process.
+A: Evaluate a campaign for compliance. => Check consent, do-not-contact screening, accuracy of claims, required risk statements, approved materials and opt-out handling.
+A: Handle a customer unable to complete KYC. => Explain which documents and steps are required, offer help to complete them, and do not proceed without proper verification.
+iv: How do you sell financial products ethically?|What do you know about KYC?
+asg: Create a fact sheet and a compliant 60-second pitch for one product using an official source.
+sol: Facts are sourced and the pitch has no guarantees.
+====
+id: 11.10
+title: Banking and Financial Services - Ethical Selling and Communication
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Ethical financial selling means recommending what suits the customer, explaining risks and charges plainly, and never mis-selling.
+obj: Assess suitability; Communicate risks simply; Handle vulnerable customers carefully
+expl: **Suitability:** goals, time horizon, income, liabilities, emergency needs, risk comfort. Recommend only suitable products.
+**Plain communication:** short sentences, examples, written summary, ask the customer to repeat key terms.
+**Disclosures:** fees, interest type, lock-in, penalties, and that market-linked returns can vary.
+**Vulnerable customers:** seniors, first-time investors: slower pace, family involvement if they wish, no pressure.
+**Mis-selling signs:** product mismatch, hidden terms, pressure for targets.
+**Escalation:** raise concerns with compliance.
+why: Mis-selling causes complaints and penalties.
+ex: Regulators have issued guidelines on conduct and disclosure.
+demo: Customer wants a safe return: ask horizon and emergency needs, explain an FD's lock-in and penalty, and provide terms in writing.
+pro: "Let me explain the risks and charges before you decide."|"This may not suit you; here is why."
+mist: Target-driven pushing; Jargon; Hidden charges; Pressure on seniors
+best: Needs analysis; Plain words; Written summary; Escalate
+B: What is suitability? => Matching products to needs and risk.
+B: Name a disclosure. => Charges.
+B: What is mis-selling? => Selling an unsuitable product or misleading.
+B: How do you treat seniors? => Slowly and patiently.
+B: Where do you raise concerns? => Compliance.
+I: Write three needs-analysis questions. => Horizon, emergency fund, risk comfort.
+I: Why a written summary? => Clarity.
+I: What if the customer is not eligible? => Explain and offer alternatives.
+I: How do you explain risk simply? => Examples.
+I: What is a lock-in? => Period when money cannot be withdrawn without penalty.
+A: Your target pushes a product that does not fit. Respond. => Raise with manager and compliance.
+A: Design a disclosure script. => Fees, risks, lock-in, complaints.
+A: Handle a complaint. => Listen without interrupting, apologise where appropriate, record the details and escalate according to the complaint process with a clear timeline.
+A: Compare insurance and investment. => Insurance mainly protects against financial loss from a risk, while investment aims to grow money and carries market or other risks.
+A: Evaluate a call for ethics. => Check whether the product matched the customer's needs and risk comfort, whether risks and charges were disclosed and whether the customer understood.
+iv: How do you avoid mis-selling?|What do you do if a customer is not eligible?
+asg: Write a needs-analysis questionnaire of ten questions and a disclosure script.
+sol: Questions cover goals and risk; script lists fees and risks.
+====
+id: 11.11
+title: Banking and Financial Services - Compliance Awareness
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Compliance means following the rules that protect customers and the firm. This topic is awareness-level and is not legal advice. Your employer's compliance team is the authority.
+obj: Know the main compliance themes; Keep records; Escalate doubts
+expl: **Themes:** KYC and identity checks; consent and communication rules (including do-not-disturb preferences); data protection; accurate claims; record-keeping of advice and calls where required; grievance handling; anti-money-laundering awareness.
+**Daily habits:** use approved materials only; do not share customer data casually; record consent; log calls as required.
+**Marketing claims:** no guaranteed returns on market-linked products; include required risk statements.
+**Escalate:** unclear rules, unusual transactions, complaints.
+**Training:** complete mandatory courses.
+why: Violations can harm customers and end careers.
+ex: Regulated firms run periodic compliance training and audits.
+demo: A customer offers cash for a large transaction in a way that seems unusual; you follow the firm's procedure and escalate.
+pro: "I will confirm with compliance."|"I only use approved material."
+mist: Using personal chat for customer data; Unapproved claims; Skipping consent; Ignoring red flags
+best: Approved material; Records; Escalate; Training
+B: What does compliance mean? => Following rules and policies.
+B: Name a compliance theme. => KYC.
+B: Who is the final authority? => Compliance team.
+B: Should you share customer data casually? => No.
+B: What do you do when unsure? => Ask.
+I: What are marketing claim rules? => Accurate with risk statements.
+I: Why keep records? => Evidence and audit.
+I: What is a red flag? => Unusual or suspicious activity.
+I: Why use approved materials? => Accuracy.
+I: What is a grievance process? => Handling complaints.
+A: Build a daily compliance checklist. => List daily items such as approved scripts only, identity checks done, consent recorded, do-not-contact screening, same-day notes and escalation of concerns.
+A: A colleague shares customer data on a personal chat. Respond. => Do not ignore it; report it through the proper channel, avoid forwarding the data further and help limit the risk.
+A: Explain compliance to a new joiner. => Explain the main themes in plain words (KYC, consent, accurate claims, data protection, records), where to find policies and who to ask.
+A: Evaluate a promotion for claims. => Compare every statement against approved facts, ensure required risk disclosures are present and reject guarantees or unsupported claims.
+A: Plan training. => Schedule short, regular sessions on KYC, consent, claims and data protection, track completion and review incidents for refreshers.
+iv: What compliance rules matter in sales?|What would you do if unsure?
+asg: Write a one-page compliance checklist for a financial product campaign.
+sol: Checklist covers consent, claims, records and escalation.
+====
+id: 11.12
+title: Real Estate - Lead Qualification and Buyer Requirements
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Property purchases are large, emotional family decisions. Qualify buyers early to avoid wasted visits.
+obj: Qualify budget, purpose and timeline; Capture a requirement sheet; Check loan readiness
+expl: **Qualification:** purpose (self-use or investment), budget and funding (own funds, loan eligibility), location, configuration (BHK), possession timeline, decision-makers.
+**Requirement sheet:** BHK, budget, floor, facing, schools, commute, amenities, must-haves and deal-breakers.
+**Honesty:** share only facts you can verify; use RERA-registered project details and approved materials.
+**Loan readiness:** ask if pre-approval exists; do not give financial advice beyond your role.
+**CRM:** log requirements and shortlists.
+why: Good qualification saves time for buyer and seller.
+ex: Developers' call centres qualify portal enquiries before site-sales.
+demo: "Is it for your own use? What budget range and monthly EMI feel comfortable? Which area is convenient for work?"
+pro: "May I note down your requirements?"|"Let me check availability and send details."
+mist: Skipping budget talk; Showing mismatched options; Over-promising; No notes
+best: Requirement sheet; Verified facts; Shortlist 2-3; Follow up
+B: What does BHK mean? => Bedrooms, hall, kitchen.
+B: Why ask purpose? => Self-use and investment differ.
+B: What is a requirement sheet? => A record of buyer needs.
+B: What does RERA relate to? => Regulation of real estate projects.
+B: Why qualify budget? => Avoid mismatches.
+I: Write three qualifying questions. => Purpose, budget, timeline.
+I: Why verify availability? => Avoid false hope.
+I: Why shortlist 2-3 options? => Focus.
+I: What if budget is too low? => Offer alternatives.
+I: Where do you record needs? => CRM.
+A: Build a requirement sheet. => List buyer name, purpose, budget and funding, configuration, location, must-haves, deal-breakers, timeline, decision-makers and shortlist notes.
+A: A buyer needs a loan but is unsure of eligibility. Advise. => Suggest checking with lenders.
+A: Handle a family disagreement. => Arrange a joint visit and a calm discussion so each person's priorities are heard, and help them agree on shared criteria.
+A: Evaluate qualification quality. => Check that budget, purpose, timeline, funding and decision-makers were all captured and recorded accurately.
+A: Compare end-user and investor. => End-users focus on lifestyle and location needs, while investors look at yield, appreciation prospects and resale, with no guarantees.
+iv: How do you qualify a property buyer?|What do you ask first?
+asg: Create a requirement sheet and role-play a qualification call.
+sol: Sheet complete; call covers purpose, budget and timeline.
+====
+id: 11.13
+title: Real Estate - Property Pitching, Site Visits and Follow-ups
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Pitching property means showing fit and facts: location, layout, price breakdown, possession and approvals. Site visits and quick follow-ups convert interest into decisions.
+obj: Pitch with verified facts; Run a site visit; Follow up with clear information
+expl: **Pitch facts:** RERA registration number, location and connectivity, layout, amenities, total cost (base price, taxes, registration, maintenance, parking), payment plan, possession date.
+**Site visit plan:** confirm slot, share map, prepare sample flat, route, notes; listen to concerns; offer time to think.
+**Follow-up:** within 24 hours: brochure, price sheet, alternatives, invitation for family visit.
+**Booking terms:** explain token terms and cancellation clearly.
+**Do not:** use pressure like "last unit" unless true.
+why: Transparency prevents disputes.
+ex: Developers run weekend site-visit schedules.
+demo: Post-visit message: "Thank you for visiting today. Attached are the price sheet and floor plan. May I schedule a family visit on Sunday?"
+pro: "The registered possession date is X; I will send the details."|"Please take time to discuss with your family."
+mist: Hiding charges; Pressure; No follow-up; Unverified claims
+best: Cost sheet; Verified facts; Quick follow-up; Written terms
+B: What goes in a total cost sheet? => Base price, taxes, registration, maintenance, parking.
+B: When to follow up after a visit? => Within 24 hours.
+B: What do you send after a visit? => Price sheet and floor plan.
+B: What do you explain about booking? => Token and cancellation terms.
+B: What is pressure selling? => Forcing quick decisions.
+I: Plan a site visit. => Confirm, prepare, guide, follow up.
+I: How do you handle price objections? => Show value and options.
+I: Why invite family? => Joint decisions.
+I: How do you compare two projects fairly? => Table of facts.
+I: What do you do if possession is delayed? => Be honest and escalate.
+A: Create a visit schedule for 10 leads. => Group visits by project and time, allow travel gaps, confirm each slot a day before and assign a clear objective to each visit.
+A: A buyer compares your project with another. Respond. => Compare facts side by side, such as total cost, possession date, approvals and amenities, and let the buyer decide on fit.
+A: Handle a complaint about hidden charges. => Provide a clear cost breakdown, acknowledge the concern, correct any misunderstanding and escalate if charges were not disclosed properly.
+A: Write a post-visit message set. => Write a thank-you with the cost sheet, a follow-up asking about questions after the visit, and an invitation to a family visit.
+A: Evaluate a pitch for honesty. => Verify each claim against registration documents, approvals and brochures, and remove anything you cannot prove.
+iv: How do you pitch a property?|How do you follow up after a site visit?
+asg: Prepare a cost sheet, a visit plan and follow-up messages for a fictional project.
+sol: Sheet lists all costs; plan and messages are clear.
+====
+id: 11.14
+title: Corporate B2B - Account Research and Enterprise Prospecting
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Corporate sales involves larger deals, several stakeholders and longer cycles. Research and account-based prospecting drive results.
+obj: Research an enterprise account; Map stakeholders; Run account-based outreach
+expl: **Account research:** strategy, news, financial results, org structure, tools, competitors, trigger events, budget cycle (the Indian financial year runs April-March).
+**Account-based approach:** pick 20 target accounts, map four to six contacts each, personalise outreach for each role.
+**Multi-thread:** contact several roles to avoid dependence on one person.
+**Content:** use insight, not product pitches, in early messages.
+**CRM:** log account plans and contacts.
+why: Enterprise deals can be worth many small deals but require structure.
+ex: IT services and logistics firms run account plans.
+demo: Account plan for a manufacturer: Operations Head (downtime), Finance Head (ROI), IT (integration), Procurement (terms) and a one-line value for each.
+pro: "I would like to understand your priorities this year."|"Here is an insight about downtime costs."
+mist: Single-threading; Generic outreach; Ignoring budget cycles; No account plan
+best: Research; Multi-thread; Insights; Plan
+B: What is account research? => Studying a company before outreach.
+B: What is multi-threading? => Contacting several roles.
+B: When does the Indian financial year run? => April to March.
+B: What is an account plan? => A plan for an account.
+B: Why log in CRM? => Shared visibility.
+I: Name four stakeholders. => Operations, Finance, IT, Procurement.
+I: Why tailor messages by role? => Different concerns.
+I: How do you choose 20 target accounts? => Fit and trigger scoring.
+I: What is an insight message? => One that teaches something relevant.
+I: Why track budget cycles? => Timing.
+A: Build an account plan for a 500-person company. => Map four to six stakeholders with roles and concerns, write a one-line value for each and plan outreach and meetings over several weeks.
+A: The champion leaves. Plan. => Find a new champion.
+A: Compare ABM and mass outreach. => ABM focuses deeply on a few selected accounts with tailored outreach, while mass outreach reaches many with generic messages.
+A: Evaluate an outreach sequence. => Check the relevance of each message to the role, the use of real triggers, the variety of touches and the quality of calls to action.
+A: Plan a 60-day account approach. => Plan weekly steps: research, outreach to several roles, first meetings, pilot proposal, and review with the sponsor.
+iv: How do you approach a large company?|What is account-based selling?
+asg: Create an account plan for a fictional enterprise with stakeholder map and 30-day outreach.
+sol: Plan includes roles, concerns and dated steps.
+====
+id: 11.15
+title: Corporate B2B - Business Proposals, Negotiation and Stakeholder Management
+level: 11-INDUSTRY-SPECIFIC-SALES
+intro: Corporate proposals and negotiations involve procurement, finance and technical reviewers. Structure and stakeholder alignment decide outcomes.
+obj: Write a corporate proposal outline; Prepare for procurement negotiation; Keep stakeholders aligned
+expl: **Proposal sections:** executive summary, understanding of needs, solution, implementation plan, timeline, pricing and commercials, terms, references, next steps.
+**Negotiation:** procurement focuses on price and terms; trade term, volume, payment schedule and scope; involve your manager for approvals; document.
+**Stakeholder management:** map roles; update each; use a mutual action plan with dated steps; maintain a risk list.
+**Pilot:** reduces risk and proves value.
+**Legal and security:** involve specialists.
+why: Structure speeds approvals.
+ex: RFP responses follow set formats.
+demo: Mutual action plan: week 1 pilot kickoff, week 4 review, week 5 proposal, week 6 legal, week 7 approval.
+pro: "Let us agree a mutual plan with dates."|"I will involve our legal team."
+mist: Generic proposals; Ignoring procurement; Discounting early; No plan
+best: Tailor; Plan; Trade; Document
+B: What is an executive summary? => A short overview for decision-makers.
+B: What does procurement focus on? => Price and terms.
+B: What is a mutual action plan? => Shared dated steps.
+B: Why run a pilot? => Reduce risk.
+B: Who approves discounts? => Your manager or deal desk.
+I: List five proposal sections. => Summary, needs, solution, price, terms.
+I: What can you trade? => Term, volume, payment, scope.
+I: How do you keep stakeholders aligned? => Regular updates.
+I: What is a risk list? => Record of deal risks.
+I: Why involve legal early? => Avoid delays.
+A: Write an executive summary. => Summarise the customer's need, the proposed solution, the expected outcome in numbers and the requested decision in four clear sentences.
+A: Procurement asks for 15 percent off. Respond. => Acknowledge the request, explain the value and trade a concession for something such as a longer term or faster payment within your authority.
+A: Plan a stakeholder update cadence. => Hold a weekly update with the champion, milestone updates with the economic buyer and keep a risk list shared with your manager.
+A: Handle a competitor bid. => Focus on the customer's needs and total value, compare scope honestly and avoid disparaging the competitor.
+A: Evaluate a proposal. => Check that it reflects the customer's needs, has clear scope and pricing, includes a plan and terms, and has a dated next step.
+iv: How do you handle procurement?|How do you manage many stakeholders?
+asg: Complete Project 4 (B2B simulation) and write the mutual action plan.
+sol: Simulation outputs meet the rubric and the plan has dated steps.

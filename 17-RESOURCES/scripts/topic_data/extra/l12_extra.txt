@@ -1,0 +1,96 @@
+id: 12.01
+extra: **Worked example – a planned day (illustrative).**
+| Time | Block | Output target |
+|---|---|---|
+| 9:30-10:00 | CRM review, overdue tasks first | 12 follow-ups listed |
+| 10:00-11:30 | Call block 1 (two 25-minute sprints) | 35 dials |
+| 11:30-12:30 | Research and list building | 10 accounts researched |
+| 2:00-3:00 | Emails and permitted messages | 15 messages |
+| 3:00-4:30 | Demos or second calls | 2 demos |
+| 4:30-5:15 | Call block 2 | 20 dials |
+| 5:15-6:00 | CRM updates, report, plan for tomorrow | report sent |
+**Evening plan routine (10 minutes):** choose the top ten follow-ups, set the first call list, check calendar, write one learning from today.
+**Scenario:** a client escalation arrives at 10 am. Use a triage rule: customers with problems first, hot leads second, everything else after; reschedule one call block rather than dropping follow-ups.
+====
+id: 12.02
+extra: **Worked example – breaking a ₹4,40,000 monthly target into daily work.**
+Average deal ₹22,000 → 20 deals. Meeting-to-deal 25 percent → 80 meetings. Qualified-to-meeting 50 percent → 160 qualified leads. Connected-to-qualified 20 percent → 800 connected calls. Connect rate 33 percent → about 2,424 calls. Over 22 days: about 110 calls and about 4 meetings a day.
+These ratios are examples; use your own. If actual ratios are better, you need fewer calls.
+**Mid-month check:** at day 11 compare: meetings booked versus 40; deals versus 10; revenue versus ₹2,20,000. Adjust activity or seek coaching if more than 20 percent behind.
+**Honest forecasting:** list deals by stage with probabilities; tell your manager the range, not only the best case.
+====
+id: 12.03
+extra: **Worked example – a 90-minute call block.**
+Prepare (10 minutes): list of 40 numbers with notes, scripts, CRM open, water. Sprint 1 (25 minutes): 12 dials; 5 minute log and break. Sprint 2 (25 minutes): 12 dials; 5 minute break. Sprint 3 (20 minutes): follow-ups; final log. Expected: about 30 dials, 10 connects, 2-3 qualified conversations.
+**Focus rules:** phone notifications off; one tab for CRM; no email checking; stand while calling; keep a "distraction pad" to note ideas for later.
+**Time log exercise:** record what you do in 30-minute slots for two days; mark each slot Revenue-generating, Support, or Waste; aim to move 30 minutes of waste into a call sprint.
+====
+id: 12.04
+extra: **Worked example – a rejection log (one week).**
+| Reason | Count | Action |
+|---|---|---|
+| Not now (timing) | 14 | schedule callbacks in CRM |
+| Using competitor | 9 | add "how is it working?" question |
+| Price | 6 | quantify value earlier |
+| Not relevant | 8 | tighten ICP |
+Insight: timing and relevance dominate, so improve list targeting and callbacks.
+**Daily stress habits:** sleep schedule, short walk after lunch, screen break, a clear stop time, one conversation with a colleague.
+**When to speak to a manager:** targets seem impossible after honest effort, workload is consistently above reasonable limits, or you feel persistently exhausted. If you feel unwell, seek professional help.
+====
+id: 12.05
+extra: **Worked example – an end-of-day checklist.**
+□ All calls logged with outcome and next step. □ Every promise has a dated task. □ Tomorrow's top ten follow-ups chosen. □ Emails and messages sent as promised. □ Report sent to manager. □ One learning written.
+**Weekly discipline review (15 minutes on Friday):** follow-up completion rate, overdue tasks, CRM completeness, three wins, three fixes.
+**Accountability partner:** share your plan every Monday with a colleague and review on Friday.
+**Why small habits matter:** if each day you complete 95 percent of follow-ups instead of 70 percent, over a month you save many warm leads from going cold.
+====
+id: 12.06
+extra: **Worked example – weekly pipeline review (practice data).**
+Practice deals (60): Qualified 9, Demo Done 14, Proposal Sent 14, Negotiation 10, Won 7, Lost 6. Open pipeline ₹10,031,000; weighted ₹4,848,800.
+Review questions: which deals have no next step? which are past expected close date? which have not moved in 30 days? where is coverage thin?
+**Coverage example:** remaining target ₹20,00,000; weighted pipeline ₹48,48,800 gives 2.4 times coverage on a weighted basis, which looks comfortable, but check the largest deals for concentration risk.
+**Actions after review:** update stages, set next steps, close dead deals with reasons, plan prospecting to refill early stages.
+====
+id: 12.07
+extra: **Worked example – a 20-minute call-review session.**
+Agenda: 2 minutes goal; 6 minutes listen to a two-minute clip; 6 minutes feedback using the rubric (opening, questions, listening, objection handling, next step); 4 minutes agree one change for the next week; 2 minutes share a template or phrase that worked.
+**Rules:** consent for recordings; feedback on behaviour not person; one improvement at a time.
+**Conflict example:** two BDAs contacted the same lead. Check CRM history and assignment rules, agree who owns the lead, and share the notes so the customer has one point of contact.
+**Mentoring plan for a new joiner (30 days):** week 1 shadow calls; week 2 co-call; week 3 supervised calls; week 4 independent calls with weekly review.
+====
+id: 12.08
+extra: **Worked example – daily and weekly reports.**
+Daily: "Calls 58, connected 19 (33%), qualified 4, meetings booked 2, follow-ups done 12 of 12. Blocker: list B has many wrong numbers. Tomorrow: prepare two demos and call list C. Help needed: 10 minutes to review my opening."
+Weekly: "Revenue ₹1,10,000 against a weekly goal of ₹1,00,000. Pipeline: 5 proposals out (₹3,20,000). Win: closed Greenfield. Risk: two deals stalled at negotiation. Learning: callbacks scheduled with a time convert better. Next week: focus on stalled deals and 15 new qualified leads."
+**Report quality check:** numbers match the CRM; blockers are specific; asks are actionable; no blame.
+====
+id: 12.09
+extra: **Worked example – five ethical scenarios.**
+1) A customer asks for a bigger invoice than the real price. Decline; explain you can only invoice actual amounts. 2) A manager wants you to claim "limited seats" that are not limited. Offer accurate wording. 3) You find a customer's data in an old spreadsheet. Follow the company's data-handling process; do not reuse it for unrelated purposes. 4) A competitor's price list is leaked to you. Do not use confidential information; tell your manager. 5) A customer offers a gift after a sale. Follow company policy; tell your manager.
+**Decision test:** would I be comfortable if the customer, my manager and a regulator saw exactly what I did and why?
+**Personal code (example):** I tell the truth. I explain fees and terms. I respect no. I protect data. I report problems early.
+====
+id: 12.10
+extra: **Worked example – 12-month relationship calendar for a small customer.**
+Month 0: thank-you and onboarding plan. Month 1: first-use check. Month 3: value review with numbers. Month 6: feedback survey and small upsell idea if relevant. Month 9: renewal preparation. Month 10: renewal conversation. Month 12: renewal and thank-you; ask for a referral if satisfied.
+**Referral ask example:** "I am glad the reports are helping. If you know another centre owner who struggles with fees, I would be grateful for an introduction. No pressure at all."
+**Complaint routine:** acknowledge within hours, ask for facts, fix or escalate, give a timeline, follow up after resolution.
+====
+id: 12.11
+extra: **Worked example – a balanced BDA scorecard (illustrative weights; use your employer's).**
+| Area | Example measures | Weight |
+|---|---|---|
+| Activity | calls per day, follow-ups done on time | 20% |
+| Pipeline | qualified leads, meetings held | 25% |
+| Outcomes | conversions, revenue vs target | 35% |
+| Quality | call-review score, CRM completeness | 15% |
+| Conduct | ethics, collaboration, reporting | 5% |
+**Self-review template:** results vs targets; two wins with evidence; two improvements with a plan; support needed; one learning.
+**Interview use:** when asked "How are you measured?" answer with the structure above and ask what the company's scorecard is, rather than assuming.
+====
+id: 12.12
+extra: **Worked example – a 30-day plan for objection handling.**
+Baseline: practice objection score 62 out of 100 (from week 0 role-plays). Goal: 75 by day 30. Weekly actions: Week 1 learn the ten objection cards; Week 2 five recorded role-plays; Week 3 apply to live calls and log objections; Week 4 review the log and refine responses. Support: a mentor reviews two recordings a week. Review dates: days 7, 14, 21 and 30.
+**Plan template:** goal, metric, baseline, actions, support, review dates, evidence.
+**If progress stalls:** change one variable (more practice, a different example set, a new feedback source) and measure again.
+**Celebrate:** note each improvement in your DAILY_PROGRESS log.

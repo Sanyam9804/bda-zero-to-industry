@@ -1,0 +1,429 @@
+id: 7.01
+title: What Is a CRM and Why Companies Use It
+level: 07-CRM-TOOLS
+intro: A CRM (Customer Relationship Management) system is the shared record of every lead, customer, conversation and deal. It replaces scattered notebooks and spreadsheets with one source of truth.
+obj: Define CRM and its main objects; Explain five business benefits; Map CRM objects to sales work
+expl: **Core objects:** Lead (unqualified person or company), Contact (a known person), Account or Company (organisation), Deal or Opportunity (potential sale with value, stage and close date), Activity (call, email, meeting, task, note).
+**Benefits:** no lost leads; shared history; forecasting; accountability and coaching; automation of reminders and assignments.
+**What a CRM is not:** a replacement for good selling; garbage in means garbage out.
+**Free options for learning:** HubSpot Free CRM, Zoho CRM free edition (check current availability) and Salesforce Developer Org via Trailhead.
+**Datasets:** use datasets/crm_leads_50.csv, crm_deals_60.csv and crm_customers_40.csv (fictional).
+why: Employers expect CRM use; managers judge your pipeline from CRM data.
+ex: Indian SaaS, EdTech and real-estate firms commonly run on HubSpot, Zoho CRM or Salesforce.
+demo: A new web enquiry arrives as a lead with source Website, is assigned to a BDA, gets a first-call task, and after qualification becomes a contact, an account and a deal in the Qualified stage.
+pro: "I log every call in the CRM the same day."|"The CRM is our single source of truth."
+mist: Treating the CRM as a data dump; Skipping notes; Keeping a private spreadsheet in parallel; Creating duplicate records
+best: Update right after calls; Use standard fields; Search before creating; Review your views daily
+B: What does CRM stand for? => Customer Relationship Management.
+B: What is a lead? => An unqualified potential customer.
+B: What is a deal? => A potential sale with value and stage.
+B: Name two benefits. => Shared history and forecasting.
+B: Name a free CRM option. => HubSpot Free CRM.
+I: Difference between contact and account? => A contact is a person; an account is the organisation.
+I: Why avoid private spreadsheets? => They fragment data.
+I: What is an activity? => A call, email, meeting, task or note.
+I: How does CRM help managers? => Pipeline visibility and coaching.
+I: What does "garbage in, garbage out" mean? => Poor data gives poor reports.
+A: Map a day of BDA work to CRM objects. => Leads, tasks, notes, deals.
+A: Argue for CRM to a small team using spreadsheets. => No lost leads, history, reminders.
+A: What risks arise from poor CRM discipline? => Lost leads and wrong forecasts.
+A: How would you choose a CRM for a five-person team? => Ease, cost, integrations, growth.
+A: Explain the lifecycle of a lead in the CRM. => Lead to contact, account and deal.
+iv: Which CRMs have you used?|Why is a CRM important?
+asg: Create a free CRM account (or use a spreadsheet model), add five fictional leads and create one deal with a task.
+sol: Records show lead details, a deal in a stage and a dated task.
+====
+id: 7.02
+title: Lead Management in a CRM
+level: 07-CRM-TOOLS
+intro: Lead management covers capturing, assigning, qualifying and converting leads. A clean process prevents leads from falling through the cracks.
+obj: Import and create leads; Assign and qualify; Convert a lead
+expl: **Capture:** forms, imports, manual entry. **Dedupe** before creating (search by email or phone). **Assign** owner by rule or round-robin. **Qualify** with BANT or a score and record answers. **Convert** to contact, account and deal when qualified.
+**Import checklist:** map columns (First Name, Last Name, Email, Phone, Company, Source, Status); test with five rows; check duplicates.
+**Lead statuses (example):** New, Contacted, Qualified, Disqualified.
+**Lead source:** mandatory.
+**Dataset:** crm_leads_50.csv should create exactly 50 records.
+why: Lead handling quality drives conversion.
+ex: HubSpot and Zoho let teams assign leads automatically.
+demo: Import 50 leads, filter Status = Qualified, convert them to deals with the Expected Deal Value.
+pro: "I assign and contact new leads quickly."|"I record the source for every lead."
+mist: Importing without mapping; No dedupe; Missing owner; Leaving leads uncontacted
+best: Test import; Standard statuses; Mandatory source; Daily new-lead view
+B: What is lead conversion? => Turning a qualified lead into a contact, account and deal.
+B: Why dedupe? => To avoid duplicate records.
+B: What does an import map do? => Matches file columns to CRM fields.
+B: Which field is mandatory for analysis? => Lead source.
+B: What is round-robin? => Rotating assignment among owners.
+I: How many records should crm_leads_50.csv create? => 50.
+I: What do you do with disqualified leads? => Mark with a reason and close.
+I: Why test an import with five rows? => To catch mapping errors.
+I: What is a lead score? => Points indicating quality.
+I: When do you convert a lead? => After qualification.
+A: Design lead statuses and exit rules. => Each status with criteria.
+A: Duplicates appear after import. What do you do? => Merge using a rule and fix the process.
+A: How would you route leads by city? => Create an assignment rule that sets the owner based on the city field and send the new lead to that owner with a first-call task.
+A: How do you measure lead response time? => Created time to first activity.
+A: Handle unsubscribed leads. => Mark them as do-not-contact, remove them from sequences and campaigns and record the date and reason.
+iv: How do you manage leads in a CRM?|What happens after a lead is qualified?
+asg: Import crm_leads_50.csv, verify 50 records, qualify ten leads and convert five to deals.
+sol: 50 records exist, ten have qualification notes, five deals created with amounts.
+====
+id: 7.03
+title: Contact and Account Management
+level: 07-CRM-TOOLS
+intro: Contacts are people; accounts are organisations. Linking them correctly shows the buying group and history.
+obj: Create and link contacts and accounts; Record roles; Keep data accurate
+expl: **Account fields:** name, industry, size, city, website, owner. **Contact fields:** name, role, phone, email, consent or opt-out, preferred channel.
+**Relationships:** many contacts per account; one account per deal; deals linked to contacts.
+**Roles:** decision-maker, influencer, user, finance.
+**Accuracy:** verify details; note when a contact leaves.
+**Privacy:** store only needed data; honour opt-outs; follow company policy.
+why: Multi-contact accounts need a map of roles.
+ex: B2B sellers track the champion and economic buyer per account.
+demo: Account: Apex Components. Contacts: HR Manager (champion), Finance Head (decision-maker), Operations Head (influencer).
+pro: "I map the stakeholders for every account."|"I update contacts when roles change."
+mist: Contacts without accounts; Wrong role labels; Outdated emails; Storing excess personal data
+best: Link records; Add roles; Review quarterly; Respect privacy
+B: What is an account? => An organisation record.
+B: What is a contact? => A person record.
+B: Can an account have many contacts? => Yes.
+B: Why record roles? => To manage stakeholders.
+B: What should be recorded about consent? => Opt-out or permission status.
+I: How do you link a contact to an account? => Association or lookup field.
+I: What is the decision-maker role? => The person with approval authority.
+I: Why review contacts quarterly? => Roles change.
+I: What if a contact leaves? => Mark inactive and find a replacement.
+I: How do you record preferred channel? => A field on the contact.
+A: Build an account record for a manufacturer with four contacts. => Create the account with industry and size, add four contacts with roles such as decision-maker and influencer, and link a deal and notes.
+A: Merge duplicate accounts. => Use merge with a master record.
+A: What privacy rules apply? => Data minimisation and opt-outs.
+A: Create an account health view. => Last activity and open deals.
+A: How do you handle subsidiaries? => Use parent-child account relationships so each entity has its own record while reports can roll up to the parent.
+iv: How do you manage contacts and accounts?|Why map stakeholders?
+asg: Create two accounts with three contacts each, assign roles and link a deal.
+sol: Records are linked with roles and a deal attached.
+====
+id: 7.04
+title: Deal Management and the Sales Pipeline
+level: 07-CRM-TOOLS
+intro: Deals are potential sales moving through stages. A pipeline board shows where each deal stands and what to do next.
+obj: Create deals; Define stages and exit rules; Track value, close date and probability
+expl: **Deal fields:** name, account, amount, stage, expected close date, owner, next step, lost reason.
+**Stages (example):** New, Contacted, Qualified, Demo Done, Proposal Sent, Negotiation, Won, Lost.
+**Exit rules:** e.g., Proposal Sent requires amount and delivered proposal.
+**Probability:** by stage for forecasting.
+**Naming convention:** Company – Product – Size.
+**Hygiene:** every open deal has a next step and a future date.
+**Dataset:** crm_deals_60.csv: open pipeline ₹10,031,000; weighted ₹4,848,800 (illustrative stage probabilities).
+why: Pipeline discipline gives honest forecasts.
+ex: Kanban pipelines are standard in HubSpot, Zoho and Salesforce.
+demo: Move a deal from Demo Done to Proposal Sent after sending the quote; set a task to call in two days.
+pro: "Every open deal has a dated next step."|"I record lost reasons."
+mist: Stale deals; Missing amounts; Optimistic stages; No lost reasons
+best: Clear exit rules; Weekly review; Close lost deals with reasons
+B: What is a deal? => A potential sale.
+B: Name two deal fields. => Amount and stage.
+B: What is a stage exit rule? => Criteria to move to the next stage.
+B: What must each open deal have? => A next step.
+B: Why record lost reasons? => To learn.
+I: Weighted value formula? => Amount × probability.
+I: Naming convention example? => "Apex – TeamPayroll – 120 users".
+I: What is a stale deal? => One with no recent activity.
+I: How do you forecast? => Weighted pipeline by close month.
+I: How many deals by stage in crm_deals_60.csv? => Qualified 9, Demo Done 14, Proposal Sent 14, Negotiation 10, Won 7, Lost 6.
+A: Design stage exit rules for a school sale. => Need, demo, proposal, decision.
+A: A deal is stuck. What do you do? => Identify the blocker and set a date.
+A: Compare weighted forecast and target. => Compare the weighted pipeline with the remaining target to see coverage and decide whether to prospect more.
+A: Clean a 60-deal pipeline. => Close, update, assign steps.
+A: Build a deals by stage report. => Count and sum by stage.
+iv: How do you manage your pipeline in a CRM?|What do you do with stale deals?
+asg: Import crm_deals_60.csv, create stages, compute stage counts and weighted forecast and compare to the key.
+sol: Stage counts match the key and the open pipeline equals ₹10,031,000.
+====
+id: 7.05
+title: Follow-up Scheduling and Activity Tracking
+level: 07-CRM-TOOLS
+intro: Tasks and activity logs turn intentions into actions. Every promise should become a dated task.
+obj: Create tasks and reminders; Log calls, emails and meetings; Use views for daily work
+expl: **Tasks:** title, due date, owner, linked record. Example: "Call Rao – confirm demo attendees – Thu 11:00".
+**Activity logging:** call outcome, notes, next step. Log on the same day.
+**Views:** My tasks due today; Overdue tasks; Deals with no next step.
+**Sequences (if available):** timed emails and tasks; pause when the contact replies.
+**Reminders:** use calendar sync.
+**Metrics:** follow-up completion rate, activities per deal.
+why: Follow-up discipline is the most reliable driver of conversions.
+ex: Most CRMs provide daily task lists.
+demo: After a demo call, log notes, set tasks: send proposal in two days, call in five.
+pro: "I schedule the next step before ending a call."|"I clear overdue tasks first each morning."
+mist: Tasks without dates; Logging late; Ignoring overdue views; Over-automation
+best: Create tasks immediately; Review views each morning; Keep notes factual
+B: What is a task? => A dated action linked to a record.
+B: When should you log a call? => The same day.
+B: What is an overdue task? => A task past its due date.
+B: What does a sequence do? => Sends timed follow-ups automatically.
+B: Name a useful view. => My overdue tasks.
+I: What goes in a call log? => Outcome, notes and next step.
+I: How do you prevent forgotten follow-ups? => Tasks with dates.
+I: What should sequences do when a contact replies? => Stop.
+I: What metric shows follow-up discipline? => Completion rate.
+I: Why link tasks to deals? => Context.
+A: Build a follow-up plan for a proposal-stage deal. => Create dated tasks for sending the proposal, a follow-up call two days later, a stakeholder meeting and a decision check-in.
+A: You have 40 overdue tasks. What do you do? => Triage by value and close dead items.
+A: How do you use calendar sync? => Meetings and tasks appear on the calendar.
+A: Measure activity per deal. => Count activities by deal.
+A: Respect opt-outs in sequences. => Configure sequences to stop for contacts who opted out or replied, and review suppression lists before each send.
+iv: How do you track follow-ups?|What does your morning routine in the CRM look like?
+asg: Create tasks for ten deals and build an overdue-tasks view; log three practice calls.
+sol: Tasks have dates and links; the view filters overdue items.
+====
+id: 7.06
+title: Customer History and Activity Timeline
+level: 07-CRM-TOOLS
+intro: The timeline shows every interaction with a customer. Reading it before a call is a mark of professionalism.
+obj: Read a timeline quickly; Write useful notes; Hand over accounts cleanly
+expl: **Before a call (2 minutes):** last activity, open deals, notes, objections, promises, preferences.
+**Good note format:** date, who, key facts, objection, next step. Example: "03-Dec: Spoke to Mr Rao (Owner). Uses Excel; misses follow-ups. Demo Thu 4 pm. Budget ₹2k a month."
+**Avoid:** opinions about people; sensitive personal data not needed for business.
+**Handover:** a summary note when transferring an account.
+**Search:** find records by company, phone or tag.
+why: Customers hate repeating themselves.
+ex: Support and sales teams share timelines.
+demo: Open a lead, read the last three notes, then start the call with "Last time you mentioned...".
+pro: "I read the history before every call."|"I write notes another person can use."
+mist: Vague notes; Missing dates; Personal opinions; No handover summary
+best: Structured notes; Facts only; Update after each call
+B: What is a timeline? => The history of interactions.
+B: What to read before a call? => Last activity and notes.
+B: What should a note include? => Date, facts, next step.
+B: Should you record opinions about people? => No.
+B: What is a handover note? => Summary for the next owner.
+I: Write a note for a call with Mr Rao. => As in the format.
+I: Why avoid sensitive data? => Privacy and relevance.
+I: How do you find a record by phone? => Search.
+I: What is a tag? => A label for filtering.
+I: Why date notes? => Context.
+A: Review a timeline and plan a call. => Read recent activity, open deals and objections, then plan the opening reference, questions and the next step before dialling.
+A: Write a handover for ten accounts. => Summaries and open items.
+A: What makes a bad note? => A bad note is vague, undated and has no next step, such as "talked, will call".
+A: How do you capture objections in history? => Record objections in a note or custom field with the date, the reason and the response so that patterns can be reported.
+A: Respect privacy in notes. => Record only business facts needed for the relationship and avoid sensitive personal details or opinions.
+iv: How do you prepare for a call using CRM history?|What do good notes look like?
+asg: Write five structured notes for fictional calls and one handover summary.
+sol: Notes include date, facts, objection and next step.
+====
+id: 7.07
+title: CRM Sales Reporting
+level: 07-CRM-TOOLS
+intro: CRM reports show what is happening in the pipeline and where to act. A BDA should be able to build and read basic reports.
+obj: Build core reports; Read dashboards; Use reports for weekly reviews
+expl: **Core reports:** leads by source; deals by stage (count and value); won vs lost; activities by owner; conversion by stage; overdue tasks; forecast by month.
+**Steps:** choose object, set filters, group by, add chart.
+**Reading:** compare with last period; investigate biggest drops; check data completeness.
+**Cross-check:** match with Excel summaries from the same data.
+**Dataset check:** crm_leads_50.csv total expected value and by-status counts are in datasets/ANSWER_KEY.md.
+why: Reports guide weekly decisions.
+ex: Weekly pipeline reviews use CRM dashboards.
+demo: Create a deals-by-stage report with total amount; compare to the key.
+pro: "I build a weekly pipeline report."|"I check report totals against source data."
+mist: Reports with missing data; Unclear filters; Wrong date ranges; Ignoring trends
+best: Define each report's question; Save and share views; Check data quality
+B: Name three CRM reports. => Leads by source, deals by stage, activities by owner.
+B: What is a filter? => A condition limiting data.
+B: What does group by do? => Summarises by category.
+B: Why cross-check reports? => To catch errors.
+B: What is a forecast report? => Expected revenue by month.
+I: How do you compute win rate? => Won ÷ (won + lost).
+I: Why compare with last period? => To see trends.
+I: What causes incorrect reports? => Missing or inconsistent data.
+I: How do you share a report? => Dashboards or scheduled emails.
+I: What is a dashboard? => A set of reports on one page.
+A: Design a dashboard for a BDA. => Tasks, pipeline, activities, targets.
+A: Reports show zero deals in Negotiation. Diagnose. => Stage naming or data entry.
+A: Build a source performance report. => Leads, wins, conversion by source.
+A: Use reports in a 1:1 with a manager. => Discuss facts and actions.
+A: Automate a weekly report. => Schedule the report to be emailed to the team each Monday with the right filters and a clear subject.
+iv: Which CRM reports do you use?|How do you use reports to improve?
+asg: Build four reports from the practice data: leads by source, deals by stage, won vs lost and overdue tasks.
+sol: Reports match the key counts and filters are documented.
+====
+id: 7.08
+title: CRM Data Hygiene
+level: 07-CRM-TOOLS
+intro: Data hygiene is the habit of keeping CRM data accurate, complete and unique. Poor hygiene breaks reports, wastes time and risks compliance problems.
+obj: Apply the 10 hygiene rules; Run a weekly cleanup; Audit data quality
+expl: **Ten rules:** 1 search before creating; 2 mandatory fields (owner, source, stage); 3 standard picklists not free text; 4 log activity the same day; 5 record lost reasons; 6 valid email and phone formats; 7 honour opt-outs; 8 update stages honestly; 9 archive stale leads per policy; 10 store only necessary data.
+**Weekly cleanup (15 minutes):** duplicates; deals with no next step; tasks overdue; leads with no owner; missing amounts.
+**Audit:** count records missing key fields; track percent complete.
+**Governance:** ownership, naming rules, training.
+why: Reports are only as good as the data.
+ex: CRM migrations and audits often reveal duplicate and incomplete records.
+demo: Filter for deals without a next-step date, fix them, and re-run the report.
+pro: "I run a weekly cleanup."|"I never create a record without searching first."
+mist: Free-text statuses; Duplicate accounts; Silent edits; Stale deals
+best: Mandatory fields; Picklists; Weekly review; Training
+B: What is data hygiene? => Keeping data accurate, complete and unique.
+B: Name two hygiene rules. => Search before creating; log activity same day.
+B: Why use picklists? => Consistency.
+B: What is a weekly cleanup? => Regular check for issues.
+B: Why honour opt-outs? => Respect and compliance.
+I: How do you find duplicates? => Search by email or phone or use duplicate tools.
+I: What fields should be mandatory? => Owner, source, stage.
+I: How do you measure data quality? => Percent of records complete.
+I: What is a stale lead? => One with no recent activity.
+I: Why store minimal data? => Privacy and simplicity.
+A: Create a data-quality checklist. => Duplicates, blanks, formats, stale items.
+A: A team resists logging. How do you respond? => Show benefits and make it easy.
+A: Audit 50 leads. => Check the 50 records for duplicates, blanks, bad formats, missing owners and stale statuses, and count each issue.
+A: How do you prevent duplicates at entry? => Make email or phone a unique field, require search before creation and use duplicate warnings.
+A: Plan a cleanup of 5,000 records. => Plan phases: back up, define rules, find duplicates, fix and merge, standardise fields, validate samples and document changes.
+iv: Why is CRM hygiene important?|How do you keep data clean?
+asg: Audit crm_leads_50.csv for duplicates, missing fields and format issues and write the fix list.
+sol: Audit reports counts of issues (the dataset should have none) and a fix list.
+====
+id: 7.09
+title: HubSpot CRM Workflow
+level: 07-CRM-TOOLS
+intro: HubSpot's free CRM is popular with small teams. The workflow concepts are the same in every CRM. Menus change, so learn the logic.
+obj: Complete the standard workflow in HubSpot; Create deals and tasks; Build a simple report
+expl: **Workflow:** Contacts > Import (map fields) → Companies auto-created or linked → Deals > Create deal (pipeline stages) → Tasks (follow-ups) → Log a call/email → Reports/Dashboards.
+**Key objects:** Contacts, Companies, Deals, Tickets, Tasks.
+**Pipeline:** deal stages are configurable.
+**Free resources:** HubSpot Academy offers free courses on CRM and sales (check availability).
+**Practice:** import crm_leads_50.csv, create deals for qualified leads, create tasks, build deals by stage.
+**Limits:** free plans have feature limits; check current plans.
+why: HubSpot knowledge transfers to other CRMs and is often listed in jobs.
+ex: Many start-ups begin with HubSpot Free CRM.
+demo: Import contacts, create a deal "Greenleaf – TeamPayroll", move it to Proposal Sent, set a task.
+pro: "I have used HubSpot for lead and deal tracking."|"I map CSV fields before import."
+mist: Importing without mapping; Not linking deals to companies; Ignoring tasks; Skipping reports
+best: Follow the six-step workflow; Test imports; Use views
+B: Which objects does HubSpot use? => Contacts, Companies, Deals, Tasks.
+B: What do you do before an import? => Map fields.
+B: Where do you create follow-ups? => Tasks.
+B: Is HubSpot free? => There is a free CRM; check current limits.
+B: What is a pipeline? => Deal stages.
+I: How do you link a deal to a company? => Association.
+I: What does HubSpot Academy offer? => Free training.
+I: How do you log a call? => Log activity.
+I: How do you build a report? => Reports tool.
+I: What are limits of free plans? => Fewer features and automation.
+A: Set up a 7-stage pipeline in HubSpot. => Stage names and probabilities.
+A: Import issues: what to check? => Check field mapping, duplicates, date and phone formats, required fields and the record count against the file.
+A: Create a "my overdue tasks" view. => Create a task view filtered to tasks due before today that are not completed and owned by you, and save it.
+A: Compare HubSpot with Zoho. => HubSpot is quick to start and easy to use, while Zoho offers more customisation at a similar price level for many small teams.
+A: How would you document your setup? => Save screenshots of the pipeline, imports and reports with short notes explaining your choices.
+iv: Have you used HubSpot?|Walk me through your CRM workflow.
+asg: Complete Project 6 steps in HubSpot (or another free CRM) and capture screenshots of the import, pipeline and report.
+sol: Screenshots show 50 records, stages, tasks and reports consistent with the key.
+====
+id: 7.10
+title: Zoho CRM Workflow
+level: 07-CRM-TOOLS
+intro: Zoho CRM is widely used in India and is known for customisation. The terminology differs slightly, but the workflow is the same.
+obj: Map Zoho modules to the standard workflow; Convert leads; Create deals and reports
+expl: **Modules:** Leads, Contacts, Accounts, Deals (Potentials), Tasks, Calls, Meetings.
+**Workflow:** Leads > Import → qualify (status) → Convert lead (creates Contact, Account, Deal) → Deals stages → Activities → Reports and Dashboards.
+**Lead conversion:** a distinguishing Zoho step.
+**Customisation:** fields, layouts, blueprints (process enforcement) and workflows depend on plan.
+**Free edition:** availability and limits change; check Zoho's current plans.
+why: Zoho knowledge is commonly asked for in Indian SME roles.
+ex: Many Indian small businesses use Zoho CRM.
+demo: Convert a qualified lead to a contact, account and deal in one step, then add a task.
+pro: "I convert leads once qualified."|"I use Zoho reports for pipeline reviews."
+mist: Converting too early; Skipping required fields; Not using blueprints properly; Ignoring plan limits
+best: Convert on qualification; Keep fields standard; Use views
+B: What does Zoho call a deal? => Deal (Potential in older terms).
+B: What does lead conversion create? => Contact, account and deal.
+B: Where do you log calls? => Activities.
+B: What is a blueprint? => A process enforcement feature.
+B: Is the free edition permanent? => Check current plans.
+I: When do you convert a lead? => After qualification.
+I: How do you import data? => Import wizard with mapping.
+I: How do you report on deals? => Reports module.
+I: How do you assign leads? => Assignment rules.
+I: How do you avoid duplicates? => Duplicate check on import.
+A: Plan a Zoho setup for a coaching business. => List modules (leads, contacts, accounts, deals), custom fields for course and city, deal stages and a few reports for a coaching business.
+A: What risks come from over-customising? => Too many custom fields and rules make the system complex, harder to train and slower to maintain.
+A: Compare Zoho and Salesforce for a small team. => Zoho is often lower cost and simpler for a small team, while Salesforce offers more customisation but needs more administration.
+A: Document a conversion process. => Write the steps: confirm qualification, check duplicates, convert, review the new contact, account and deal, and create a task.
+A: How do you train a team? => Use short written guides, a quick demo, practice with fictional records and a weekly check of data quality.
+iv: Have you used Zoho CRM?|How does lead conversion work?
+asg: Map each step of the standard workflow to Zoho modules and write a one-page cheat sheet.
+sol: Cheat sheet maps import, qualification, conversion, deals, tasks, reports.
+====
+id: 7.11
+title: Salesforce Fundamentals
+level: 07-CRM-TOOLS
+intro: Salesforce is a highly customisable CRM used by many large organisations. Free learning is available through Trailhead and a Developer Org.
+obj: Learn Salesforce terms; Navigate Leads, Accounts, Contacts and Opportunities; Understand reports and dashboards
+expl: **Objects:** Lead, Account, Contact, Opportunity, Task, Event, Campaign. **Opportunity stages** track deals.
+**Concepts:** fields, page layouts, record types, list views, reports, dashboards, profiles and permission sets.
+**Convert a lead:** creates Account, Contact and Opportunity.
+**Learning path:** Trailhead modules on Sales Cloud basics (free); Developer Org for practice.
+**Compared with others:** more customisable and heavier to administer.
+**Note:** features and screens change often; follow Trailhead instructions.
+why: Many enterprises use Salesforce; basic knowledge is a plus.
+ex: Large Indian IT and financial firms use Salesforce.
+demo: Create a lead, convert to an opportunity, add tasks and build an opportunities-by-stage report.
+pro: "I have completed Salesforce Trailhead basics."|"I understand objects and reports."
+mist: Over-customising early; Ignoring permissions; Not using list views; Skipping Trailhead
+best: Follow Trailhead; Learn the data model; Practise reports
+B: What is an Opportunity? => Salesforce's deal record.
+B: What does lead conversion create? => Account, contact and opportunity.
+B: What is Trailhead? => Salesforce's free learning platform.
+B: What is a list view? => A filtered list of records.
+B: What is a Developer Org? => A free practice environment.
+I: What is a page layout? => The arrangement of fields on a record.
+I: What is a profile? => Access settings for users.
+I: How do you build a report? => Choose a report type, filters, grouping.
+I: What is a record type? => Different layouts or processes per record category.
+I: Why is Salesforce heavy to administer? => Many configuration options.
+A: Map HubSpot terms to Salesforce terms. => Deal to Opportunity and so on.
+A: Plan Trailhead learning for two weeks. => Plan Sales Cloud basics modules over two weeks with a few hours each and hands-on practice in the Developer Org.
+A: Describe a basic opportunity stage design. => Use stages from prospecting, qualification, proposal and negotiation to closed won or closed lost, with exit criteria.
+A: What risks come from permissions? => Wrong permissions can expose confidential data or block people from needed records, so access should match roles.
+A: When is Salesforce overkill? => It can be overkill for very small teams that need only simple pipeline tracking and little customisation.
+iv: Do you know Salesforce?|What is the difference between a lead and an opportunity?
+asg: Complete a Trailhead Sales Cloud basics module and write a half-page summary mapping its terms to the workflow.
+sol: Summary correctly maps Salesforce objects to lead, contact, account and deal.
+====
+id: 7.12
+title: CRM Implementation Practice with 50 Leads
+level: 07-CRM-TOOLS
+intro: This topic ties everything together: configure a free CRM, load 50 fictional leads, run the workflow and report.
+obj: Configure a pipeline; Import and verify data; Run qualification, deals, follow-ups and reports
+expl: **Steps**
+1. Configure stages and required fields.
+2. Import crm_leads_50.csv and verify the count of 50.
+3. Qualify ten leads with BANT notes.
+4. Create deals for qualified and later-stage leads and move eight through stages.
+5. Create follow-up tasks for open deals.
+6. Build four reports: leads by source, deals by stage, overdue tasks, won versus lost.
+7. Run a hygiene audit.
+8. Write a one-page summary.
+**Key:** datasets/ANSWER_KEY.md lists counts by status, total expected value and open pipeline value.
+**Grading:** import accuracy 15, pipeline design 15, qualification notes 15, deals and stages 15, follow-ups 15, reports 15, hygiene and summary 10.
+why: Practical proof is stronger than theory in interviews.
+ex: New CRM rollouts follow the same sequence.
+demo: Compare your imported status counts with the key and fix mapping if different.
+pro: "I implemented a pipeline with 50 leads and built four reports."|"I verified the import against a known total."
+mist: Skipping verification; Overbuilding; No documentation; Ignoring hygiene
+best: Verify; Document; Keep it simple
+B: How many leads do you import? => 50.
+B: What do you verify after import? => The record count and totals.
+B: How many reports are required? => Four.
+B: What is the last step? => A one-page summary.
+B: Where is the key? => datasets/ANSWER_KEY.md.
+I: What does a hygiene audit check? => Duplicates, blanks, formats.
+I: Why qualify before creating deals? => Keeps the pipeline honest.
+I: What goes in the summary? => Insights, issues and actions.
+I: How do you prove your work? => Screenshots and exports.
+I: What should you document? => Setup choices.
+A: Your imported status counts differ from the key. Diagnose. => Mapping or picklist values.
+A: Plan the project in two days. => Day one setup and import; day two workflow and reports.
+A: What would you improve in the CRM design? => Required fields and automation.
+A: How would you present this to a manager? => Show screenshots and findings.
+A: How do you ensure privacy with practice data? => Use only fictional data, avoid real personal details and delete the practice records after finishing.
+iv: Tell me about a CRM project you completed.|What would you do differently next time?
+asg: Complete the eight steps and submit screenshots plus a summary.
+sol: Submission includes verified counts, deals with stages, tasks, four reports and a summary.

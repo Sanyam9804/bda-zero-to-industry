@@ -1,0 +1,288 @@
+id: 1.18
+title: Sales Funnel
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: The sales funnel shows the stages a buyer goes through and how many people remain at each stage. It is shaped like a funnel because numbers shrink at every step.
+obj: Name and define funnel stages; Compute stage-to-stage conversion; Find the weakest stage and plan a fix
+expl: **Stages (example):** Awareness → Interest → Consideration → Decision → Purchase. In a BDA's practical funnel: Leads → Contacted → Qualified → Demo → Proposal → Won.
+**Example:** 500 leads, 200 contacted, 80 qualified, 30 demos, 10 proposals, 6 won.
+- Contacted: 200/500 = 40 percent
+- Qualified: 80/200 = 40 percent
+- Demo: 30/80 = 37.5 percent
+- Proposal: 10/30 = 33.3 percent
+- Won: 6/10 = 60 percent
+- Overall: 6/500 = 1.2 percent
+**Finding the leak:** compare rates with history or benchmarks from your own team. The lowest rate relative to expectation is the first to investigate.
+**Funnel vs pipeline:** the funnel is the customer's journey; the pipeline is the list of deals you manage.
+why: It shows where effort pays and where leads are lost.
+ex: Online insurance platforms track visitors, quote views, calls and policies sold.
+demo: If proposals to wins is strong but qualified to demo is weak, work on booking demos with better discovery and follow-up.
+pro: "My weakest stage is demo to proposal at 33 percent."|"I review funnel conversion weekly."
+mist: Counting activity not conversion; Changing stage definitions; Ignoring top-of-funnel quality
+best: Define stages; Review weekly; Fix one stage at a time
+B: What is a sales funnel? => A model of buyer journey stages with shrinking numbers.
+B: Name the first stage. => Awareness (or lead).
+B: Name the last stage. => Purchase (won).
+B: Why do numbers shrink? => Not everyone fits or decides to buy.
+B: Funnel vs pipeline? => Journey vs deals by stage.
+I: Conversion from 30 demos to 6 wins. => 20 percent.
+I: Overall conversion from 1,000 leads to 30 customers. => 3 percent.
+I: How do you find the weakest stage? => Compare stage rates to expected.
+I: What improves the top of the funnel? => Better targeting.
+I: What improves the bottom? => Better proposals and closing.
+A: Leads needed for 12 customers at 3 percent. => Leads needed = customers ÷ conversion rate, so 12 ÷ 0.03 = 400 leads.
+A: Qualified to demo is 25 percent; target 30 percent. What actions? => Improve discovery, remove friction, follow up.
+A: Compare two lead sources through funnels. => Stage rates by source.
+A: How do you define clear stage exit rules? => Customer actions or confirmed facts.
+A: What is the risk of vanity stages? => They can make stages look busy without real progress, which misleads forecasts and hides where deals actually stall.
+iv: Explain the sales funnel.|How do you use funnel data?
+asg: Draw a funnel with your own numbers, compute each rate and name the weakest stage with a plan.
+sol: Rates are correct and the improvement action matches the weak stage.
+====
+id: 1.19
+title: Sales Pipeline
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: The sales pipeline is your list of live deals organised by stage. It is the working tool of a salesperson and the basis of forecasts.
+obj: Define stages and exit rules; Compute weighted pipeline and coverage; Keep the pipeline clean
+expl: **Typical stages:** New, Contacted, Qualified, Demo Done, Proposal Sent, Negotiation, Won, Lost.
+**Exit rules:** e.g., Qualified = need and authority confirmed; Proposal Sent = proposal delivered with price.
+**Probabilities (example):** Qualified 25 percent, Demo 40, Proposal 55, Negotiation 75.
+**Weighted pipeline** = Σ deal value × stage probability.
+**Coverage** = open pipeline value ÷ target. Many teams like 3x, but it depends on win rates.
+**Hygiene:** every deal has an owner, value, expected close date and next step; close stale deals with a reason.
+why: A clean pipeline gives honest forecasts and shows where to act.
+ex: CRM boards show deals as cards moving across stage columns.
+demo: Deals: ₹1,00,000 at 40 percent = 40,000; ₹50,000 at 55 percent = 27,500; total 67,500.
+pro: "Every open deal has a dated next step."|"I review my pipeline every Monday."
+mist: Stale deals; Optimistic stages; No next steps; Changing probabilities randomly
+best: Weekly review; Clear exit rules; Record lost reasons
+B: What is a pipeline? => Deals organised by stage.
+B: Name two stages. => Qualified and Proposal Sent.
+B: What is weighted value? => Value × probability.
+B: What must each deal have? => A next step.
+B: What are Won and Lost? => Closing outcomes.
+I: Weighted: ₹2,00,000 at 25 percent and ₹80,000 at 75 percent. => 50,000 + 60,000 = ₹1,10,000.
+I: Coverage: ₹10,00,000 pipeline, ₹5,00,000 target. => 2x.
+I: What is a stale deal? => One with no activity for a set period.
+I: Why have exit rules? => To keep stages consistent.
+I: Where do you maintain the pipeline? => In the CRM.
+A: Clean a pipeline of 40 deals. => Close dead deals, update stages, set next steps.
+A: A deal is stuck in negotiation. What do you do? => Identify the blocker and set a decision date.
+A: If coverage is 1.5x and win rate is 25 percent, what happens? => You are likely to miss target; add pipeline.
+A: How do you set realistic probabilities? => Use historical win rates by stage.
+A: Why do managers distrust optimistic pipelines? => Optimistic stages and probabilities inflate forecasts, which leads to wrong hiring, spending and target decisions.
+iv: How do you manage your pipeline?|What is pipeline coverage?
+asg: Create a pipeline of 10 deals and compute the weighted forecast.
+sol: Correct multiplications and totals, with next steps listed.
+====
+id: 1.20
+title: Conversion Rates
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: A conversion rate is the percentage of people or deals that move from one step to the next. It tells you what is working.
+obj: Calculate conversion rates; Interpret them with enough data; Use them for planning
+expl: **Formula:** (outcomes ÷ starting count) × 100.
+**Examples:** connect rate = connected ÷ calls; lead-to-customer = won ÷ leads; meeting-to-deal = deals ÷ meetings.
+**Chain of rates:** 1,200 calls × 30 percent connect = 360; × 20 percent qualified = 72; × 50 percent meetings = 36; × 25 percent deals = 9. Overall 0.75 percent of calls.
+**Interpretation cautions:** small samples fluctuate; compare same periods; compare similar lead quality; look at trends.
+**Using rates for planning:** target deals ÷ rate gives needed meetings, and so on.
+why: Rates identify weak steps and set realistic activity targets.
+ex: A SaaS team tracks demo-to-trial and trial-to-paid separately.
+demo: 36 meetings, 9 deals = 25 percent. To get 12 deals, you need 48 meetings.
+pro: "My meeting-to-deal rate is 25 percent."|"I compare rates by source."
+mist: Tiny samples; Mixing periods; Wrong denominators
+best: Define each rate; Use consistent periods; Segment by source
+B: What is the formula? => Outcome ÷ start × 100.
+B: 5 of 50 equals? => 10 percent.
+B: Name a conversion rate. => Lead-to-customer.
+B: Why use percentages? => To compare fairly.
+B: Where do you compute them? => Excel or CRM.
+I: 12 won from 240 leads. => 5 percent.
+I: Meetings needed for 10 deals at 25 percent. => 40.
+I: Why can small samples mislead? => A few results can swing the rate.
+I: How to compare two BDAs fairly? => Same period and similar lead quality.
+I: What is the Excel formula? => =won/leads formatted as percent.
+A: Compute the overall rate: 30 percent connect, 20 percent qualified, 50 percent meeting, 25 percent deal. => 0.75 percent of calls.
+A: A rate dropped suddenly. What do you check? => Lead source, timing, process changes.
+A: Set a target from rates. => Work backwards from the target using your conversion rates to find the leads, meetings and calls needed.
+A: How to avoid gaming? => Define each metric and stage in writing, count from the same source and review samples, so that people cannot change the numbers by changing the definitions.
+A: Explain correlation vs causation in rates. => Changes may not be caused by one action.
+iv: How do you calculate conversion?|Which conversion rate matters most?
+asg: Compute stage rates from a sample dataset and rank the weakest.
+sol: Correct rates and ranking with one improvement idea.
+====
+id: 1.21
+title: Sales Targets
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: A sales target is the number you are expected to achieve in a period. Smart BDAs convert targets into daily activity.
+obj: Work backwards from a target; Set weekly and daily goals; Track progress honestly
+expl: **Backward plan:** revenue target ÷ average deal = deals; deals ÷ meeting-to-deal = meetings; meetings ÷ qualified-to-meeting = qualified leads; and so on to calls.
+**Example:** ₹4,50,000 ÷ ₹25,000 = 18 deals; at 30 percent proposal-to-won = 60 proposals; at 60 percent demo-to-proposal = 100 demos; at 50 percent qualified-to-demo = 200 qualified leads; over 22 days ≈ 9 a day.
+**Tracking:** weekly checkpoint, update forecast, ask for help early.
+**Types:** revenue, deals, meetings, activity.
+**Stretch vs realistic:** know which is which.
+why: Targets drive daily priorities and compensation structures that vary by company.
+ex: Monthly and quarterly targets are standard in sales teams.
+demo: Target ₹6,00,000, deal ₹20,000: 30 deals; 20 working days: 1.5 deals a day.
+pro: "I split my target weekly and daily."|"I review progress every Friday."
+mist: No plan; Late checks; Hiding a shortfall
+best: Backward planning; Weekly review; Ask for coaching
+B: What is a target? => A goal number for a period.
+B: Name a type of target. => Revenue.
+B: Why break down? => To make it manageable.
+B: How often to check? => Weekly.
+B: Who sets targets? => Usually the manager or company.
+I: ₹6,00,000 ÷ ₹20,000. => 30 deals.
+I: Deals per day over 20 days for 30 deals. => 1.5.
+I: Leading vs lagging targets. => Activity vs outcomes.
+I: What if you are behind midmonth? => Increase activity and ask for coaching.
+I: Why use ratios? => To size the work.
+A: ₹7,50,000 target, deal ₹25,000, 20 percent meeting-to-deal. => 30 deals; 150 meetings.
+A: Design a ramp-up target for a new joiner. => Give a lower target in the first month and raise it step by step as skills and pipeline build, linked to activity goals such as calls reviewed and meetings booked.
+A: Fairness of targets. => Territory and lead quality matter.
+A: Forecast accuracy. => Compare the weighted pipeline forecast with actual results each month and adjust stage probabilities using what really happened.
+A: Manage target stress. => Focus on controllable activity.
+iv: How do you achieve targets?|What do you do if you are behind?
+asg: Build a backward plan for a target with all numbers.
+sol: Consistent arithmetic through the funnel and a daily activity number.
+====
+id: 1.22
+title: KPIs
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: A KPI (key performance indicator) is a measurable value that shows how well you are doing against an objective.
+obj: List BDA KPIs; Separate leading from lagging; Build a simple KPI dashboard
+expl: **Leading KPIs:** calls made, connect rate, qualified leads, meetings booked, follow-ups completed.
+**Lagging KPIs:** conversions, revenue, target achievement.
+**Quality KPIs:** call review scores, CRM completeness, customer satisfaction.
+**Good KPIs are SMART:** specific, measurable, achievable, relevant, time-bound.
+**Dashboard:** target, actual, trend, status.
+**Caution:** targets vary by company; do not assume numbers.
+why: KPIs show expectations and help you steer.
+ex: Contact centres use daily dashboards.
+demo: Day: 55 calls, 18 connected (32.7 percent), 4 qualified, 2 meetings.
+pro: "I watch both activity and outcomes."|"I update my KPIs daily."
+mist: Vanity metrics; Too many KPIs; No review
+best: Pick few; Review often; Act on them
+B: What does KPI stand for? => Key performance indicator.
+B: Give one KPI. => Meetings booked.
+B: Leading example. => Calls made.
+B: Lagging example. => Revenue.
+B: Where tracked? => CRM and Excel.
+I: Compute connect rate: 18 of 55. => 32.7 percent.
+I: Why both types of KPI? => Activity predicts, results confirm.
+I: What is a vanity metric? => A number that looks good but does not drive outcomes.
+I: What does SMART mean? => Specific, measurable, achievable, relevant, time-bound.
+I: How often to review KPIs? => Weekly.
+A: Design five KPIs for a BDA. => Connect rate, qualified leads, meetings, conversion, CRM compliance.
+A: What conflicts can KPIs create? => Calls-only KPIs can push quantity over quality, so balance them with outcome and quality measures to avoid rushed or low-value calls.
+A: Build a dashboard layout. => Show KPI tiles on top with target, actual and status, a trend chart in the middle and a table by person or source at the bottom.
+A: Fair comparison of KPIs. => Compare people with similar territories, lead quality and tenure, and use the same definitions and period for everyone.
+A: Improve a low KPI. => Break the KPI into its parts, find which step is weak, check the data for errors and then test one change at a time.
+iv: Which KPIs matter?|How are you measured?
+asg: Create a one-page KPI sheet with definitions, formulas and example numbers.
+sol: Clear formulas and a mix of leading and lagging KPIs.
+====
+id: 1.23
+title: Revenue and Profit
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Revenue is what the company earns; profit is what it keeps after costs. Discounts reduce profit faster than most people expect.
+obj: Differentiate revenue, cost and profit; Compute gross margin; See how discounts affect margin
+expl: **Profit** = revenue − costs. **Gross margin %** = (revenue − direct costs) ÷ revenue × 100.
+**Example:** price ₹1,000, direct cost ₹600: gross profit ₹400, margin 40 percent. With a 20 percent discount: price ₹800, gross profit ₹200, margin 25 percent. The company earns half the gross profit.
+**To offset a discount** you must sell more units: 400/200 = 2x as many units.
+**Fixed vs variable costs:** fixed costs stay constant (rent); variable change with volume (commission).
+**Why BDAs care:** unapproved discounts cut margin; know your approved range.
+why: Selling at any price is not good sales.
+ex: Retail chains monitor margins by product.
+demo: A ₹24,000 course with ₹9,600 direct cost has 60 percent margin; a 15 percent discount gives ₹20,400 price and ₹10,800 gross profit (52.9 percent).
+pro: "Let me check the approved discount."|"I can offer extra value instead of a lower price."
+mist: Chasing revenue only; Giving unapproved discounts; Ignoring costs
+best: Know the margin; Trade, do not give; Report honestly
+B: What is profit? => Revenue minus costs.
+B: What is gross margin? => Revenue minus direct cost as a percentage of revenue.
+B: Which is larger, revenue or profit? => Revenue.
+B: What is a fixed cost? => A cost that does not change with sales volume.
+B: Why care about margins? => To keep the business healthy.
+I: Profit on ₹5,00,000 revenue with ₹3,50,000 costs. => ₹1,50,000.
+I: Margin for price ₹2,000, cost ₹1,200. => 40 percent.
+I: Effect of 20 percent discount on ₹1,000 with cost ₹600. => Margin falls to 25 percent.
+I: What is variable cost? => A cost that changes with volume.
+I: Why trade instead of give? => To protect margin.
+A: Price ₹2,000, cost ₹1,200, discount 15 percent. Margin? => Price ₹1,700; profit ₹500; 29.4 percent.
+A: Units needed to offset the discount. => Original profit ₹800 per unit; new ₹500, so about 1.6 times as many units.
+A: Bundle to protect margin. => Bundle low-cost extras such as training or reports with a plan instead of cutting the price, so perceived value rises while margin stays healthy.
+A: Profitability reporting by deal. => Include discount and cost.
+A: Ethics. => Be transparent about fees and discounts, never hide charges and keep every price within the approved policy.
+iv: What is the difference between revenue and profit?|Would you give a discount?
+asg: Compute margin for three discount levels on a product and explain the impact.
+sol: Calculations show margin falling sharply with discount and a recommendation to trade.
+====
+id: 1.24
+title: Customer Lifetime Value
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: Customer lifetime value (CLV) estimates how much profit a customer brings over the whole relationship. It guides how much you can spend to win and keep customers.
+obj: Compute simple CLV; Link CLV to retention and CAC; Know the limits of the estimate
+expl: **Simple CLV** = average revenue per period × gross margin × expected number of periods.
+**Using churn:** expected lifetime in months ≈ 1 ÷ monthly churn rate. If churn is 5 percent a month, lifetime ≈ 20 months.
+**Example:** ₹1,500 a month × 70 percent × 18 months = ₹18,900.
+**CLV:CAC ratio:** many firms look for around 3 or higher; treat as a rule of thumb.
+**Raising CLV:** retention, upsell, onboarding quality.
+**Limits:** new products lack data; averages hide variety; assumptions matter.
+why: High CLV allows investing in acquisition; low CLV means growth is fragile.
+ex: Subscription services estimate CLV by plan and acquisition channel.
+demo: Plan A ₹2,000 × 0.6 × 12 = ₹14,400; Plan B ₹3,500 × 0.6 × 6 = ₹12,600. Plan A is more valuable despite a lower price because customers stay longer.
+pro: "High retention raises CLV."|"CLV must be well above CAC."
+mist: Ignoring churn; Using revenue not margin; Overestimating lifetime
+best: Use real retention data; Use margin; Update regularly
+B: What is CLV? => Total profit a customer brings over time.
+B: Name one ingredient. => Average revenue.
+B: What helps raise CLV? => Retention.
+B: What is it compared with? => CAC.
+B: Is CLV exact? => No, it is an estimate.
+I: ₹2,000 × 0.6 × 12. => ₹14,400.
+I: Lifetime if monthly churn is 4 percent. => 25 months.
+I: Why use margin not revenue? => Margin is what the company keeps.
+I: CLV:CAC if CLV is ₹14,400 and CAC ₹5,000. => 2.88.
+I: Why can CLV mislead for new products? => Little retention data.
+A: Compare two plans using CLV. => Compute each and account for churn.
+A: How does a discount change CLV? => Lower price lowers margin and CLV.
+A: Decide whether to spend more on acquisition. => If CLV:CAC is healthy.
+A: Segment CLV by channel. => Calculate CLV for customers from each channel using their own retention, then compare to see which channels bring customers who stay and pay more.
+A: Describe limits. => CLV rests on assumptions and averages about retention and margin, so it can mislead for new products or very different customer groups.
+iv: What is CLV?|Why does it matter to sales?
+asg: Compute CLV for three plans with stated assumptions and rank them.
+sol: Correct formula use and a ranking with caveats.
+====
+id: 1.25
+title: Customer Acquisition Cost
+level: 01-BUSINESS-DEVELOPMENT-FUNDAMENTALS
+intro: CAC is the average cost of winning one new customer. It lets a company judge whether growth is affordable.
+obj: Compute CAC and payback period; Compare channels; Understand why fit and speed lower CAC
+expl: **CAC** = total sales and marketing cost in a period ÷ new customers in that period. Include salaries, tools, ads and commissions.
+**Payback (months)** = CAC ÷ monthly gross profit per customer.
+**Example:** ₹3,00,000 ÷ 30 = ₹10,000. Monthly gross profit per customer = ₹2,500 × 70 percent = ₹1,750. Payback = 10,000 ÷ 1,750 ≈ 5.7 months.
+**Reduce CAC:** referrals, better qualification, faster response, shorter cycle, fewer wasted demos.
+**By channel:** compute separately; blended CAC hides differences.
+**Pair with CLV and churn.**
+why: Cheap customers who leave fast are not good; expensive customers who stay long may be fine.
+ex: Apps with heavy advertising watch CAC against CLV.
+demo: Channel A: ₹2,00,000 for 25 customers = ₹8,000; Channel B: ₹1,50,000 for 15 = ₹10,000. Prefer A unless B brings better-quality customers.
+pro: "I qualify well to keep CAC down."|"Referrals lower CAC."
+mist: Counting only ad spend; Ignoring salaries; No segmentation
+best: Include all costs; Compare channels; Aim for short payback
+B: What is the CAC formula? => Spend ÷ new customers.
+B: CAC for ₹90,000 and 30 customers. => ₹3,000.
+B: Is lower CAC usually better? => Generally yes, if quality is similar.
+B: Should salaries be included? => Yes, sales and marketing salaries.
+B: What is it compared with? => CLV.
+I: Payback if CAC ₹10,000 and monthly profit ₹2,000. => 5 months.
+I: Why compute CAC by channel? => To invest wisely.
+I: What lowers CAC? => Referrals and better qualification.
+I: What is the time period rule? => Use the same period for spend and customers.
+I: Why does fit matter? => Fit customers convert faster and stay longer.
+A: Compare channels with different CAC and churn. => Compute CLV:CAC for each channel using its churn; the channel with a healthier ratio and shorter payback deserves more budget even if its CAC is higher.
+A: A discount campaign lowers CAC but customers churn. Evaluate. => Check retention and CLV of discounted customers; if they leave early, the lower CAC hides a poorer return.
+A: Improve payback. => Raise price, cut costs, shorten cycle.
+A: Limits of CAC. => CAC depends on how you attribute costs and customers to channels, so allocations are estimates and different methods give different results.
+A: How can BDAs reduce CAC? => Qualify, respond fast, ask referrals.
+iv: What is CAC?|How would you reduce it?
+asg: Compute CAC and payback for two campaigns and recommend where to invest.
+sol: Correct numbers and a rationale that includes quality and retention.

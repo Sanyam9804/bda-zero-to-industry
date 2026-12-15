@@ -1,0 +1,455 @@
+id: 8.01
+title: Identifying Target Audiences
+level: 08-LEAD-GENERATION
+intro: A target audience is the group of people or companies most likely to need and buy your product. Defining it clearly is the starting point of lead generation.
+obj: Describe an audience in measurable terms; Prioritise audiences; Link audiences to channels
+expl: **Describe by:** industry, size, location, role, need and behaviour. **Prioritise by:** need, ability to pay, reach and size. **Link to channels:** where do they spend time (LinkedIn, trade events, WhatsApp groups, directories)? **Test:** try 50 contacts per audience before scaling.
+why: Clear audiences make outreach relevant.
+ex: A payroll tool targets 20-200-employee manufacturers and services firms.
+demo: Compare audiences: HR managers at manufacturers, owners of small retail stores, CFOs of large firms. Score each on need, budget, reach and size.
+pro: "Our audience is growing manufacturers."|"I test small samples before scaling."
+mist: Too broad; Ignoring budget; Skipping tests; Choosing audiences by guesswork
+best: Use data; Start narrow; Test; Review
+B: What is a target audience? => The group most likely to buy.
+B: Name two ways to describe an audience. => Industry and size.
+B: Why test with 50 contacts? => To learn before scaling.
+B: What links audience to channel? => Where they spend time.
+B: Why start narrow? => Focus and learning.
+I: Score an audience on four criteria. => Need, budget, reach, size.
+I: Why consider budget? => Ability to pay.
+I: What is a channel? => A way to reach people.
+I: How do you choose between two audiences? => Compare scores and test results.
+I: When to expand? => After success.
+A: Define the audience for a yoga app. => Metro professionals and studios.
+A: An audience shows low response. What do you do? => Check message, channel and fit.
+A: Describe an anti-audience. => Describe groups you should avoid, such as companies below a minimum size or without the problem, with reasons so the team saves time.
+A: Use customer data to refine. => Analyse your won deals for common traits and use them to sharpen who you target and what you say.
+A: Build a one-page audience brief. => Write a page covering attributes, triggers, channels, key messages and success measures for the audience.
+iv: Who is your target audience?|How do you choose whom to prospect?
+asg: Define two audiences for a product, score them and pick one with justification.
+sol: Scores are consistent and the pick is justified with data.
+====
+id: 8.02
+title: Customer Segmentation
+level: 08-LEAD-GENERATION
+intro: Segmentation divides a market into groups with similar needs so you can tailor your approach.
+obj: Segment by firmographics, need and behaviour; Create segment profiles; Tailor messages
+expl: **Types:** demographic or firmographic (industry, size, city), behavioural (current tools, purchase patterns), need-based (problem), value-based (high vs low spend).
+**Process:** list attributes, group customers, test groups, name segments, craft a message each.
+**Example (school software):** Segment A: large private schools, Segment B: small coaching centres, Segment C: online tutors.
+**Use in CRM:** segment as a field or list.
+why: One message for all gets little response.
+ex: Telecom firms segment by usage and spend.
+demo: Create three segments from the lead data by industry and value tier and write one opening line each.
+pro: "I segment by industry and size."|"Each segment gets a tailored message."
+mist: Too many segments; Segments without data; Same message for all; No testing
+best: Few segments; Evidence; Tailored messages; Review
+B: What is segmentation? => Dividing customers into similar groups.
+B: Name a type. => Firmographic.
+B: Why tailor messages? => Relevance.
+B: How many segments to start? => Two or three.
+B: Where do you store segment in CRM? => A field or list.
+I: Create segments from lead data by value tier. => A, B, C by expected value.
+I: What is behavioural segmentation? => By actions or usage.
+I: How do you test segments? => Compare response rates.
+I: What is value-based segmentation? => By revenue potential.
+I: Why name segments? => Shared language.
+A: Build segments for an EdTech course. => By goal and background.
+A: A segment is too small. What do you do? => Merge it with a similar segment or deprioritise it if the numbers are too small to justify tailored work.
+A: Compare segment conversion rates. => Calculate wins divided by leads for each segment over the same period and compare with sample sizes.
+A: Create tailored openers for two segments. => Write one opener per segment that names that segment's specific pain and asks a relevant question.
+A: Review segments quarterly. => Review the segments every quarter against conversion, deal value and retention, and update definitions.
+iv: How do you segment customers?|Why does segmentation help?
+asg: Segment the 200-lead dataset by industry and value tier and write a message for the top two segments.
+sol: Segments are defined with counts and messages match their needs.
+====
+id: 8.03
+title: Market Research for Lead Generation
+level: 08-LEAD-GENERATION
+intro: Market research tells you how large the opportunity is, who the players are and what triggers buying.
+obj: Estimate market size simply; Collect trends and triggers; Summarise in a one-page brief
+expl: **Market size (simple):** number of target firms × average annual spend. Example: 5,000 firms × ₹36,000 a year = ₹18 crore potential (illustrative).
+**Sources:** industry associations, public company data, reports, news, job postings.
+**Triggers:** new regulations, expansion, funding, leadership changes.
+**One-page brief:** audience, size, trends, triggers, competitors, channels.
+**Verify:** cross-check numbers.
+why: Research guides where to focus.
+ex: Analysts and BD teams prepare market briefs.
+demo: Estimate the number of coaching centres in a city using directories and association lists.
+pro: "I estimate market size with simple assumptions."|"I track triggers."
+mist: Using outdated data; Overestimating; No source notes; Ignoring local differences
+best: Note sources; Be conservative; Update; Share
+B: What is market size? => The total potential customers and spend.
+B: Name a source. => Industry association.
+B: What is a trigger? => An event that creates a need.
+B: Why verify numbers? => Accuracy.
+B: What is a one-page brief? => A concise summary.
+I: Compute 5,000 firms × ₹36,000. => ₹18 crore.
+I: Why be conservative? => Avoid over-optimism.
+I: What is a regulatory trigger? => A new rule creating need.
+I: How do you find job-posting triggers? => Search roles.
+I: How do you cite sources? => Note them.
+A: Create a market brief for a payroll product in one city. => Summarise the audience, estimated market size with assumptions, triggers, competitors and channels on one page with sources.
+A: How do you test your estimate? => Compare your estimate with another source and with early results, and adjust assumptions that look wrong.
+A: Explain TAM, SAM and SOM in simple terms. => Total, serviceable and obtainable markets.
+A: Present a brief in five minutes. => Give the headline size, three insights, key risks and the recommended focus in about five minutes.
+A: Update after new data. => Revise the numbers and assumptions when new data arrives and date the update.
+iv: How do you research a market?|How do you estimate market size?
+asg: Prepare a one-page market brief with sources for a product of your choice.
+sol: Brief includes audience, size estimate with assumptions, triggers and sources.
+====
+id: 8.04
+title: Competitor Research
+level: 08-LEAD-GENERATION
+intro: Competitor research helps you position honestly and answer "why you?". Use only public information and never spread rumours.
+obj: Build a competitor profile; Compare fairly; Use insights in outreach
+expl: **Profile fields:** name, target customers, products, public pricing, strengths, weaknesses reported by customers, positioning, recent news, sources and dates.
+**Sources:** website, reviews, social media, case studies, public filings.
+**Use:** battlecards, objection responses, differentiators.
+**Ethics:** no confidential information; no false claims.
+**Update:** quarterly.
+why: Customers compare; you must know the alternatives.
+ex: SaaS teams maintain battlecards.
+demo: Compare two fictional competitors across price, support, features and reviews; note one honest differentiator.
+pro: "I compare based on public information."|"I focus on customer outcomes."
+mist: Rumours; Outdated data; Attacking competitors; Missing sources
+best: Cite sources; Be fair; Update; Share
+B: What is competitor research? => Studying other providers.
+B: Name a source. => Website.
+B: What is a battlecard? => A summary comparing a competitor.
+B: Should you use confidential information? => No.
+B: How often to update? => Quarterly.
+I: What goes in a profile? => Products, pricing, strengths.
+I: Why cite dates? => Information changes.
+I: How do you use reviews ethically? => Quote fairly and generally.
+I: What is a differentiator? => A real difference valued by customers.
+I: Why avoid attacking? => Credibility.
+A: Build a battlecard for a competitor. => Fill in the competitor's products, pricing source, strengths, weaknesses and best questions, noting dates and sources.
+A: A competitor changed pricing. What do you do? => Update and inform the team.
+A: How to answer "why you"? => Answer with the customer's needs and outcomes, naming real differences without attacking others.
+A: Evaluate a comparison sheet for fairness. => Check that each claim has a source and date, strengths of competitors are acknowledged and nothing confidential is used.
+A: Learn from competitor weaknesses ethically. => Improve your own approach.
+iv: How do you research competitors?|How do you position against them?
+asg: Create a competitor profile and a one-page battlecard for a fictional product.
+sol: Profile has sources and the battlecard is fair with one differentiator.
+====
+id: 8.05
+title: LinkedIn Prospecting
+level: 08-LEAD-GENERATION
+intro: LinkedIn is a major B2B prospecting tool. Use it respectfully and within platform rules.
+obj: Optimise your profile; Search for prospects; Write connection and follow-up messages
+expl: **Profile:** clear photo, headline stating what you help with, short about section, relevant experience.
+**Search:** filter by title, industry, location, company size; save searches.
+**Connect:** personalised note (under 300 characters), no pitch in the first message.
+**Follow-up:** thank, ask a question, share something useful.
+**Content:** comment thoughtfully, post occasionally.
+**Rules:** follow LinkedIn's terms; no scraping or automation tools that violate rules; respect connection limits.
+why: Many decision-makers are reachable and researchable on LinkedIn.
+ex: B2B SDRs combine LinkedIn with email and calls.
+demo: Connection note: "Hi Mr Rao, I work with coaching centres on fee collection. I would love to connect and learn how you handle it."
+pro: "I personalise every connection request."|"I share useful content, not just pitches."
+mist: Pitching immediately; Mass automated requests; Fake profiles; Ignoring replies
+best: Personalise; Be useful; Follow rules; Log in CRM
+B: What should a LinkedIn headline say? => What you help with.
+B: How long should a connection note be? => Short, under 300 characters.
+B: Should you pitch in the first message? => No.
+B: Is scraping allowed? => No, it breaks platform rules.
+B: Where should you log contacts? => CRM.
+I: Write a connection note. => As in the demo.
+I: What filters help search? => Title, industry, location, size.
+I: How do you follow up after acceptance? => Thank and ask a question.
+I: Why avoid automation tools? => Rules and quality.
+I: What content can you share? => Helpful tips.
+A: Plan a weekly LinkedIn routine. => Plan daily searches, ten personalised notes, a few thoughtful comments and a weekly review of acceptance and replies.
+A: Handle no response after connection. => Wait and use another channel.
+A: Write a value message after connection. => Short resource and question.
+A: How do you respect privacy on LinkedIn? => Use public business info.
+A: Measure LinkedIn results. => Track acceptance rate, reply rate and meetings from LinkedIn and compare messages.
+iv: How do you use LinkedIn for prospecting?|What would you write in a connection request?
+asg: Optimise a profile (draft text) and write 5 connection notes and 3 follow-ups.
+sol: Texts are personalised, non-pushy and rules-compliant.
+====
+id: 8.06
+title: Business Directories
+level: 08-LEAD-GENERATION
+intro: Directories list businesses by category and location. They give volume but need verification.
+obj: Use directories to build lists; Verify and enrich data; Avoid common pitfalls
+expl: **Examples:** Justdial, IndiaMART, trade association member lists, chamber of commerce lists, exhibitor lists at trade events.
+**Process:** choose categories, collect names, verify phone and website, find decision-maker, record source and date.
+**Quality:** directories can be outdated; verify before calling.
+**Compliance:** respect each site's terms; no scraping.
+**Scoring:** apply ICP rules.
+why: Directories give a quick start for local prospecting.
+ex: Local sellers use directories to find retailers and suppliers.
+demo: List 20 coaching centres from a directory, verify each website and note city and size.
+pro: "I verify directory data before outreach."|"I record the source and date."
+mist: Trusting stale data; Scraping; Calling without relevance; No ICP filter
+best: Verify; Enrich; Record; Score
+B: Name a directory. => Justdial or IndiaMART.
+B: What should you verify? => Phone and website.
+B: What is a risk? => Outdated data.
+B: Should you scrape? => No.
+B: What to record? => Source and date.
+I: How do you enrich data? => Add decision-maker and size.
+I: Why filter by ICP? => Fit.
+I: How do you check a website? => Visit and read.
+I: What if the number is on DND? => Do not call for promotions.
+I: How do you de-duplicate? => By phone and name.
+A: Build a 30-lead list from directories. => Collect 30 listings, verify that each is operating and has a contact, score them against the ICP and keep those above your threshold.
+A: A directory list has 40 percent wrong numbers. Respond. => Clean and reconsider source.
+A: Compare directory leads and LinkedIn leads. => Directories give volume with lower targeting, while LinkedIn gives role-level targeting with more effort per lead.
+A: Cost per directory lead. => Estimate time per verified lead and multiply by your hourly cost, then divide by the number of valid leads.
+A: Combine sources. => Cross-check names and contacts across directories, websites and LinkedIn to improve accuracy.
+iv: How do you use directories?|How do you check list quality?
+asg: Build a 20-lead list from public directories (or fictional sources) with verification notes.
+sol: List has verified fields and sources noted.
+====
+id: 8.07
+title: Lead Databases and Data Providers
+level: 08-LEAD-GENERATION
+intro: Paid and free lead databases can speed up prospecting, but quality, legality and cost need careful checking.
+obj: Evaluate a database vendor; Use data lawfully; Measure data quality
+expl: **Evaluate:** source of data, freshness, accuracy rates, coverage, price, licence terms, privacy compliance, opt-out handling.
+**Test:** buy or request a small sample; verify 50 records; measure bounce and wrong-number rates.
+**Lawful use:** follow privacy law and company policy; check that contacts can lawfully be contacted for your purpose.
+**Combine:** database for first list, then research.
+**Cost per lead:** price ÷ valid leads.
+why: Poor data wastes time and risks complaints.
+ex: B2B teams use commercial databases for enterprise lists.
+demo: Verify 50 sample records: 40 valid emails, 35 correct phones. Valid-email rate 80 percent; phone 70 percent.
+pro: "I test sample data before buying."|"I check legal basis and opt-outs."
+mist: Buying bulk without testing; Ignoring licence terms; Trusting unverified data; Ignoring privacy
+best: Test; Verify; Compare cost per valid lead; Follow policy
+B: What should you check in a vendor? => Source, freshness, accuracy and licence.
+B: Why test a sample? => To measure quality.
+B: What is cost per valid lead? => Price divided by valid leads.
+B: Should you check privacy rules? => Yes.
+B: Can data replace research? => No.
+I: Compute valid-email rate: 40 of 50. => 80 percent.
+I: What is a bounce? => Email that cannot be delivered.
+I: Why check licence? => Use may be restricted.
+I: How do you handle opt-outs? => Maintain a suppression list.
+I: What if the vendor will not disclose sources? => Treat as a risk.
+A: Compare two vendors with sample data. => Quality and cost per valid lead.
+A: Your manager asks you to buy a cheap list. Respond. => Test first and check compliance.
+A: Plan a data quality KPI. => Track valid contact rate, the share of records with correct role, phone and email, and aim to raise it each month.
+A: How do you refresh data? => Verify a sample periodically, remove bounces and outdated roles and re-enrich important accounts.
+A: Integrate database leads in CRM. => Dedupe and tag source.
+iv: How do you evaluate lead data?|What are the risks of purchased lists?
+asg: Evaluate a fictional vendor sample of 50 records using the metrics and recommend buy or not.
+sol: Metrics computed and recommendation is justified.
+====
+id: 8.08
+title: Company Research
+level: 08-LEAD-GENERATION
+intro: Company research prepares you to ask better questions and personalise outreach in minutes.
+obj: Complete a 15-minute research note; Find triggers and pains; Write a personalised opener
+expl: **Checklist:** what they do; customers; size; locations; leadership; recent news; hiring; tools they use; competitors; likely pain; best contact.
+**Sources:** website, LinkedIn, news, job posts, public filings, reviews.
+**Output:** six-line note and one opener.
+**Tier accounts:** A (deep), B (medium), C (light).
+**Store** the note in the CRM.
+why: Relevant outreach earns replies.
+ex: Account-based sales teams research top accounts deeply.
+demo: See the 3.02 research note example for a hotel chain.
+pro: "I research each target for fifteen minutes."|"My opening mentions a real trigger."
+mist: Overlong research; Unverified claims; Personal data; No notes
+best: Time-box; Verify; Save; Use
+B: How long should routine research take? => About 15 minutes.
+B: Name a source. => Website or LinkedIn.
+B: What is a trigger? => A reason to contact now.
+B: What is tiering? => Prioritising accounts by depth of research.
+B: Where do you store notes? => CRM.
+I: Write a six-line note for a fictional company. => As in the lesson.
+I: How do job posts help? => Show growth and pain.
+I: Why avoid personal data? => Relevance and privacy.
+I: What goes in an opener? => A trigger and a relevant question.
+I: How do you verify news? => Check source and date.
+A: Research three companies in 45 minutes. => Spend about 15 minutes per company filling the six-line note and write an opener for each.
+A: What if no information is available? => Use industry-level insight and an honest question rather than inventing a trigger.
+A: Convert research to a call plan. => Turn the research into two or three questions, a likely pain and the goal of the call.
+A: Evaluate research quality. => Check that facts are specific, sourced and recent and that the opener links the trigger to a plausible need.
+A: Share research with a colleague. => Save the note in the CRM so colleagues can use it and avoid repeating research.
+iv: How do you research a company?|What do you do with the research?
+asg: Research three companies and write notes and openers.
+sol: Notes include triggers and verifiable facts.
+====
+id: 8.09
+title: Finding Decision-Makers
+level: 08-LEAD-GENERATION
+intro: Reaching the person who can say yes saves weeks. Finding decision-makers is a mix of research and polite questions.
+obj: Identify buyer roles; Use LinkedIn and company pages; Ask gatekeepers respectfully
+expl: **Roles:** decision-maker, influencer, user, finance, technical, gatekeeper.
+**Find:** company website team page, LinkedIn titles, news, event speakers, ask contacts "Who handles this?"
+**By company size:** small firm - owner or founder; mid-size - department head; large - committee.
+**Gatekeepers:** be honest, polite and brief. "I would like to reach the person who looks after payroll. Could you help me?"
+**Multi-thread:** contact two or three roles.
+**Verify** titles and spelling.
+why: Wrong contacts waste time.
+ex: Enterprise sellers map org charts.
+demo: For a 120-employee factory: owner, HR Manager (user), Finance Head (budget). Start with HR Manager and ask for a joint call with Finance.
+pro: "Who looks after payroll decisions?"|"May I include your finance head in a short call?"
+mist: Bypassing gatekeepers rudely; Wrong titles; Single threading; Guessing emails
+best: Ask kindly; Verify; Multi-thread; Log roles
+B: Who is a decision-maker? => The person who approves the purchase.
+B: Where can you find roles? => Website and LinkedIn.
+B: How do you speak to gatekeepers? => Politely and honestly.
+B: What is multi-threading? => Contacting several roles.
+B: Why verify titles? => Accuracy.
+I: Who decides in a small firm? => Often the owner.
+I: Write a gatekeeper request. => As in the lesson.
+I: Why include finance? => Budget authority.
+I: What if the decision-maker is unreachable? => Use the champion.
+I: How do you record roles? => In CRM.
+A: Map stakeholders for a 500-person company. => List roles such as owner, HR, finance, operations and IT with their influence and concerns, and plan who to approach first.
+A: A gatekeeper refuses. What do you do? => Respect, try another route.
+A: How to find a decision-maker without LinkedIn? => Ask colleagues and use events.
+A: Plan a multi-thread approach. => Sequence contacts: start with the champion, request an introduction to the budget holder and keep each informed.
+A: Handle a champion with no authority. => Help build the case.
+iv: How do you find the right person?|How do you handle gatekeepers?
+asg: Map decision-makers for three fictional companies of different sizes.
+sol: Maps list roles, concerns and the first contact.
+====
+id: 8.10
+title: Lead Scoring
+level: 08-LEAD-GENERATION
+intro: Lead scoring ranks leads by fit and intent so you can focus on the best first.
+obj: Build a scoring model; Apply it to a dataset; Classify and act
+expl: **Fit points (who):** size, industry, location, role. **Intent points (what they did):** trigger event, enquiry, engagement.
+**TeamPayroll model (max 10):** size 20-200 employees = 4 (10-19 or 201-500 = 2); good industry = 2; metro city = 1; decision-maker role = 1; trigger event = 2.
+**Classification:** 8-10 Hot, 5-7 Warm, 0-4 Cold.
+**Assignment:** score the 50 leads in the Lead Generation workbook; expected result in assignment/ANSWER_KEY.md.
+**Calibrate:** compare scores with outcomes and adjust weights.
+why: Scoring prevents gut-feel prioritisation.
+ex: Marketing automation tools score leads by activity.
+demo: A company with 120 employees (4), manufacturing (2), Pune (1), HR Manager (1) and hiring trigger (2) scores 10.
+pro: "I prioritise by score."|"I calibrate scoring using outcomes."
+mist: Too many factors; Never calibrating; Ignoring intent; Biased weights
+best: Simple model; Test; Calibrate; Document
+B: What is lead scoring? => Ranking leads by points.
+B: What are fit points? => Who the lead is.
+B: What are intent points? => What they did or triggers.
+B: What score is hot in our model? => 8-10.
+B: Why calibrate? => To improve accuracy.
+I: Score a company with 15 employees in retail, Pune, owner, no trigger. => 2 + 2 + 1 + 1 + 0 = 6, warm.
+I: Why include triggers? => Timing.
+I: How do you act on warm leads? => Nurture.
+I: How do you avoid bias? => Use data.
+I: Where do you store the score? => A CRM field.
+A: Compute the Hot, Warm and Cold counts for the 50 leads. => Use the answer key.
+A: Adjust weights after finding most wins came from small firms. => Increase the points for small companies, retest on past leads and compare scores with outcomes.
+A: Combine scoring with BANT. => Fit first, BANT in conversation.
+A: Build the scoring with Excel formulas. => Add helper columns using IF or IFS for each criterion, sum them and use COUNTIF to count hot, warm and cold leads.
+A: Present scoring to a manager. => Show the scoring rules, the distribution of scores and the results by score band, with proposed changes.
+iv: How do you prioritise leads?|What is lead scoring?
+asg: Score the 50 leads in Lead_Generation_Assignment.xlsx using the Scoring_Rules and compare with the key.
+sol: Hot, Warm and Cold counts match assignment/ANSWER_KEY.md.
+====
+id: 8.11
+title: Creating ICPs and Buyer Personas
+level: 08-LEAD-GENERATION
+intro: Combine research and data into an ICP (company) and personas (people) that guide targeting and messaging.
+obj: Write an ICP and two personas; Link them to messages; Update with data
+expl: **ICP template:** industry, size, location, tools, triggers, buyer roles, budget range, disqualifiers.
+**Persona template:** role, goals, challenges, objections, decision process, channels, content they trust.
+**Example for TeamPayroll:** ICP: 20-200 employees, manufacturing/retail/logistics, metro and tier-2 cities, using spreadsheets. Personas: HR Manager (time, errors), Finance Head (cost, compliance), Owner (control, growth).
+**Messaging matrix:** persona × pain × benefit × proof.
+**Update:** quarterly.
+why: They keep outreach focused and consistent.
+ex: Marketing and sales co-create ICPs.
+demo: Write the three personas and one line each.
+pro: "Our ICP and personas guide our messages."|"I update them with outcomes."
+mist: Vague; Unvalidated; Too many; Stale
+best: Measurable; Validate; Few; Review
+B: What is an ICP? => Ideal customer profile.
+B: What is a persona? => Buyer profile.
+B: Name an ICP element. => Industry.
+B: Name a persona element. => Goals.
+B: How often to update? => Quarterly.
+I: Create a messaging matrix row. => Persona, pain, benefit, proof.
+I: Why validate with conversations? => Real data.
+I: What is an anti-persona? => A profile of people not to target.
+I: How do ICP and persona work together? => Company then person.
+I: What is a disqualifier? => A trait that excludes.
+A: Build an ICP and two personas for an EdTech course. => Define an ICP with learner type, age and goal, and two personas such as a career switcher and a parent, with messages for each.
+A: Update after finding new data. => Revise the documents with new customer data and date each version.
+A: Test messages for each persona. => Send tailored messages to each persona and compare replies and meetings.
+A: Share with the team. => Share a one-page version in the team drive and review it in team meetings.
+A: Evaluate quality. => Check that every attribute is specific, measurable and supported by data.
+iv: How do you define your ideal customer?|How do you use personas?
+asg: Write an ICP and two personas for TeamPayroll and a messaging matrix.
+sol: Documents are measurable and the matrix aligns pains and benefits.
+====
+id: 8.12
+title: Lead Qualification Practice
+level: 08-LEAD-GENERATION
+intro: Qualification is where research meets conversation. This topic practises applying scores, BANT and next actions.
+obj: Qualify leads with a scorecard and conversation; Decide next actions; Record outcomes
+expl: **Steps:** 1 score fit from research; 2 call or email to confirm need and timing; 3 check authority and budget range; 4 update score; 5 choose action.
+**Actions:** Hot - book meeting within 48 hours; Warm - tailored email and call in a week; Cold - nurture or close.
+**Conversation tips:** paraphrase, explain why you ask, listen.
+**Recording:** score, BANT notes, next step.
+**Practice:** use the 50 leads and role-play calls for five.
+why: Practice builds speed and judgement.
+ex: SDR teams hold qualification calibration sessions.
+demo: Qualify a manufacturing lead with a trigger; plan a first call with questions about shift attendance.
+pro: "I score before calling."|"I adjust after the conversation."
+mist: Skipping research; Asking BANT bluntly; Not updating; Ignoring next steps
+best: Research; Conversation; Update; Act
+B: What are the steps? => Score, confirm, check authority, update, act.
+B: What do you do with hot leads? => Book a meeting.
+B: What do you do with cold leads? => Nurture or close.
+B: Why paraphrase? => To confirm understanding.
+B: What do you record? => Score and next step.
+I: A warm lead has no timeline. Action? => Nurture and set a check-in.
+I: How do you ask budget? => With a reason.
+I: What if the lead is not the decision-maker? => Ask for a joint call.
+I: How do you calibrate with a team? => Compare scores.
+I: How do you handle conflicting info? => Verify.
+A: Qualify five leads from the assignment through role-play. => Role-play five leads, record BANT notes and scores and agree a next action for each.
+A: Build a decision tree for next actions. => Draw branches: hot leads get a meeting within 48 hours, warm leads get tailored follow-up and cold leads go to nurture.
+A: Evaluate qualification quality using outcomes. => Win rates by score.
+A: Handle a lead who refuses to answer questions. => Offer value and revisit.
+A: Create a qualification checklist. => List the items to confirm: need, decision-maker, timeline, budget range, fit and next step.
+iv: How do you qualify leads in practice?|What do you do with a warm lead?
+asg: Role-play qualification for five leads from the 50-lead assignment and record outcomes in a table.
+sol: Table includes score, BANT notes and next action for each.
+====
+id: 8.13
+title: Responsible and Lawful Prospecting
+level: 08-LEAD-GENERATION
+intro: Prospecting involves personal data and communications. Responsible BDAs follow privacy, telecom and platform rules and their company's policy. This topic is awareness-level and is not legal advice.
+obj: Describe key principles of privacy and communication rules in India; Apply opt-out and consent practices; Know when to ask compliance
+expl: **Principles**
+- Privacy: India's Digital Personal Data Protection Act, 2023 governs personal data processing. Collect only what you need, use it for stated purposes, keep it secure and handle correction, erasure and withdrawal requests as your company's process requires. Implementation timelines and rules are evolving, so follow your employer's guidance.
+- Telecom communications: TRAI's regulations on unsolicited commercial communication (such as registration of promotional senders, preference registries for do-not-disturb and calling-hour rules) apply to businesses. Use only approved channels and follow internal do-not-call lists.
+- Platforms: LinkedIn, WhatsApp and email providers have terms against scraping, spam and fake accounts.
+- Honesty: identify yourself and your company; never mislead.
+- Opt-out: stop promptly and record it.
+- Email: clear sender identity and an easy opt-out.
+- Records: record source, date and consent where required.
+- When unsure: ask your manager or compliance team.
+why: Compliance protects customers, you and your employer.
+ex: Banks, insurers and telecom operators maintain suppression lists and consent records.
+demo: A prospect says "Do not contact me." You apologise, confirm, mark Do Not Contact in the CRM and remove the lead from sequences.
+pro: "I will not contact you again."|"I record the source and consent."
+mist: Using scraped lists; Calling DND numbers for promotions; Ignoring opt-outs; Misleading openers
+best: Honest; Minimal data; Opt-out processed; Ask compliance
+B: What is the DPDP Act in short? => India's 2023 law on personal data processing.
+B: What should you do when someone opts out? => Stop and record it.
+B: Is scraping allowed on LinkedIn? => No.
+B: Who decides in doubt? => Compliance team.
+B: What should you record about a lead? => Source and consent status.
+I: Why minimise data? => Privacy and risk.
+I: What does a suppression list do? => Prevents contact with opted-out numbers.
+I: Why identify yourself clearly? => Honesty and rules.
+I: What is a preference registry? => A registry of customers' communication preferences.
+I: What if a customer asks to delete data? => Escalate per process.
+A: A manager asks for scraped emails. Respond. => Decline politely and propose lawful methods.
+A: Build a compliance checklist for a campaign. => Consent, DND, opt-out, identity, records.
+A: Handle a complaint about a call. => Apologise, record the complaint, stop contact if requested and escalate to the compliance contact per policy.
+A: Explain the difference between awareness and legal advice. => Awareness explains the principles so you act carefully, while legal advice applies the law to a specific situation and must come from qualified professionals or your compliance team.
+A: Train a colleague in five minutes. => In five minutes cover honesty, consent and opt-outs, privacy and minimal data, platform rules, records and when to ask compliance.
+iv: How do you prospect lawfully?|What would you do if a customer asks to stop contact?
+asg: Write a one-page compliance checklist and an opt-out script for your campaigns.
+sol: Checklist covers consent, DND, opt-out, identity and records; script is polite and final.

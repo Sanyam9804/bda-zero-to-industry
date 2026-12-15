@@ -1,0 +1,106 @@
+id: 9.01
+extra: **Worked example – improving a weak cold email.**
+Weak (92 words): "Dear Sir, I hope this email finds you well. We are a leading company providing many solutions including software, support and training for institutes. Our product has many features such as reminders, reports, receipts and much more. Please let us know if you are interested and we can arrange a meeting at your convenience."
+Problems: generic opening, no personalisation, features not benefits, vague CTA.
+Strong (58 words): "Hi Mrs Iyer, I saw Greenfield added a second branch. Schools with more branches often spend hours chasing fees. BrightPay sends automatic reminders and payment links, so staff chase less. Would a 15-minute walkthrough on Thursday at 4 pm help? If not relevant, tell me and I will close this."
+**Checklist before sending:** name correct; one personalised fact; one benefit; one ask; opt-out; signature with phone; read aloud.
+**Test plan:** send version A and version B to 50 contacts each, change only the subject, compare replies after five days.
+====
+id: 9.02
+extra: **Worked example – a five-touch follow-up sequence after a demo.**
+- Day 0 (same day): recap with three bullets and the recording link.
+- Day 2: a one-page checklist related to their pain.
+- Day 4: short call; if no answer, a message "Tried you; any questions on the demo?"
+- Day 7: proposal check-in with a date for decision.
+- Day 14: closing-the-loop message.
+Each touch adds something: a recap, a resource, a human call, a decision date, a clean exit.
+**Reply-rate tracking table:** touch number, channel, replies, meetings. Typical pattern: the second and third touches produce many of the replies, but your data decides.
+**Tone check:** friendly, specific, no guilt ("I have not heard from you").
+**Scenario:** the prospect replies "Send the proposal again". Do so and ask for a short call to review it; people who ask for resends often have an unspoken concern.
+====
+id: 9.03
+extra: **Worked example – three meeting requests.**
+1) First meeting: Subject "15 minutes on fee follow-ups – Thu 4 pm?" Body: purpose, benefit, two options, invite.
+2) Demo: "Demo for your two branches – Fri 11 am?" with agenda: needs recap (3 minutes), demo (10), questions (2).
+3) Proposal review: "Proposal walk-through – Mon 5 pm?" with invitation to include the finance head.
+**Invite details:** clear title, video link or location, agenda in the description, time zone if needed.
+**Reminder message (day before):** "Looking forward to tomorrow at 4 pm. Link below; reply if you need to reschedule."
+**Show-up improvement:** keep the first meeting short, confirm by message, share what they will see.
+**Scenario:** the contact accepts but does not join. Wait five minutes, send "Sorry we missed each other; here are two new times", and log the no-show.
+====
+id: 9.04
+extra: **Worked example – turning features into benefit bullets.**
+| Feature | Benefit bullet |
+|---|---|
+| Automatic reminders | Your team stops chasing parents by phone |
+| Payment links | Parents can pay in a minute from their phone |
+| Monthly dues report | You see who owes what without opening Excel |
+Intro email (about 90 words): subject, one line on who it is for, the three bullets, one true proof line (for example "centres in three cities use it" only if true), one CTA, signature.
+**Review questions:** can the reader tell in five seconds what you sell and who it is for? Is every claim provable? Is there a single next step?
+**Scenario:** the customer replies "Too many features". Resend one benefit and one proof line, not a longer attachment.
+====
+id: 9.05
+extra: **Worked example – a proposal email with three options (illustrative prices).**
+"Hi Mr Rao, thank you for the discussion. Based on your two branches and need for automatic reminders, I recommend the Standard plan.
+- Basic ₹1,999 a month: reminders and receipts.
+- Standard ₹3,499 a month: adds payment links and reports (recommended).
+- Premium ₹5,999 a month: adds training and priority support.
+Setup is included. The offer is valid until 20 December. If you approve by 18 December, we can go live on 1 January. May we speak Friday at 11 to review?"
+**Annual-plan note:** if you offer a discount for annual payment, state the amount and approval source; do not promise what you cannot approve.
+**Follow-up after sending:** call in 24-48 hours; ask what questions came up and who else needs to see it.
+**Scenario:** the buyer asks for 20 percent off. Trade for longer term or prepayment within approved limits and document it in writing.
+====
+id: 9.06
+extra: **Worked example – a recap after a discovery call.**
+Subject: Thank you, Mr Rao – summary and next steps
+"1) You track fees in Excel and miss follow-ups for about ten students a month. 2) You want reminders and payment links for two branches. 3) The Finance Head, Mrs Iyer, approves purchases. Next steps: I will send the quotation by Wednesday; we will meet Friday at 11 with Mrs Iyer. Please correct anything I misunderstood."
+**Why it works:** shows you listened, creates shared commitments, brings the buyer into the thread.
+**Template fields:** thanks; 3 bullets; owners and dates; attachments; invitation to correct.
+**Scenario:** the customer replies with a correction. Thank them, update your CRM notes and adjust the proposal.
+====
+id: 9.07
+extra: **Worked example – replies to three objections by email.**
+Price: "Thanks for being open about budget. Could you share the range you had in mind? If helpful, I can show a smaller plan or estimate the hours your team would save (about 8 hours a month in similar cases only if you confirm your own numbers)."
+Competitor: "That is a solid tool. If it would help, I can show where we differ on regional-language reminders. No obligation."
+Not now: "Understood. May I check back in March? Until then I will send one useful note on fee collection."
+**Pattern:** thank → acknowledge → ask or offer → low-pressure step.
+**Do not:** attack a competitor; promise approvals; send long arguments.
+**Scenario:** an angry reply arrives. Wait before responding; reply with an apology if warranted, facts, a fix and a call offer.
+====
+id: 9.08
+extra: **Worked example – re-engagement sequence for cold leads.**
+- Email 1 (month 3): reference the earlier conversation and one real update.
+- Email 2 (two weeks later): share a short case or tip.
+- Email 3: "Should I close your file?" with a yes or no reply option.
+**Segmentation:** (a) never-replied leads; (b) lost deals; (c) past customers. Messages differ: lost deals acknowledge the reason; past customers ask about their needs.
+**Metrics:** reactivation rate = replies ÷ emails sent; aim to improve through relevance, not volume.
+**Scenario:** a lost-deal contact replies "We chose a competitor." Thank them, ask what influenced the choice and ask permission to check in before their renewal.
+====
+id: 9.09
+extra: **Worked example – WhatsApp sequence around a demo (permission-based).**
+- After call: "Hello Mr Rao, Neha from BrightPay. As discussed, here is the demo link: [link]. Does Thursday at 4 pm suit you?"
+- Day before: "Reminder: our demo is tomorrow at 4 pm. Reply 'reschedule' if needed."
+- After demo: "Thank you for your time. Summary and quotation attached. May I call Friday at 11 to answer questions?"
+**Rules recap:** permission; introduce yourself; one request per message; business hours; stop on request; log in CRM.
+**Tone examples:** polite and concise; avoid emojis overload and voice notes longer than a minute.
+**Scenario:** the customer replies only with a thumbs-up. Treat as acknowledgement, not agreement; confirm key details in a short sentence.
+====
+id: 9.10
+extra: **Worked example – a four-message LinkedIn sequence.**
+1) Connection note (under 300 characters, personal, no pitch).
+2) Thank-you after acceptance with one question about their work.
+3) Value message: a short checklist or insight relevant to their role.
+4) Soft ask: "Would a 15-minute chat next week be useful?"
+Space them over about two weeks; stop if there is no response after the sequence.
+**Profile checklist:** photo, headline stating who you help, short about section with outcomes, recent activity.
+**Metrics:** acceptance rate, reply rate, meetings; compare by message variant.
+**Scenario:** a connection immediately pitches you. Do not copy that style; keep your approach relevant and helpful.
+====
+id: 9.11
+extra: **Worked example – ten subject lines, graded.**
+Good: "Late fees at Greenfield – 15 minutes?"; "Idea for your new branch"; "Payroll hours at Apex?" (specific, short, honest).
+Weak: "Hello"; "Quick question" (vague); "URGENT!!!" (pressure); "Re: our call" when no call occurred (deceptive).
+**CTA ladder (easiest first):** reply with a yes or no; choose between two times; join a 15-minute call; review a short document.
+**Edit exercise:** take a 150-word email; delete greetings and fillers (-20 words), merge repeated points (-30), convert a paragraph to three bullets (-20). Result: about 80 words with the same message.
+**Tone scale:** formal for senior or regulated contacts; friendly-professional for most; never slang.
+**Proofreading routine:** read aloud, check names and numbers, check attachments, send to yourself first for critical emails.

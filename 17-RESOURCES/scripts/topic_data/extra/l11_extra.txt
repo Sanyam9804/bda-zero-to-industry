@@ -1,0 +1,91 @@
+id: 11.01
+extra: **Worked example – counselling intake record.**
+Name and contact; goal (data analyst job within 12 months); current level (BCom, basic Excel); time (10 hours a week); budget and who pays (parents, up to ₹60,000, EMI preferred); constraints (exams in March); decision-makers (student and father); concerns (job outcome, fees); fit decision (six-month evening programme, with an honest note that results depend on effort); next step (parent call Saturday 11 am).
+**Fit matrix:** list the student's must-haves against programme features; mark Match, Partial, No. Share the "No" items honestly.
+**Red flags to escalate or decline:** wants a guaranteed job; cannot afford without borrowing beyond means; time available is far below the programme's demand.
+====
+id: 11.02
+extra: **Worked example – parent call agenda (25 minutes).**
+1) Welcome and purpose (2 min). 2) Student goals in the student's words (5). 3) Parents' main concerns (5). 4) Programme fit and structure (6). 5) Fees, options and refund policy (4). 6) Questions and next step (3).
+**Concern-to-response map:** trust → verifiable facts and demo class; cost → options and written terms; time → weekly hours and schedule; outcomes → honest statement of what the programme does and does not promise; safety (online) → platform policies and support contacts.
+**After the call:** send a one-page summary within 24 hours and schedule the follow-up for the date the family chose.
+====
+id: 11.03
+extra: **Worked example – 60-second course pitch.**
+"Arjun, you want an analyst role and can give ten hours a week. The six-month evening programme teaches Excel, SQL and Python through three projects, with weekly mentor feedback. It suits beginners who can practise regularly; it will be harder if you cannot keep the weekly hours. We cannot promise a job, but the projects give you work to show employers. Would you like to attend a free demo class on Saturday and then speak with your parents?"
+**Proof pack (all verifiable):** syllabus, sample project, mentor profiles, learner stories with permission, fee and refund policy, support contacts.
+**Language check:** replace "guaranteed", "best", "100 percent" with accurate statements.
+====
+id: 11.04
+extra: **Worked example – fee conversation.**
+Fees ₹60,000. Options (illustrative, follow your policy): pay in full; two instalments of ₹30,000; or a ₹18,000 foundation course first. 
+Script: "I understand it is a significant amount. What range were you hoping for? ... Here is what the fee includes: live classes, mentor hours, projects and certificate. If the full programme feels heavy now, the foundation course lets you start smaller and continue later. The refund policy is on page two of the summary."
+**Instalments arithmetic:** 60,000 ÷ 2 = 30,000 each; if a financing partner charges interest or fees you must state the total cost clearly.
+**Never:** claim "last seat" unless true; push a loan; hide charges.
+====
+id: 11.05
+extra: **Worked example – counselling call timeline.**
+00-03 warm-up; 03-10 goal discovery; 10-14 gap analysis (where they are versus where they want to be); 14-20 programme fit and honest outcomes; 20-24 fees, options, policy; 24-27 questions; 27-30 next step.
+**Enrolment checklist:** programme and batch confirmed; fees and instalments stated; refund and cancellation policy shared; identity and contact details collected (only what is required); payment steps shared; welcome message and class schedule sent.
+**Funnel metrics for a counselling team:** enquiries contacted, counselling calls held, parent calls, enrolments, loss reasons (fees, timing, trust, not a fit).
+====
+id: 11.06
+extra: **Worked example – SDR hand-off note.**
+Account: Apex Components, 120 staff, Pune. Contact: HR Manager (champion). Pain: month-end attendance and overtime errors, about three days of rework. Current tools: biometric plus Excel. Stakeholders: Finance Head approves. Timeline: before April. Budget range (stated): around ₹15,000 a month. Agreed next step: demo Thursday 4 pm with HR and Finance. Risks: integration with biometric export.
+**Qualification questions for SaaS:** problem and impact, current tools, number of users, integrations, decision process, timeline, budget range.
+**Metrics:** meetings booked, show-up rate, demo-to-trial, trial-to-paid.
+====
+id: 11.07
+extra: **Worked example – trial plan with success criteria.**
+14-day trial for Apex Components. Success criteria agreed in writing: (1) import attendance for 120 employees; (2) run payroll for one month in under 30 minutes; (3) generate the compliance report; (4) HR and Finance both log in at least three times. Review meeting on day 12; decision date day 14.
+**Role-based demo segments:** HR (flows and ease), Finance (reports and accuracy), IT (integration and security questions).
+**If a criterion fails:** discuss honestly; adjust scope or end the trial rather than forcing a sale.
+====
+id: 11.08
+extra: **Worked example – renewal plan for 10 customers.**
+For each customer list plan, MRR, renewal date, usage trend, last contact, risks, planned action. Start conversations 90 days ahead. Example: a customer using 80 percent of licences gets an upsell conversation; one using 20 percent gets an enablement session first.
+**Arithmetic:** 120 customers at ₹3,000 a month → MRR ₹3,60,000; ARR ₹43,20,000. If 6 customers (5 percent) churn, MRR falls by ₹18,000.
+**Net revenue retention (simple):** (opening MRR + expansion − churn) ÷ opening MRR. With ₹3,60,000 opening, ₹30,000 expansion, ₹18,000 churn: 3,72,000 ÷ 3,60,000 = 103.3 percent.
+====
+id: 11.09
+extra: **Worked example – a one-page product fact sheet template (use official sources).**
+Product name and type; who it suits; key features; fees and charges; interest or return basis (and that market-linked returns can vary); lock-in or penalties; eligibility; documents required; risks; how to complain; source document and date.
+**Acquisition flow with compliance steps:** identify need → explain product with the fact sheet → KYC per process → consent for communication → record advice and customer confirmation → hand over documents.
+**Never:** quote unapproved rates; promise approvals; skip identity checks.
+====
+id: 11.10
+extra: **Worked example – needs analysis questions (ten).**
+Goal of the money; time horizon; emergency fund available; monthly income and obligations (as the customer is comfortable sharing); existing products; comfort with ups and downs; dependants; tax considerations to discuss with a qualified adviser; preferred access to funds; questions or fears.
+**Plain-language disclosure script:** "This product has these charges. You may lose money if the market falls. You cannot withdraw before the lock-in without a penalty. If you have a complaint, here is how to raise it."
+**Vulnerable-customer care:** slower pace, written summary, invite a family member if the customer wants, no time pressure.
+====
+id: 11.11
+extra: **Worked example – daily compliance checklist for a financial sales BDA.**
+Use only approved scripts and materials. Confirm identity checks done. Record consent for follow-up. Check do-not-contact list before calling. No guaranteed-return language. Log call notes the same day. Escalate complaints and unusual requests. Never share customer data on personal chats.
+**Escalation ladder:** you → team lead → compliance officer. Write down what happened, when, and what you did.
+**Reminder:** this lesson is awareness-level; your employer's compliance policy and official regulator guidance override anything here.
+====
+id: 11.12
+extra: **Worked example – requirement sheet.**
+Buyer: couple, self-use. Budget: up to ₹85 lakh including costs; loan pre-approval pending. Configuration: 2 or 3 BHK. Location: within 30 minutes of the office. Must-haves: ready or within 12 months possession, schools nearby. Nice-to-have: park view. Deal-breakers: under-construction without approvals. Decision-makers: both partners; parents advise. Timeline: decide within 3 months.
+**Shortlist logic:** match must-haves first; show 2-3 options; note price per square foot only if verified.
+**Legal and approval awareness:** ask the buyer to verify project registration and approvals through official channels; use only approved marketing information.
+====
+id: 11.13
+extra: **Worked example – total cost sheet (illustrative).**
+Base price ₹70,00,000; taxes and registration (as applicable); maintenance deposit; parking; other charges. Add all items so the buyer sees the real total. Do not leave charges for later.
+**Site-visit script:** welcome → recap requirements → show sample flat and layout → show amenities and surroundings → answer questions → share cost sheet → offer time and a family visit.
+**Follow-up within 24 hours:** thank, attach cost sheet and floor plan, answer one question asked on site, propose a family visit date.
+**If a buyer wants to book quickly:** explain booking and cancellation terms in writing and confirm they have had time to decide.
+====
+id: 11.14
+extra: **Worked example – 30-day account plan for a manufacturer.**
+Week 1: research annual report, news, hiring, tools; map four to six contacts. Week 2: personalised outreach to Operations (downtime insight), Finance (ROI), IT (integration). Week 3: first meetings; confirm pain and process. Week 4: propose a pilot and agree a mutual action plan.
+**Insight message example:** "Plants like yours often lose several hours a month to manual attendance corrections; here is a simple way to estimate the cost." Only share insights you can support.
+**Budget timing:** many Indian companies plan budgets before the April financial year; approach early in the planning period.
+====
+id: 11.15
+extra: **Worked example – mutual action plan (7 weeks).**
+Week 1: pilot kickoff and success criteria. Week 4: pilot review with Finance and Operations. Week 5: proposal and commercial terms. Week 6: legal and security review. Week 7: approval and agreement signature. Each step has an owner on both sides.
+**Procurement negotiation sheet:** their likely asks (price, term, payment, liability); your trades (term length, volume, scope, payment schedule); limits set by your company; approval path.
+**Stakeholder update rhythm:** weekly summary to the champion; milestone updates to the economic buyer; risks logged and shared with your manager.

@@ -1,0 +1,645 @@
+id: 6.01
+title: Workbooks, Worksheets, Rows, Columns and Cells
+level: 06-EXCEL-FOR-BDA
+intro: Excel organises data in workbooks (files), worksheets (tabs), rows (numbers), columns (letters) and cells (the box where they meet). Knowing the layout makes every later skill easier. Practice file: workbooks/01_Excel_Practice.xlsx.
+obj: Name and navigate workbook parts; Select ranges quickly; Structure a sheet as a clean table of records
+expl: **Parts:** workbook = file; worksheet = tab at the bottom; cell address = column letter + row number (C5); range = block of cells (A2:A201).
+**Navigation shortcuts:** Ctrl+Arrow jumps to the edge of data; Ctrl+Home goes to A1; Ctrl+Shift+Arrow selects to the edge; Ctrl+A selects all.
+**Clean data layout:** row 1 headers; each row one record (one lead); each column one field (Company, City, Status); no blank rows or columns; no merged cells in data; one table per sheet.
+**Naming:** give sheets clear names (Leads, Settings, Summary); keep raw data separate from reports.
+**Practice:** open Sales_Data (200 leads) and find the last row with Ctrl+Down.
+why: Messy layout causes broken formulas, pivots and filters.
+ex: Many Indian start-ups begin their sales tracking in shared spreadsheets before a CRM.
+demo: In Sales_Data, A1 holds the header Lead ID, and the last lead is in row 201, so the data range is A2:N201. COUNTA(A2:A201) returns 200.
+pro: "I keep raw data on one sheet and reports on another."|"Each row is one lead and each column is one field."
+mist: Merged cells in data; Blank rows between records; Mixing text in number columns; Several tables on one sheet
+best: Header row; One record per row; Name sheets; Keep a backup copy
+B: What is a cell address? => Column letter plus row number such as C5.
+B: What is a worksheet? => A tab inside a workbook.
+B: What does A2:A201 mean? => A range from cell A2 to A201.
+B: What shortcut jumps to the edge of data? => Ctrl plus an arrow key.
+B: Where should headers go? => Row 1.
+I: Why avoid merged cells in data? => They break sorting, filtering and pivots.
+I: What does Ctrl+Shift+Down do? => Selects from the current cell to the end of the data.
+I: Why separate raw data and reports? => To avoid accidental changes to the source.
+I: What does one row represent in a lead sheet? => One lead.
+I: How many sheets does Lead_Management_System.xlsx have? => Summary, Leads and Settings.
+A: Design a sheet layout for a daily calling tracker. => Columns for contact, phone, time, outcome, duration, notes, next step and date.
+A: Why should phone numbers be stored as text? => To keep leading zeros and avoid scientific notation.
+A: A colleague sends data with blank rows and merged headers. How do you fix it? => Unmerge, delete blanks, create one header row and convert to a table.
+A: How do you find the last row of data quickly in a 5,000-row sheet? => Ctrl+Down from the top of a column.
+A: Explain structured data to a new joiner. => One record per row, one field per column, consistent values.
+iv: How comfortable are you with Excel?|How would you organise a lead tracker?
+asg: Open 01_Excel_Practice.xlsx, list the sheet names, find the last row of Sales_Data, and sketch a layout for a follow-up tracker.
+sol: Sheets: README, Sales_Data, Messy_Data, Exercises. Last row is 201. The tracker layout has a header row and one follow-up per row.
+====
+id: 6.02
+title: Cell References: Relative, Absolute and Mixed
+level: 06-EXCEL-FOR-BDA
+intro: A reference tells a formula where to look. Whether a reference changes when you copy a formula depends on whether it is relative, absolute or mixed.
+obj: Write relative and absolute references; Use F4 to lock cells; Avoid copy-paste errors
+expl: **Relative (A1):** changes when copied. A formula =B2*C2 in row 2 becomes =B3*C3 in row 3.
+**Absolute ($A$1):** never changes. Use for fixed values such as a target or as-of date: =N2/$B$1.
+**Mixed ($A1 or A$1):** locks only the column or only the row.
+**F4:** cycles through reference types.
+**Cross-sheet references:** =Settings!$B$1 reads the as-of date from another sheet.
+**Example:** Days since contact in Leads!P2: =IF(L2="","",Settings!$B$1-L2). Copied down, L changes row by row, while the date cell stays fixed.
+why: Reference mistakes cause wrong totals that look correct.
+ex: Sales dashboards use a fixed target cell with absolute references.
+demo: Probability lookups in the Pipeline sheet: =VLOOKUP(E2,Lists!$A$4:$B$11,2,FALSE). The table range is locked so copying down does not shift it.
+pro: "I lock the lookup table with dollar signs."|"I keep key inputs in one cell and reference them."
+mist: Forgetting to lock a range; Locking everything; Typing numbers instead of references; Copying across sheets without checking
+best: Press F4 to lock; Test on two rows; Use named cells for key inputs; Check totals
+B: What is a relative reference? => One that changes when copied.
+B: What does $A$1 mean? => An absolute reference that never changes.
+B: Which key toggles reference types? => F4.
+B: When should you use absolute references? => For fixed inputs or lookup tables.
+B: What is a mixed reference? => One that locks only the row or only the column.
+I: What does =B2*C2 become if copied one row down? => =B3*C3.
+I: Why lock the lookup table in VLOOKUP? => So the range does not shift when copied down.
+I: Write a formula referencing a date in Settings!B1. => =Settings!$B$1.
+I: What error appears if you forget to lock a total cell? => Wrong ratios such as dividing by a shifting cell.
+I: How do you test a reference quickly? => Copy to two rows and compare.
+A: Build a formula that computes each lead's value as a percentage of the total. => Divide each value by the total with an absolute range, =N2/SUM($N$2:$N$201), and copy down; the column should sum to 100 percent.
+A: A formula works in row 2 but gives wrong values after copying. Diagnose. => A reference that should be absolute is relative.
+A: When is a mixed reference useful? => In two-way tables where one axis is locked.
+A: How can named ranges help? => They make formulas readable and stable.
+A: Explain how you would check a 200-row calculation. => Compare with a total or pivot.
+iv: What is the difference between relative and absolute references?|How do you avoid formula copy errors?
+asg: In a copy of Sales_Data, add a column showing each lead's value as a share of the total value using an absolute total range, then verify the column sums to 100 percent.
+sol: Formula =N2/SUM($N$2:$N$201) copied down; the share column sums to 1 (100 percent).
+====
+id: 6.03
+title: Data Entry and Formatting
+level: 06-EXCEL-FOR-BDA
+intro: Consistent entry and clear formatting make a sheet reliable and readable. Formatting also communicates professionalism.
+obj: Enter data in consistent formats; Apply number, date and text formats; Make sheets readable
+expl: **Entry rules:** one value per cell; consistent spelling (Pune not pune or Poona); dates as real dates; numbers without text; no trailing spaces.
+**Number formats:** currency (₹ #,##0), percentage (0.0%), date (dd-mmm-yyyy), text for phone numbers.
+**Readable design:** bold header row with fill, freeze panes, column widths, wrap text, light borders, consistent fonts.
+**Indian number grouping:** use the regional format if you want lakh grouping, such as #,##,##0; check your Excel settings.
+**Shortcuts:** Ctrl+; today's date, Ctrl+1 format cells, Ctrl+B bold.
+**Colour:** use sparingly to highlight, not decorate.
+why: A tidy sheet saves time and prevents misreading amounts and dates.
+ex: Managers read daily reports quickly when headers and numbers are consistently formatted.
+demo: Format Expected Value as #,##0 and Last Contact as dd-mmm-yyyy. 238500 appears as 2,38,500 under Indian regional settings or 238,500 under standard settings.
+pro: "I standardise statuses and cities before analysis."|"I format dates as real dates, not text."
+mist: Dates typed as text; Numbers stored as text; Inconsistent spellings; Overusing colours
+best: Standardise entries; Use formats not typed symbols; Freeze headers; Check alignment (text left, numbers right)
+B: What is the entry rule for cells? => One value per cell.
+B: How should dates be stored? => As real dates.
+B: How do you format as a percentage? => Apply the percent format.
+B: Which shortcut opens Format Cells? => Ctrl+1.
+B: How should phone numbers be formatted? => As text.
+I: Why does left-aligned number text show a problem? => It may be stored as text.
+I: Why standardise spellings? => Filters and pivots treat variants as different values.
+I: What does dd-mmm-yyyy show? => Day, abbreviated month and year such as 01-Dec-2026.
+I: How do you add a currency format without typing symbols? => Use number or currency format.
+I: Why use few colours? => To keep emphasis meaningful.
+A: Clean a column with "Pune", "pune ", "PUNE". => Use TRIM and PROPER or Find and Replace.
+A: A report shows 4.5E+09 for phone numbers. Fix it. => Format as text before entering or import as text.
+A: Design a formatting standard for team sheets. => Fonts, headers, date and money formats.
+A: Why avoid typing ₹ in cells? => It turns numbers into text.
+A: How do you check types quickly? => Alignment, ISNUMBER or filters.
+iv: How do you keep Excel data clean?|What formats do you use for dates and amounts?
+asg: Format a copy of Sales_Data with date, money and text formats, a styled header and frozen panes, then write five entry rules for your team.
+sol: Dates show as dd-mmm-yyyy, values with thousands separators, phones as text and rules cover consistency, real dates and no typed symbols.
+====
+id: 6.04
+title: Sorting, Filtering and Freeze Panes
+level: 06-EXCEL-FOR-BDA
+intro: Sorting, filtering and freeze panes help you find the right leads in seconds and keep headers visible while scrolling.
+obj: Sort by one or more columns; Filter by text, number and date criteria; Freeze headers and key columns
+expl: **Sort:** Data > Sort. Multi-level example: Status (custom order) then Expected Value largest to smallest.
+**Filter:** Data > Filter (Ctrl+Shift+L). Text filters (contains Pune), number filters (greater than 100000), date filters (before today).
+**Freeze:** View > Freeze Panes > Freeze Top Row, or select cell C2 to freeze row 1 and columns A-B.
+**Custom sort:** create the order New, Contacted, Qualified, Demo Done, Proposal Sent, Negotiation, Won, Lost.
+**Caution:** select the whole table before sorting so rows stay together.
+**Clear filters** before sharing a file.
+why: BDAs scan hundreds of leads daily and need fast views.
+ex: Sales teams filter by owner and follow-up date each morning.
+demo: Filter Sales_Data: Status = Qualified, City = Pune, sort by Expected Value descending to create a call list.
+pro: "I filter by follow-up date every morning."|"I sort by value to prioritise."
+mist: Sorting one column only; Leaving filters on; Hidden rows forgotten; Not freezing headers
+best: Convert to a table; Use Ctrl+Shift+L; Save common views; Clear filters
+B: What does sorting do? => Orders rows by a column.
+B: What does filtering do? => Shows only rows meeting criteria.
+B: What does freeze panes do? => Keeps headers visible while scrolling.
+B: What is the shortcut for filters? => Ctrl+Shift+L.
+B: How do you freeze the top row? => View > Freeze Panes > Freeze Top Row.
+I: Why select the whole table before sorting? => To keep rows together.
+I: What is a custom sort order used for? => Ordering statuses logically.
+I: How do you filter dates before a given date? => Date Filters > Before.
+I: How do you find hidden rows? => Check row numbers or clear filters.
+I: How do you filter by two conditions? => Apply filters on two columns.
+A: Create a call list: High priority, Qualified, follow-up due. => Filter on priority and status and sort by date.
+A: A sorted list lost its link to names. What happened? => Only one column was sorted.
+A: How can tables help? => Auto-extend filters and keep headers.
+A: Use Advanced Filter for complex criteria. => Criteria range with AND/OR logic.
+A: How do you share a filtered view safely? => Clear filters or copy visible cells.
+iv: How do you build a call list in Excel?|How do you prioritise leads?
+asg: Using Sales_Data, create the filtered list of High priority leads with status Qualified, sort by expected value and paste the first five into a new sheet.
+sol: Filtered list matches criteria and the five rows are the highest expected values.
+====
+id: 6.05
+title: Tables, Conditional Formatting and Data Validation
+level: 06-EXCEL-FOR-BDA
+intro: Tables, conditional formatting and data validation make a tracker robust, visual and error-resistant.
+obj: Create a table; Highlight overdue and high-value leads; Add dropdown lists and validation rules
+expl: **Tables (Ctrl+T):** auto filters, banded rows, auto-expansion and structured references.
+**Conditional formatting:** Home > Conditional Formatting. Examples: highlight Priority = High; red fill for Follow-up Flag = Overdue; data bars on Expected Value; whole-row rule with a formula such as =$Q2="Overdue".
+**Data validation:** Data > Data Validation > List. Source can be a list on a Settings sheet. Use it for Status, Priority and Source to prevent typos.
+**Custom rule:** unique Lead ID: =COUNTIF($A:$A,A2)=1.
+**Input message and error alert:** guide users.
+**Protection:** lock formula cells and allow editing in input cells.
+why: Validation prevents bad data and formatting shows what needs attention at a glance.
+ex: The Lead Management System uses dropdowns for Status, Priority and Source and highlights overdue follow-ups.
+demo: In Leads, column J uses a list from Settings!D2:D9 and column Q is highlighted red when the flag equals Overdue.
+pro: "I use dropdowns so statuses stay consistent."|"Overdue follow-ups show in red."
+mist: Too many colours; Validation without a list source; Rules applied to wrong ranges; Forgetting to extend rules
+best: Keep lists on a Settings sheet; Use whole-row rules; Test with sample data; Document rules
+B: What shortcut creates a table? => Ctrl+T.
+B: What is conditional formatting? => Formatting that changes based on cell values.
+B: What is data validation? => Rules that restrict what can be entered.
+B: Why use dropdowns? => To avoid typos.
+B: Where can list values come from? => A range on another sheet.
+I: Write a custom validation to block duplicate IDs. => =COUNTIF($A:$A,A2)=1.
+I: How do you highlight the entire row for overdue leads? => Use a formula-based rule applied to the row range.
+I: What are data bars? => In-cell bars proportional to value.
+I: How do you protect formulas? => Lock the cells and protect the sheet.
+I: What is an input message? => A hint shown when a cell is selected.
+A: Build conditional formatting for three follow-up states: overdue, due today, on track. => Three rules with different colours.
+A: Explain why a validation list did not show new statuses. => The source range did not include the new item.
+A: Make validation lists dynamic. => Use a table or named range.
+A: Protect a tracker for a team of five. => Lock formulas and allow input cells.
+A: How do you audit rules? => Open the Manage Rules dialog to review each rule, its range and its order, and test with sample values.
+iv: How do you keep your tracker clean?|What Excel features prevent mistakes?
+asg: Add a Status dropdown, a Priority dropdown, a duplicate-ID rule and an overdue highlight to a copy of Sales_Data.
+sol: Dropdowns use a Settings list, the rule rejects duplicates and overdue rows are highlighted.
+====
+id: 6.06
+title: SUM, AVERAGE, MIN, MAX, COUNT and COUNTA
+level: 06-EXCEL-FOR-BDA
+intro: These six functions answer the basic questions of any sales sheet: how many, how much, average, highest and lowest.
+obj: Use the six functions correctly; Choose COUNT versus COUNTA; Check results against filters
+expl: | Formula | Use | Example |
+|---|---|---|
+| SUM | total | =SUM(N2:N201) = 2,38,77,500 in the practice data |
+| AVERAGE | mean | =AVERAGE(N2:N201) ≈ 1,19,388 |
+| MIN / MAX | lowest and highest | =MAX(N2:N201) = 2,66,500; MIN = 29,000 |
+| COUNT | numbers or dates | =COUNT(L2:L201) = 158 leads with a contact date |
+| COUNTA | non-blank cells | =COUNTA(A2:A201) = 200 leads |
+**SUBTOTAL(9, range)** sums only visible (filtered) rows.
+**Status bar:** select a range to see sum and count instantly.
+**Check:** totals should match a pivot or filtered subtotal.
+why: These functions form the base of reports and dashboards.
+ex: Daily team reports total calls, connects and meetings with SUM.
+demo: Total expected value of all leads =SUM(N2:N201) gives 23,877,500 in the practice dataset; =COUNTA(A2:A201) gives 200.
+pro: "I verify totals with a pivot table."|"I use COUNTA for records and COUNT for dates."
+mist: Ranges missing rows; Text numbers not summed; Counting headers; Mixing filtered and unfiltered totals
+best: Use tables or fixed full ranges; Check with the status bar; Use SUBTOTAL for filtered data
+B: What does SUM do? => Adds numbers.
+B: What does COUNTA count? => Non-blank cells.
+B: What does COUNT count? => Cells with numbers or dates.
+B: Which function gives the largest value? => MAX.
+B: Which function gives the mean? => AVERAGE.
+I: How many leads have a contact date in the practice file? => 158 (COUNT of Last Contact).
+I: Why might SUM miss values? => Numbers stored as text.
+I: What does SUBTOTAL(9, range) do? => Sums only visible rows.
+I: What is the average expected value rounded? => 1,19,388 (119,388).
+I: Why use the status bar? => A quick check without a formula.
+A: Compute how many leads have no contact date. => =COUNTA(A2:A201)-COUNT(L2:L201) counts all leads minus those with a date, giving 42 leads with no contact date.
+A: Find the spread between highest and lowest value. => =MAX(N2:N201)-MIN(N2:N201) gives 266,500 − 29,000 = 237,500.
+A: Your SUM differs from the pivot total. Diagnose. => Missing rows, text numbers or hidden filters.
+A: Build a mini KPI block with SUM, AVERAGE, MAX and COUNTA. => Four cells with labels.
+A: How do you total only filtered rows? => Use SUBTOTAL(9, range) so only the visible rows after filtering are summed.
+iv: Which Excel functions do you use most?|How do you check that your total is right?
+asg: Complete exercises 1-6 in 01_Excel_Practice.xlsx and compare with the answer key.
+sol: Answers: COUNTA 200; SUM 23,877,500; AVERAGE 119,388; MAX 266,500; MIN 29,000; COUNT 158.
+====
+id: 6.07
+title: COUNTIF, COUNTIFS, SUMIF and SUMIFS
+level: 06-EXCEL-FOR-BDA
+intro: Conditional counting and summing turn raw lead data into stage, source and owner reports.
+obj: Write single and multiple criteria formulas; Use operators and wildcards; Build a status and source summary
+expl: **Syntax**
+- COUNTIF(range, criteria)
+- COUNTIFS(range1, criteria1, range2, criteria2, ...)
+- SUMIF(range, criteria, sum_range)
+- SUMIFS(sum_range, range1, criteria1, range2, criteria2, ...)
+**Criteria:** "Won"; ">=100000"; "<>Lost"; "Pu*" (starts with Pu); ">"&A1 (cell value).
+**Examples (practice data):**
+- =COUNTIF(J2:J201,"Won") = 16
+- =COUNTIFS(J2:J201,"Won",E2:E201,"Mumbai") = 1
+- =SUMIF(I2:I201,"Referral",N2:N201) = 3,386,500
+- =SUMIFS(N2:N201,K2:K201,"High",J2:J201,"Qualified") = 2,495,000
+**Rules:** ranges must be the same size; text criteria need quotes.
+why: Almost every sales report is a conditional count or sum.
+ex: Managers review deals by stage and owner using SUMIFS.
+demo: Source summary: =COUNTIF(I2:I201,A2) counts leads for the source in A2; =COUNTIFS(I2:I201,A2,J2:J201,"Won") counts its wins; divide for conversion.
+pro: "I summarise by status and source with COUNTIFS."|"I double-check ranges are the same size."
+mist: Mismatched ranges; Missing quotes; Using COUNTIF where COUNTIFS is needed; Hard-coding criteria
+best: Put criteria in cells; Use absolute ranges; Cross-check with a pivot
+B: What does COUNTIF do? => Counts cells that meet a condition.
+B: What does SUMIFS do? => Sums values meeting several conditions.
+B: Write a formula for the number of Won leads. => =COUNTIF(J2:J201,"Won").
+B: What does "<>Lost" mean? => Not equal to Lost.
+B: Must ranges be the same size in SUMIFS? => Yes.
+I: How many Won leads are in Mumbai in the practice data? => 1.
+I: What is the expected value of High priority Qualified leads? => ₹2,495,000.
+I: Write criteria for values of at least 100,000. => ">=100000".
+I: How do you reference a cell in criteria? => ">"&A1.
+I: Why use criteria cells? => Easier to change.
+A: Compute conversion by source. => Wins ÷ leads per source.
+A: Count leads that are neither Won nor Lost. => =COUNTIFS(J2:J201,"<>Won",J2:J201,"<>Lost") counts the rows whose status is neither Won nor Lost.
+A: Sum values for Pune or Mumbai. => Add two SUMIFs or use SUMPRODUCT.
+A: Why does your COUNTIF return 0? => Spelling, spaces or text-number mismatch.
+A: Use a wildcard to count cities starting with "Ah". => =COUNTIF(E2:E201,"Ah*") counts cities that start with Ah, using the asterisk as a wildcard.
+iv: What is the difference between COUNTIF and COUNTIFS?|How do you summarise leads by source?
+asg: Complete practice exercises 7-10 and build a Status summary table with COUNTIF and SUMIFS.
+sol: Answers 16, 1, 3,386,500 and 2,495,000; the status table totals 200 leads.
+====
+id: 6.08
+title: IF, IFS, AND, OR and IFERROR
+level: 06-EXCEL-FOR-BDA
+intro: Logical functions let a sheet make decisions: flag overdue leads, assign tiers and avoid error messages.
+obj: Write IF and IFS decisions; Combine conditions with AND and OR; Hide errors with IFERROR
+expl: **IF:** =IF(test, value_if_true, value_if_false)
+**IFS:** =IFS(test1, result1, test2, result2, TRUE, default)
+**AND / OR:** =IF(AND(K2="High",J2="Qualified"),"Call now","")
+**IFERROR:** =IFERROR(C2/B2,0)
+**Nested logic:** use IFS for readability.
+**Examples:**
+- Tier: =IFS(N2>=150000,"A",N2>=70000,"B",TRUE,"C")
+- Source quality: =IF(OR(I2="Referral",I2="Website"),"Hot source","Other")
+- Follow-up flag: =IF(M2<Settings!$B$1,"Overdue",IF(M2=Settings!$B$1,"Due today","On track"))
+why: Flags and tiers let a BDA see priorities without reading every row.
+ex: Pipeline sheets flag stale deals automatically.
+demo: Lead L001 has a value of 2,38,500, so the tier formula returns A.
+pro: "I use IFS for tiers and IFERROR for ratios."|"My tracker flags overdue follow-ups automatically."
+mist: Missing the default case; Mixed text and numbers in tests; Nested IFs that are hard to read; Hiding real problems with IFERROR
+best: Use IFS for multi-branch; Test edge values; Use IFERROR only where division by zero is expected
+B: What does IF return? => One of two values depending on a test.
+B: What does AND require? => All conditions true.
+B: What does OR require? => At least one condition true.
+B: What does IFERROR do? => Returns a fallback value when an error occurs.
+B: Which function handles many branches readably? => IFS.
+I: Write a formula for Big or Small at 100,000. => =IF(N2>=100000,"Big","Small").
+I: What is TRUE used for in IFS? => A default final condition.
+I: Why not wrap everything in IFERROR? => It can hide genuine mistakes.
+I: Write the follow-up flag formula. => As shown in the explanation.
+I: What is the tier for value 90,000? => B.
+A: Build a priority formula: High and Qualified are "Call now"; High or Proposal Sent are "Follow up"; otherwise blank. => Nested IF with AND/OR.
+A: Why can IFS return #N/A? => No condition is true and no TRUE default exists.
+A: Convert a nested IF with four levels to IFS. => Place conditions in order with a default.
+A: Combine IF with date comparison for overdue leads. => Compare with the as-of date.
+A: Debug a formula that returns the wrong tier. => Check the order of the conditions, because IFS stops at the first true test, and test with edge values such as exactly 150000.
+iv: Explain the IF function with a sales example.|How do you handle errors in formulas?
+asg: Add Tier, Source quality and Follow-up flag columns to a copy of Sales_Data and verify counts of each tier.
+sol: Formulas follow the shown patterns, and tier counts sum to 200.
+====
+id: 6.09
+title: Lookups: VLOOKUP, XLOOKUP, INDEX and MATCH
+level: 06-EXCEL-FOR-BDA
+intro: Lookups pull related information from another table, such as a stage probability, a company name or a target.
+obj: Use VLOOKUP, XLOOKUP and INDEX-MATCH; Choose exact match; Handle not-found cases
+expl: **VLOOKUP:** =VLOOKUP(key, table, column_number, FALSE). The key must be in the first column of the table.
+**XLOOKUP:** =XLOOKUP(key, lookup_column, return_column, "Not found").
+**INDEX-MATCH:** =INDEX(return_range, MATCH(key, lookup_range, 0)). Works in all versions and when the key is not in the first column.
+**Exact match:** FALSE or 0 for IDs and names.
+**Examples (practice data):** company for L050 is Vista Learning; status of L120 is Qualified; expected value of L075 is 98,000.
+**Two-way lookup:** INDEX(table, MATCH(row), MATCH(column)).
+**Handle errors:** IFERROR or the if_not_found argument.
+why: Lookups join tables so reports and forecasts stay accurate without manual copying.
+ex: Pipeline forecasts look up stage probabilities from a lists table.
+demo: In Pipeline!G2: =VLOOKUP(E2,Lists!$A$4:$B$11,2,FALSE) returns the probability for the stage in E2.
+pro: "I use XLOOKUP when available and INDEX-MATCH for compatibility."|"I always use exact match."
+mist: Approximate match by omission; Inserting columns that break column numbers; Unlocked lookup ranges; Duplicate keys
+best: Exact match; Lock ranges; Wrap in IFERROR; Prefer XLOOKUP or INDEX-MATCH
+B: What does VLOOKUP do? => Finds a key in the first column and returns a value from another column.
+B: What does FALSE mean in VLOOKUP? => Exact match.
+B: What is INDEX-MATCH? => A pair of functions for flexible lookup.
+B: Which version offers a not-found argument directly? => XLOOKUP.
+B: What should you lock in lookups? => The table range.
+I: Company for lead L050? => Vista Learning.
+I: Why can inserting a column break VLOOKUP? => The column number shifts.
+I: Write INDEX-MATCH for expected value by lead ID. => =INDEX(N2:N201,MATCH("L075",A2:A201,0)).
+I: What does MATCH return? => The position of the key.
+I: How do you handle a missing key? => IFERROR or the if_not_found argument.
+A: Build a two-way lookup for revenue by BDA and month. => INDEX with two MATCH functions.
+A: Duplicate IDs cause wrong lookups. What do you do? => Find and fix duplicates first.
+A: Compare the three lookup methods. => VLOOKUP simple, INDEX-MATCH flexible, XLOOKUP modern and clear.
+A: Lookup the target for each BDA in a performance table. => Use =VLOOKUP(A2,Targets!$A$2:$B$7,2,FALSE) with the table locked to return each BDA's monthly target.
+A: Explain a #N/A error. => The key was not found.
+iv: VLOOKUP versus XLOOKUP versus INDEX-MATCH.|How do you join two tables in Excel?
+asg: Complete exercises 15-18 in the practice workbook and add a probability lookup to a pipeline sheet.
+sol: Answers are Vista Learning, Qualified and 98,000; the pipeline lookup returns each stage's probability.
+====
+id: 6.10
+title: Text Functions
+level: 06-EXCEL-FOR-BDA
+intro: Real lead data is messy. Text functions clean, split and combine it.
+obj: Use LEFT, RIGHT, MID, LEN, TRIM, CONCAT, TEXTJOIN, FIND and SEARCH; Clean names, phones and emails; Extract email domains
+expl: | Function | Example | Purpose |
+|---|---|---|
+| LEFT | =LEFT(G2,5) | first 5 characters |
+| RIGHT | =RIGHT(G2,4) | last 4 characters |
+| MID | =MID(G2,6,3) | 3 characters from position 6 |
+| LEN | =LEN(H2) | length (check phone = 10) |
+| TRIM | =TRIM(A2) | remove extra spaces |
+| CONCAT | =CONCAT(B2," - ",C2) | join text |
+| TEXTJOIN | =TEXTJOIN(", ",TRUE,E2:E5) | join a range with a separator |
+| FIND | =FIND("@",H2) | position, case-sensitive |
+| SEARCH | =SEARCH("example",H2) | position, not case-sensitive |
+**Useful extras:** PROPER, LOWER, UPPER, SUBSTITUTE.
+**Domain:** =MID(H2,FIND("@",H2)+1,100).
+**Clean phone:** =RIGHT(SUBSTITUTE(D2," ",""),10).
+why: Clean text ensures duplicates are caught and merges work.
+ex: Lead lists from events often have inconsistent names and phone formats.
+demo: For L001, the phone starts with 90000 (LEFT 5), the email length is 42 and the domain is suryatechnologies.example.com.
+pro: "I clean lists with TRIM and PROPER before analysis."|"I extract domains to identify the company."
+mist: Forgetting TRIM; Using FIND when SEARCH is needed; Hard-coding positions; Overwriting source data
+best: Work in helper columns; Keep the original; Paste values after cleaning
+B: What does TRIM do? => Removes extra spaces.
+B: What does LEN return? => The number of characters.
+B: What does LEFT(G2,5) do? => Returns the first five characters.
+B: Which joins text? => CONCAT.
+B: Difference between FIND and SEARCH? => FIND is case-sensitive; SEARCH is not.
+I: What is the last 4 digits of phone for L001? => 4954.
+I: Write a formula for the domain of an email. => =MID(H2,FIND("@",H2)+1,100).
+I: Why use helper columns? => To keep the original data safe.
+I: What does TEXTJOIN with TRUE do? => Ignores empty cells.
+I: How do you remove spaces inside a phone number? => =SUBSTITUTE(D2," ","").
+A: Clean Messy_Data names with one formula. => =PROPER(TRIM(A2)) removes extra spaces and standardises capitalisation in one step.
+A: Split "Pune, Maharashtra" using formulas. => LEFT with FIND for city and MID for state.
+A: Build a greeting "Hi Rahul," from a full name. => =CONCAT("Hi ",LEFT(B2,FIND(" ",B2)-1),",") takes the text before the first space and wraps it in a greeting.
+A: Detect invalid phones. => =LEN(D2)<>10 returns TRUE for phone numbers that are not ten digits; clean spaces first with SUBSTITUTE.
+A: Remove duplicates after cleaning. => Use Remove Duplicates on cleaned columns.
+iv: How do you clean a messy lead list?|How do you extract the domain from an email?
+asg: Clean the Messy_Data sheet using the five cleaning steps and report how many unique rows remain.
+sol: After trimming, proper-casing and removing exact duplicates, 40 unique rows remain from 45.
+====
+id: 6.11
+title: Date Functions
+level: 06-EXCEL-FOR-BDA
+intro: Follow-ups, renewals and ageing all depend on dates. Excel stores dates as numbers, so you can subtract them.
+obj: Use TODAY, NOW, DATE, EOMONTH and DATEDIF; Compute days between dates; Use an as-of date for reproducible reports
+expl: **Dates are numbers:** 01-Dec-2026 = 46,357 (days since 1900 system); subtract two dates to get days.
+**Functions:** TODAY() current date; NOW() date and time; DATE(y,m,d); EOMONTH(date, months) month-end; DATEDIF(start,end,"m") full months ("d" days, "y" years).
+**Examples:** =DATE(2026,12,15)-DATE(2026,12,1) = 14; =EOMONTH(DATE(2026,12,1),0) = 31-Dec-2026; =DATEDIF(DATE(2026,1,15),DATE(2026,12,1),"m") = 10.
+**As-of date:** put a fixed date in a Settings cell for training and replace with =TODAY() in live use. Reports then stay reproducible.
+**Common uses:** days since last contact, days to renewal, overdue follow-ups, age of a deal.
+**Formatting:** apply a date format to results that should look like dates; use General for day counts.
+why: Time-based flags drive follow-up discipline.
+ex: Subscription teams flag customers with renewals in the next 60 days.
+demo: Days to renewal: =H2-Settings!$B$1. If negative the date has passed.
+pro: "I use an as-of date so reports can be reproduced."|"I flag renewals within 60 days."
+mist: Dates stored as text; Using TODAY in a report that must stay fixed; Wrong cell format for results; DATEDIF argument typos
+best: Settings cell for as-of date; Check formats; Test with known dates
+B: What does TODAY return? => The current date.
+B: What does DATE(2026,12,15) create? => The date 15 December 2026.
+B: What does EOMONTH(date,0) return? => The last day of the month.
+B: How do you get days between dates? => Subtract them.
+B: What does DATEDIF with "m" return? => Complete months.
+I: Months between 15-Jan-2026 and 01-Dec-2026. => 10.
+I: Why use a fixed as-of date for practice? => Answers stay the same.
+I: How do you flag a renewal within 60 days? => =IF(H2-asof<=60,"Renew soon","OK").
+I: What goes wrong if dates are text? => Calculations fail or sort wrongly.
+I: Which function includes time? => NOW.
+A: Compute the age of each deal in days. => Subtract the created date from the as-of date, =Settings!$B$1-I2, and format the result as a number.
+A: Build an overdue follow-up flag. => IF next date earlier than as-of date.
+A: Find the number of working days between two dates. => Use NETWORKDAYS(start,end) to count working days, optionally with a holiday list.
+A: Why might a date subtraction show a date? => Result cell is date-formatted.
+A: Plan a formula to find the next month-end after a date. => =EOMONTH(date,0) gives the month-end of the same month and =EOMONTH(date,1) gives the end of the next month.
+iv: How do you track overdue follow-ups with dates?|What is the difference between TODAY and NOW?
+asg: Complete practice exercises 29-31 and add days-since-contact and overdue flags to a copy of Sales_Data.
+sol: Results are 14, 31-Dec-2026 and 10; flags use the as-of date.
+====
+id: 6.12
+title: ROUND, ROUNDUP and ROUNDDOWN
+level: 06-EXCEL-FOR-BDA
+intro: Rounding makes figures easier to read and quote. The three functions round to nearest, up or down at a chosen digit.
+obj: Use ROUND, ROUNDUP and ROUNDDOWN; Round to rupees, hundreds and thousands; Avoid rounding before totals
+expl: **Syntax:** =ROUND(number, digits). Positive digits = decimals; 0 = whole number; negative digits = tens, hundreds.
+- =ROUND(34071.43,0) = 34071
+- =ROUNDUP(34071.43,-2) = 34100
+- =ROUNDDOWN(34071.43,-2) = 34000
+**Why use them:** quotations in whole rupees, average deal sizes, discounts.
+**Caution:** display formatting only hides decimals; ROUND changes the value. Round at the end, not before summing, to avoid cumulative errors.
+**Example with discount:** price 1,999 with 12 percent discount = 1,759.12; =ROUND(1999*0.88,0) = 1,759.
+why: Customers see whole rupees; rounding policy should be consistent.
+ex: Billing systems round taxes and discounts at invoice level.
+demo: One-seventh of 2,38,500 is 34,071.43, which rounds to 34,071; up to the nearest hundred gives 34,100; down gives 34,000.
+pro: "I round only the final amount."|"I use ROUNDUP for minimum price points."
+mist: Rounding too early; Confusing display format with value; Using the wrong negative digit
+best: Round last; Document the policy; Check totals
+B: What does ROUND do? => Rounds to the nearest digit.
+B: What does ROUNDUP do? => Rounds away from zero.
+B: What does ROUNDDOWN do? => Rounds toward zero.
+B: What does a negative digit mean? => Round to tens, hundreds, etc.
+B: Is formatting the same as rounding? => No.
+I: Round 1,999 × 0.88. => 1,759.
+I: ROUNDUP(34071.43,-2) result. => 34,100.
+I: ROUNDDOWN(34071.43,-2) result. => 34,000.
+I: Why avoid early rounding? => It accumulates error.
+I: How do you round to 2 decimals? => =ROUND(x,2).
+A: A price list must end in 99. How might you build it? => =ROUNDUP(x,0)-1 or a custom logic.
+A: Total of rounded items differs from rounded total. Why? => Rounding at each item.
+A: Discounts of 7.5 percent on 9,999. Compute the rounded price. => 9,999×0.925 = 9,249.075, ROUND = 9,249.
+A: Round commission to the nearest 10 rupees. => =ROUND(x,-1) rounds the value to the nearest ten rupees.
+A: Explain a policy for rounding in quotes. => Round the final line to whole rupees.
+iv: When do you use ROUND in sales sheets?|What is the difference between formatting and rounding?
+asg: Complete practice exercises 32-34 and round the discounted prices of five plans to whole rupees.
+sol: Results 34,071, 34,100 and 34,000; discounted prices are rounded at the end.
+====
+id: 6.13
+title: Pivot Tables and Pivot Charts
+level: 06-EXCEL-FOR-BDA
+intro: A PivotTable summarises large data in seconds without writing formulas. PivotCharts turn the summary into a visual.
+obj: Build a PivotTable from a table; Summarise by owner, month or source; Add a PivotChart and slicers
+expl: **Steps:** click inside the data → Insert > PivotTable → choose a new sheet → drag fields.
+- Rows: BDA
+- Columns: Month
+- Values: Sum of Revenue (and Calls, Meetings)
+- Filters: Source or Region
+**Value settings:** Sum, Count, Average, % of column total.
+**PivotChart:** Insert > PivotChart, then choose column or line.
+**Slicers:** buttons to filter by BDA or month.
+**Refresh:** right-click > Refresh after changing data. Build on a Table so ranges expand.
+**Check:** compare pivot totals with formula totals.
+**Note:** scripts cannot generate PivotTables, so the reference dashboard uses SUMIFS tables and a Pivot_Guide sheet.
+why: Pivots answer ad-hoc questions fast, such as revenue by BDA by month.
+ex: Weekly sales reviews are often run from pivots on exported CRM data.
+demo: With daily_activity_sep_nov_2026.csv, a pivot of Sum of Revenue by BDA should total the sum in the answer key: Priya Nair ₹957,000, Sneha Iyer ₹426,500, Arjun Mehta ₹361,500, and so on.
+pro: "I build pivots on a table so they expand."|"I reconcile pivot totals to source."
+mist: Not refreshing; Pivot on a range with blanks; Mixing months and weeks; Overloading with fields
+best: Use tables; Refresh; Reconcile; Keep layouts simple
+B: What is a PivotTable? => A tool that summarises data by dragging fields.
+B: Name the four pivot areas. => Rows, columns, values, filters.
+B: How do you update a pivot after data changes? => Refresh.
+B: What is a slicer? => A button filter.
+B: Where should the pivot source be? => A clean table.
+I: Show revenue by BDA and month. => Rows BDA, columns month, values sum of revenue.
+I: How do you show percentage of total? => Value Field Settings > Show Values As.
+I: Why build on a table? => It expands automatically.
+I: How do you chart a pivot? => Insert PivotChart.
+I: Why reconcile? => To catch errors.
+A: Build a conversion analysis by source. => Count of leads and count of won leads per source.
+A: Pivot totals do not match formulas. Diagnose. => Missing rows, filters or text numbers.
+A: Create a monthly trend with a line chart. => Month in rows, revenue in values.
+A: Group dates by month. => Right-click dates > Group.
+A: Use GETPIVOTDATA carefully. => To reference a specific pivot value.
+iv: What is a pivot table?|How do you build a weekly sales report?
+asg: Rebuild the dashboard numbers with your own PivotTable and match them to the answer key.
+sol: Pivot totals equal the key (for example team revenue and per-BDA totals).
+====
+id: 6.14
+title: Data Cleaning
+level: 06-EXCEL-FOR-BDA
+intro: Clean data comes before analysis. Common problems include extra spaces, mixed case, duplicates, combined fields and inconsistent formats.
+obj: Apply a repeatable cleaning checklist; Remove duplicates safely; Split and standardise fields
+expl: **Checklist**
+1. Copy the raw sheet and work on the copy.
+2. TRIM spaces; PROPER names; LOWER emails.
+3. Standardise spellings (Find and Replace or a lookup table).
+4. Fix dates and numbers stored as text.
+5. Split combined fields: Text to Columns (City, State).
+6. Standardise phone numbers to 10 digits.
+7. Remove duplicate rows: Data > Remove Duplicates (check which columns define a duplicate).
+8. Look for blanks: Home > Find & Select > Go To Special > Blanks.
+9. Validate: LEN of phone, email contains @.
+**Messy_Data exercise:** 45 rows including 5 exact duplicates; after cleaning 40 unique rows should remain.
+**Helper columns:** keep originals until verified.
+why: Dirty data leads to duplicate outreach and wrong reports.
+ex: CRM migrations always start with a cleaning step.
+demo: Raw name "  PRIYA nair " → =PROPER(TRIM(A2)) → "Priya Nair".
+pro: "I clean on a copy and keep the raw data."|"I deduplicate on email and phone."
+mist: Cleaning the only copy; Removing duplicates on the wrong columns; Ignoring blanks; Skipping validation
+best: Backup first; Use helper columns; Define duplicate keys; Validate after
+B: What is the first cleaning step? => Copy the raw data.
+B: What does TRIM fix? => Extra spaces.
+B: What does Remove Duplicates do? => Deletes repeated rows.
+B: What does Text to Columns do? => Splits a column by a delimiter.
+B: How many unique rows should remain in Messy_Data after cleaning? => 40.
+I: Why define duplicate keys carefully? => Different people may share a company.
+I: How do you standardise spellings? => Find and Replace or a lookup list.
+I: How do you find blanks? => Go To Special > Blanks.
+I: Why use helper columns? => To verify before replacing.
+I: How do you check phone length? => =LEN(D2)=10.
+A: Write the steps to clean a 5,000-row event list. => Copy the raw data, trim and standardise text, fix dates and numbers, split fields, clean phones, remove duplicates by chosen keys, check blanks and validate the result.
+A: Two rows have the same email but different names. What do you do? => Review and merge manually.
+A: How do you avoid removing legitimate rows? => Use complete-row matching or keys.
+A: Automate cleaning with Power Query. => Mention as an option.
+A: Measure cleaning quality. => Count of fixes and remaining errors.
+iv: How do you clean data?|What do you do about duplicates?
+asg: Clean the Messy_Data sheet fully and write a short log of what you changed.
+sol: Result shows 40 unique, properly formatted rows with a change log.
+====
+id: 6.15
+title: Dashboards, Charts and Sales Reporting
+level: 06-EXCEL-FOR-BDA
+intro: A dashboard summarises key numbers and charts on one page so managers can decide quickly. Reporting also covers target tracking and conversion analysis.
+obj: Choose the right chart; Build KPI tiles and tables; Track targets and conversion
+expl: **Chart choice:** column for comparison; line for trend; bar for ranking; pie only for few parts.
+**Dashboard layout:** top row KPI tiles (calls, connect rate, meetings, conversions, revenue, target %); middle two or three charts; bottom a BDA table with status.
+**Target tracking:** Achievement % = achieved ÷ target; Status with IFS (Achieved, Near target, Behind); shortfall =MAX(0,target−achieved).
+**Conversion analysis:** stage-to-stage rates (calls to connected, connected to qualified, qualified to meetings, meetings to deals).
+**Design:** consistent colours, clear titles, labelled axes, no 3-D.
+**Reporting narrative:** three insights, two risks, two actions.
+**Reference:** Sales_Performance_Dashboard.xlsx; exact totals are in the Project 2 answer key.
+why: Visual summaries get decisions made.
+ex: Weekly sales reviews use dashboards built from CRM exports.
+demo: Dashboard KPIs are computed with SUM and SUMIFS and checked against the pivot; BDA status uses =IF(J15>=1,"Achieved",IF(J15>=0.8,"Near target","Behind")).
+pro: "I tie dashboard numbers to source totals."|"I add a short narrative to each report."
+mist: Too many charts; Misleading axes; No target line; Unchecked numbers
+best: Few KPIs; Consistent design; Reconcile; Add insights
+B: Which chart shows trends? => Line chart.
+B: What are KPI tiles? => Boxes with key numbers.
+B: What is achievement percent? => Achieved ÷ target.
+B: Why avoid 3-D charts? => They distort values.
+B: What should reports include besides numbers? => Insights and actions.
+I: Write a status formula for achievement. => =IF(J15>=1,"Achieved",IF(J15>=0.8,"Near target","Behind")).
+I: What is shortfall? => =MAX(0,target-achieved).
+I: Which chart for BDA ranking? => Bar chart.
+I: What is a conversion analysis? => Stage-to-stage rates.
+I: Why reconcile? => To ensure accuracy.
+A: Design a dashboard for a team of six with 3 months of data. => KPI row, BDA table, monthly chart, funnel.
+A: Revenue dropped in November. How do you investigate? => Compare calls, connects, meetings and deal size by BDA.
+A: Choose KPIs for a management meeting. => Revenue vs target, meetings, conversion, pipeline coverage.
+A: Create a funnel chart from calls to conversions. => Bar chart of stage counts.
+A: Present dashboard findings in two minutes. => Open with the headline number versus target, give three insights, name two risks and end with two actions.
+iv: How do you build a sales dashboard?|What KPIs do you show?
+asg: Build the dashboard from the daily activity CSV and write a one-page management note with three insights and two actions.
+sol: KPIs match the key and the note uses the numbers with sensible actions.
+====
+id: 6.16
+title: BDA Assignment Sheets I: Lead Management, Calling, Follow-up and Pipeline
+level: 06-EXCEL-FOR-BDA
+intro: These four sheets are the daily tools of a BDA: a lead tracker, a calling log, a follow-up list and a pipeline. Completed examples are in the Lead Management System and the Tracker Pack.
+obj: Build each sheet from raw data; Add formulas for flags and probabilities; Reconcile totals with the answer keys
+expl: **1. Lead management:** import leads_200.csv; add Conversion Status (=IF(J2="Won","Converted",IF(J2="Lost","Lost","Open"))), Days Since Contact, Follow-up Flag; dropdowns; summary by status and source. Expected: 200 leads, 16 won, 9 lost, 175 open; conversion 8.0 percent.
+**2. Daily calling tracker:** columns contact, phone, time, outcome (dropdown), duration, notes, next step, next date; summary: total calls =COUNTA(), connected =COUNTIF(outcome,"Connected*"), connect rate.
+**3. Follow-up tracker:** open leads with next follow-up date; days to follow-up =date−as-of; flag Overdue/Due today/This week/Later; counts by flag.
+**4. Pipeline:** import crm_deals_60.csv; probability via VLOOKUP from a stage table; weighted value = value × probability; age =as-of−created; summary by stage. Expected: open pipeline ₹10,031,000; weighted ₹4,848,800.
+**Check:** compare with ANSWER_KEY files.
+why: These sheets are what managers ask BDAs to maintain.
+ex: Start-ups use such sheets before adopting a CRM.
+demo: Build the pipeline sheet in 30 minutes: import, add the Lists sheet with stage probabilities, VLOOKUP, weighted value, SUMIFS by stage.
+pro: "I maintain a lead tracker with flags for overdue follow-ups."|"My pipeline shows weighted value by stage."
+mist: Skipping validation; Hard-coding probabilities; Not locking lookup ranges; Not reconciling totals
+best: Build raw then summary; Use settings sheets; Reconcile; Document
+B: What does the Conversion Status column show? => Converted, Lost or Open.
+B: How many leads are won in the lead tracker? => 16.
+B: What is weighted value? => Value × stage probability.
+B: What does the follow-up flag show? => Overdue, due today or on track.
+B: Where do stage probabilities live? => In a lookup table.
+I: Open pipeline value in the key? => ₹10,031,000.
+I: Weighted forecast of open deals? => ₹4,848,800.
+I: How do you compute connect rate in the calling sheet? => Connected ÷ total calls.
+I: What does COUNTIF with "Connected*" do? => Counts outcomes starting with Connected.
+I: Why use an as-of date? => To reproduce answers.
+A: Add an age flag for deals older than 90 days. => =IF(K2>90,"Stale","") flags deals older than 90 days; copy it down and filter on Stale.
+A: Why might your overdue count differ from the key? => Different as-of date or filters.
+A: Build a summary of leads by status with value. => Use COUNTIF for the number of leads in each status and SUMIFS for their total value, and check that the counts sum to 200.
+A: Design validation for the calling outcome column. => List from Lists sheet.
+A: Reconcile the pipeline stage counts. => New 0, Contacted 0, Qualified 9, Demo Done 14, Proposal Sent 14, Negotiation 10, Won 7, Lost 6.
+iv: Tell me about a tracker you built.|What would you include in a lead tracker?
+asg: Build sheets 1-4 from the datasets and compare each total to the answer keys.
+sol: Totals match: 200 leads, 16 won, open pipeline ₹10,031,000, weighted ₹4,848,800.
+====
+id: 6.17
+title: BDA Assignment Sheets II: Targets, Revenue, Conversion, Performance, Customers and Sources
+level: 06-EXCEL-FOR-BDA
+intro: These six sheets turn activity into management information: target tracking, monthly revenue, conversion dashboards, employee performance, a customer database and lead source analysis.
+obj: Build each sheet from the datasets; Use ratio and ranking formulas; Interpret the results
+expl: **5. Target vs achievement:** Month, BDA, Target, Achieved; Achievement % = D/C; Status with IFS; Shortfall =MAX(0,C−D); summary by BDA with SUMIFS.
+**6. Monthly revenue:** SUMIFS by month; line or column chart. Expected: Sep ₹9,84,000; Oct ₹11,66,500; Nov ₹7,52,000 (team).
+**7. Conversion dashboard:** calls → connected → qualified → meetings → deals with percentages and IFERROR.
+**8. Employee performance:** per BDA calls, connected, meetings, conversions, revenue; connect %, meetings per 100 calls, conversion of meetings, revenue per call, RANK by revenue.
+**9. Customer database:** import crm_customers_40.csv; Annual value = fee × 12; Days to renewal; Renewal flag (Churned, Expired, Renew soon, OK). Expected: 36 active; MRR ₹216,964.
+**10. Lead source analysis:** by source: leads, won, conversion %, total and average value. Expected: Website 35 leads, 4 won; Referral 28 leads, 0 won; LinkedIn 27, 2; Cold Call 29, 3; Event 30, 3; Directory 21, 1; Ads 30, 3.
+**Interpretation:** rank by conversion and by won value, not only volume; small samples need caution.
+why: These sheets support coaching and planning conversations.
+ex: Sales operations teams maintain similar reports weekly.
+demo: Employee performance: Priya Nair has the highest revenue (₹957,000) over Sep-Nov; Rohan Das has the lowest (₹187,000); revenue per call helps compare efficiency.
+pro: "I analyse lead sources by conversion, not just volume."|"I track revenue per call to compare efficiency."
+mist: Concluding from tiny samples; Ignoring deal size; Comparing months with different working days; Not checking totals
+best: Use ratios; Rank carefully; Reconcile to keys; Explain assumptions
+B: What is achievement percent? => Achieved ÷ target.
+B: How many customers are active in the customer database? => 36.
+B: What does RANK do? => Orders values.
+B: What is MRR? => Monthly recurring revenue.
+B: Which source had zero wins in the data? => Referral.
+I: What is MRR of active customers? => ₹216,964.
+I: Why is revenue per call useful? => It shows efficiency.
+I: Which BDA had the highest revenue Sep-Nov? => Priya Nair (₹957,000).
+I: What does the renewal flag show? => Churned, expired, renew soon or OK.
+I: Why not rank sources by lead count? => Volume does not mean wins.
+A: Referral shows 0 wins out of 28. What do you check? => Follow-up, lead quality, sample size and stage definitions before concluding.
+A: Build a monthly target tracker for six BDAs. => SUMIFS and IFS status.
+A: Compare BDAs by efficiency and by total revenue. => Revenue per call versus total.
+A: Plan renewals for the next 60 days. => Filter flag Renew soon.
+A: Write three insights from the source analysis. => Compare conversion and value by source.
+iv: How do you analyse lead sources?|How do you measure BDA performance?
+asg: Build sheets 5-10 from the datasets, reconcile to the answer keys and write a one-page summary of insights.
+sol: Totals match the keys and the summary contains three insights, two risks and two actions.

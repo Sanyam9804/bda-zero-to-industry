@@ -1,0 +1,384 @@
+id: 9.01
+title: Cold Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: A cold email is a short, relevant first message to someone who has not asked for it. The goal is a reply, not a sale.
+obj: Write a cold email under 120 words; Personalise with one real detail; Add a soft CTA and opt-out
+expl: **Template A (problem-led):** Subject: Fewer late fees at [Centre]? Body: personalised line, problem, solution, soft CTA, opt-out.
+**Template B (trigger-led):** Subject: Congrats on the new branch. Body: mention the trigger, a relevant idea, one question.
+**Structure:** 1 personal line; 2 problem; 3 value; 4 proof (true); 5 ask; 6 opt-out; 7 signature.
+**Compliance:** honest sender identity, easy opt-out, follow company policy.
+**Example:** "Hi Mrs Iyer, I saw Greenfield opened a second branch. Many schools find fee follow-up harder as they grow. BrightPay automates reminders and payment links. Would a 15-minute walkthrough on Thursday help? If this is not relevant, tell me and I will close the thread. Neha Rao, BrightPay, 90000 10001"
+why: Email scales outreach and leaves a record.
+ex: SaaS outbound teams test subject lines and first lines.
+demo: Compare a generic email (long, features) with the personalised one above: the second is about 60 words with one ask.
+pro: "Would a 15-minute walkthrough help?"|"If this is not relevant, tell me and I will close the thread."
+mist: Long text; Several CTAs; Fake urgency; Unverified claims
+best: Short; Personal; One CTA; Opt-out; Test
+B: What is a cold email? => A first message to someone who did not ask.
+B: How long should it be? => Under about 120 words.
+B: How many CTAs? => One.
+B: What compliance item is needed? => An easy opt-out.
+B: What is the goal? => A reply.
+I: Write a subject line for a payroll product. => "Payroll hours at [Company]?"
+I: What proof is acceptable? => True, verifiable.
+I: What is a soft CTA? => A small request like a short call.
+I: How do you personalise? => One real detail.
+I: When do you follow up? => About three days later.
+A: Write two versions and explain differences. => Write one problem-led email that opens with a common pain and one trigger-led email that opens with a recent event, then explain which audience each suits.
+A: Reply rate is low. What changes? => Check targeting, subject line, personalisation and length, change one element at a time and test on a meaningful sample.
+A: Edit a 200-word email to 90 words. => Keep the personal line, one benefit and one ask, delete background and filler, and aim for about 90 words.
+A: Check an email for compliance. => Confirm the sender is identified, the claims are honest, an easy opt-out is included and the contact was lawfully obtained.
+A: Plan an A/B test. => One change at a time.
+iv: Write a cold email for me.|How do you improve reply rates?
+asg: Write three cold emails for three personas and critique them against the checklist.
+sol: Each is under 120 words with one CTA and an opt-out.
+====
+id: 9.02
+title: Follow-up Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: Most replies come after the second or third touch. A good follow-up adds something new and is easy to answer.
+obj: Write follow-ups for day 3, day 7 and the closing message; Add value each time; Keep them short
+expl: **Day 3:** Subject: Re: Fewer late fees at [Centre]? "Hi [Name], following up in case my note was missed. One idea: [tip]. Open to a 15-minute call [day]?"
+**Day 7 (value):** subject: A quick checklist for fee collection. Share a resource with a soft ask.
+**Break-up:** "I have not heard back, so I will assume the timing is not right. If that changes, reply anytime. Thank you."
+**Rules:** new angle each time; short; clear CTA; stop at your policy limit.
+**After a call:** summary email within 24 hours.
+**Track:** replies per follow-up.
+why: Persistence with value wins conversations.
+ex: Sequences in sales tools schedule follow-ups.
+demo: Day 7 email: "Hi Mr Rao, I put together a one-page checklist on reducing late fees. Happy to share it; would you like it by email or WhatsApp?"
+pro: "Following up in case my note was missed."|"I will close the thread unless you prefer otherwise."
+mist: "Just checking in" with no value; Too frequent; Repeating the same message; No closing
+best: Add value; Vary; Space touches; Close politely
+B: When is a good first follow-up? => About three days later.
+B: What should each follow-up add? => Value or a new angle.
+B: What is a break-up email? => A polite final message.
+B: Should follow-ups be long? => No.
+B: What should you track? => Replies.
+I: Write a day-3 follow-up. => As in the explanation.
+I: Why avoid "just checking in"? => It adds nothing.
+I: What resource could you share? => Checklist or tip.
+I: How many touches? => Follow policy.
+I: How do you follow up after a call? => Summary and next step.
+A: Plan a 3-email follow-up sequence. => Plan three emails over about two weeks: a short nudge on day three with a tip, a resource on day seven and a polite closing message on day twelve.
+A: A prospect replied "Not now". What do you send? => Thanks and a dated check-in.
+A: Rewrite a pushy follow-up. => Remove guilt and pressure, restate the value in one line, ask one easy question and offer a clear way to say no.
+A: Measure reply rate by touch. => Compare reply and meeting rates for the first, second and third follow-up to see which touches work and which need new content.
+A: Compliance for follow-ups. => Stop contacting people who have opted out, include an easy opt-out and follow your company's frequency limits.
+iv: How do you follow up?|What is your follow-up cadence?
+asg: Write a four-message follow-up sequence for a proposal-stage deal.
+sol: Messages vary, add value and end with a polite closing.
+====
+id: 9.03
+title: Meeting Request Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: A meeting request must make it easy to say yes: clear purpose, short duration and specific times.
+obj: Write a request with purpose, duration and options; Add an agenda; Send a calendar invite
+expl: **Template:** Subject: 15 minutes on [topic] – [day] 4 pm? Body: thank you for the call, purpose, benefit, two time options, invite attached.
+**Tips:** short duration (15-20 minutes); state what they will get; offer two options; send a calendar invite; confirm time zone if relevant.
+**Agenda line:** "We will cover (1) your current process, (2) a quick demo, (3) next steps."
+**Reminder:** day before.
+why: Specific requests get faster answers.
+ex: SDRs send invites immediately after agreement.
+demo: "Hi Mr Rao, thank you for your time today. I would like to show how reminders work for your two branches. Would Thursday at 4 pm or Friday at 11 am suit you? Invite attached."
+pro: "Would Thursday or Friday suit you?"|"The call will take 15 minutes."
+mist: Vague asks; Long meetings; No invite; No reminder
+best: Two options; Agenda; Invite; Reminder
+B: How long should a first meeting be? => 15-20 minutes.
+B: How many time options? => Two.
+B: What should the subject include? => Topic and time.
+B: What should follow agreement? => A calendar invite.
+B: When to send a reminder? => The day before.
+I: Write a subject line. => "15 minutes on fee reminders – Thu 4 pm?"
+I: What belongs in the agenda? => Current process, demo, next steps.
+I: Why state the benefit? => Gives a reason to attend.
+I: How do you handle time zones? => State them.
+I: How do you reschedule politely? => Offer new options.
+A: Request a meeting with a busy executive. => Keep it short, state the purpose in one line, offer two specific times and suggest a 15-minute slot.
+A: Reduce no-shows. => Reminder and easy join link.
+A: Write a request after a LinkedIn connection. => Reference the connection and a reason to meet, propose a short call and offer two time options.
+A: Handle a request to "send info instead". => Offer to send a concise summary and propose a short call to walk through it, so they can choose.
+A: Evaluate a request email. => Check that the purpose, duration and time options are clear and that the request is easy to accept.
+iv: Write a meeting request.|How do you get busy people to meet?
+asg: Write three meeting requests (first meeting, demo, proposal review).
+sol: Each has two time options, purpose and benefit.
+====
+id: 9.04
+title: Product Introduction Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: A product introduction explains who the product helps and why in a way a busy person can scan.
+obj: Structure an introduction email; Write benefit bullets; Add proof and a CTA
+expl: **Structure:** Subject → Who it is for → 3 benefit bullets (FAB style) → proof (true) → CTA.
+**Example:** Subject: Introducing BrightPay for [Centre]. Body: "BrightPay helps coaching centres collect fees on time. • Automatic reminders with payment links • Receipts sent to parents • Monthly dues report. Centres using it report [only if true]. Would a 15-minute demo help?"
+**Keep:** under 150 words; no attachments needed.
+**Tone:** clear, confident, not salesy.
+why: Introductions create understanding before meetings.
+ex: SaaS firms send intro emails after inbound enquiries.
+demo: Convert three features to benefit bullets and write the email.
+pro: "BrightPay helps coaching centres collect fees on time."|"Would a demo help?"
+mist: Feature lists; Exaggeration; Long attachments; No CTA
+best: Benefits first; Bullets; True proof; One CTA
+B: What does the intro email explain? => Who the product helps and why.
+B: How many bullets? => About three.
+B: What should proof be? => True.
+B: Should it be long? => No.
+B: What ends the email? => A CTA.
+I: Convert "cloud-based" to a benefit bullet. => Access from anywhere.
+I: Why avoid attachments? => Keep it light.
+I: What tone fits? => Clear and confident.
+I: How do you personalise? => Mention their business.
+I: How do you measure results? => Reply rate.
+A: Write an intro for two audiences. => Write one version for an owner stressing control and revenue and another for a manager stressing time saved, each with its own three bullets.
+A: Add a testimonial ethically. => Use real with permission.
+A: Edit a feature-heavy email. => Convert each feature into a benefit bullet, cut the list to the three most relevant and add one proof line and one call to action.
+A: Plan a three-email intro series. => Send an introduction first, a value email with a checklist next and a short case or testimonial third, each with its own ask.
+A: Evaluate an intro email. => Check that it states who the product is for, gives three clear benefits, contains true proof and has a single next step.
+iv: Write a product introduction email.|How do you explain benefits in writing?
+asg: Write an intro email for a product with three benefit bullets and one CTA.
+sol: Email is under 150 words and benefits are customer-focused.
+====
+id: 9.05
+title: Proposal Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: The proposal email delivers the offer and sets the next step. It should summarise the offer so it can be read without opening the attachment.
+obj: Write a proposal email with summary and CTA; Highlight validity and next step; Follow up
+expl: **Template:** Subject: Proposal – [Product] for [Company] (valid till [date]). Body: thanks, summary (needs, plan, price, inclusions, start date), next step with date, offer to answer questions.
+**Example:** "Hi Mr Rao, attached is the proposal we discussed. Summary: Standard plan for two branches at ₹3,499 a month, setup included, go-live 1 January, valid till 20 December. To proceed, reply 'approved' or let us speak on Friday at 11. Happy to answer any questions."
+**Check:** numbers, names, attachments, validity.
+**Follow up:** call within 24-48 hours.
+why: Clear summaries speed decisions.
+ex: Vendors send proposals as PDFs with email summaries.
+demo: Write the email for a three-option proposal and recommend one.
+pro: "To proceed, reply approved."|"Happy to answer any questions."
+mist: No summary; Wrong numbers; No next step; No follow-up
+best: Summarise; Check; Date the next step; Follow up
+B: What should a proposal email include? => Summary, price, validity and next step.
+B: When to follow up? => 24-48 hours.
+B: What should the subject include? => Product, company and validity.
+B: Why check numbers? => Errors harm trust.
+B: Should the email repeat the whole proposal? => No, summarise.
+I: Write a next-step line. => "Let us speak Friday at 11."
+I: How do you present options? => Recommend one.
+I: What if they ask for changes? => Update and resend.
+I: How do you record it? => CRM.
+I: Why mention validity? => Creates clarity.
+A: Write a proposal email for a multi-stakeholder deal. => Add a short summary for each stakeholder's concern, such as ROI for finance and ease for users, and address the email to the champion with the buyer copied.
+A: Handle a late reply. => Follow up politely, ask whether they need clarification and propose a short call to review the proposal.
+A: Include a discount ethically. => State the discount clearly within your approved limit, explain what the customer gives in return and put it in writing.
+A: Compare email proposal with a meeting. => Send the email for a written record and combine it with a short meeting to discuss the proposal and answer questions.
+A: Evaluate for completeness. => Check that it contains needs, the solution, price, validity, terms, a next step with a date and correct names and numbers.
+iv: How do you send a proposal?|What do you do after sending?
+asg: Write a proposal email with three options and a follow-up message.
+sol: Emails contain a clear summary, validity and next step.
+====
+id: 9.06
+title: Thank-You and Recap Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: A thank-you email after a call or meeting shows professionalism and fixes the next steps in writing.
+obj: Write a recap with decisions and owners; Send within 24 hours; Keep it brief
+expl: **Template:** Subject: Thank you, [Name] – summary and next steps. Body: thanks; 3 bullets of what you heard; next steps with owners and dates; attachment if promised.
+**Example:** "Thank you for your time today. Summary: (1) You use Excel for fees; (2) You need reminders; (3) You want a demo for two branches. Next steps: I will send the quotation by Wednesday; we speak Friday at 11."
+**Why:** prevents misunderstandings and proves you listened.
+**Track:** tasks in CRM.
+why: Recaps keep deals moving.
+ex: Account executives send recaps after every call.
+demo: Write a recap for a discovery call.
+pro: "Thank you for your time today."|"Please correct me if I misunderstood."
+mist: Late recaps; Long recaps; Missing dates; Forgetting attachments
+best: Within 24 hours; Bullets; Owners and dates; Invite corrections
+B: When should you send a recap? => Within 24 hours.
+B: What should it include? => Summary and next steps.
+B: Should it be long? => No.
+B: Why invite corrections? => To confirm understanding.
+B: Where do you log it? => CRM.
+I: Write three summary bullets. => As in the example.
+I: Why include owners? => Accountability.
+I: What if you promised an attachment? => Attach it.
+I: How do you thank after a demo? => Mention one specific point.
+I: How do you thank a referrer? => Specific appreciation.
+A: Write a recap for a call with two stakeholders. => Write separate bullets for each stakeholder's needs, list shared actions with owners and dates and send to both.
+A: What if the customer disagrees with your recap? => Thank them for the correction, update the recap and CRM notes and adjust the proposal if needed.
+A: Create a recap template. => Use fields for thanks, three summary bullets, next steps with owners and dates, attachments and an invitation to correct.
+A: Evaluate a recap for clarity. => Check that it is brief, accurate, specific about actions and uses plain language.
+A: Link recap to CRM tasks. => Convert each action in the recap into a dated CRM task linked to the deal.
+iv: How do you follow up after a call?|Why send a recap?
+asg: Write three recap emails for different calls.
+sol: Each is brief with owners and dates.
+====
+id: 9.07
+title: Replying to Customer Objections in Writing
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: Written objection replies must be calm, empathic and clear. You have time to think, so use it.
+obj: Reply to price, competitor and timing objections; Keep a calm tone; Add a next step
+expl: **Price:** "Thanks for being open about budget. Could you share the range you had in mind? I can also show a smaller plan or the time-saving numbers for [Company]."
+**Competitor:** "That is a good tool. If helpful, I can show where we differ on [feature]. No obligation."
+**Not now:** "Understood. May I check back in [month]? I will send one useful note until then."
+**Structure:** thank → acknowledge → clarify or answer → next step.
+**Avoid:** defensive language, long arguments, unproven claims.
+**Check:** facts, tone, offer authority.
+why: Written replies are saved and shared, so they must be careful.
+ex: B2B negotiations often happen by email.
+demo: Reply to "Your competitor is cheaper."
+pro: "Thank you for sharing that."|"Could we compare what is included?"
+mist: Defensiveness; Emotion; Unapproved offers; Long replies
+best: Thank; Acknowledge; Clarify; Step
+B: What is the structure? => Thank, acknowledge, clarify, next step.
+B: Should you be defensive? => No.
+B: Should offers be approved? => Yes.
+B: How long should replies be? => Short.
+B: What do you check before sending? => Facts and tone.
+I: Reply to "Too expensive." => Ask range and offer options.
+I: Reply to "Send details." => Ask what to include.
+I: Reply to "We use X." => Ask how it works.
+I: Reply to "Need time." => Set a date.
+I: Reply to "Not interested." => Thank and ask to check later.
+A: Write a calm reply to an angry objection email. => Acknowledge, facts, next step.
+A: Handle multiple objections in one email. => Address trust and risk concerns first, then cost, keeping each answer short and ending with a question or next step.
+A: When should you switch to a call? => Complex or emotional topics.
+A: Evaluate tone in your reply. => Read the draft aloud, remove defensive wording and make sure the tone is calm, respectful and factual.
+A: Keep a library of replies. => Save approved replies as templates by objection type and review them regularly using real outcomes.
+iv: How do you handle objections by email?|Write a reply to a price objection.
+asg: Write email replies to five objections.
+sol: Each is calm, short and offers a next step.
+====
+id: 9.08
+title: Re-engagement Emails
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: Leads that went quiet can return if you reach out with something new. Re-engagement should be respectful and relevant.
+obj: Write a re-engagement email; Reference past context; Offer a new reason to talk
+expl: **Template:** Subject: Still looking at fee automation? Body: reference the earlier conversation, share a real update, ask a simple question, easy opt-out.
+**Triggers:** new feature, new case, seasonal need, company news.
+**Frequency:** do not over-contact.
+**Segment:** cold leads vs lost deals.
+**Measure:** reply and reactivation rate.
+why: Old leads cost less to re-engage.
+ex: SaaS teams run win-back campaigns.
+demo: "Hi Mr Rao, we spoke in September about fee reminders. Since then we added reports in regional languages. Would it be worth a quick look? If not, no problem."
+pro: "Since we last spoke, we have added..."|"If it is not relevant, no problem."
+mist: Generic blasts; False updates; Over-contact; No opt-out
+best: Real reason; Short; Easy opt-out; Segment
+B: What is re-engagement? => Reconnecting with quiet leads.
+B: What should you reference? => Past conversation.
+B: What must the update be? => Real.
+B: What should you include? => An easy opt-out.
+B: How often? => Sparingly.
+I: Write a subject line. => "Still looking at fee automation?"
+I: What triggers re-engagement? => New feature or event.
+I: How do you segment? => By stage and time.
+I: How do you measure success? => Reactivation rate.
+I: What if no reply? => Close the loop.
+A: Write a win-back email for a lost deal. => Acknowledge why the deal was lost, share a relevant update and ask whether it makes sense to revisit.
+A: Plan a quarterly nurture. => Plan one useful message each quarter, such as a tip or case, with a soft check-in at the end.
+A: Respect opt-outs in campaigns. => Check the suppression list before every campaign and exclude anyone who asked to stop.
+A: Evaluate reactivation results. => Measure the share of re-engaged leads who reply or book meetings and compare by segment and message.
+A: Prioritise leads to re-engage. => Prioritise leads with higher value, a clear earlier interest or a new trigger.
+iv: How do you revive cold leads?|Write a re-engagement email.
+asg: Write two re-engagement emails for different segments.
+sol: Each references context and offers a real update.
+====
+id: 9.09
+title: WhatsApp Follow-ups
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: WhatsApp suits quick, short follow-ups when the customer has agreed to be contacted there.
+obj: Write permission-based WhatsApp messages; Keep them short; Respect opt-outs
+expl: **After a call:** "Hello [Name], this is Neha from BrightPay. As promised, here is the demo link: [link]. Is [day] 4 pm still good?"
+**Reminder:** "Hi [Name], a quick reminder of our call tomorrow at 4 pm. Reply 'reschedule' if needed."
+**Opt-out reply:** "Understood, I will not message again. Thank you."
+**Rules:** permission first; introduce yourself; one request; business hours; no mass forwards.
+**Business tools:** catalogue, quick replies, labels.
+**Log** in CRM.
+why: Quick channel with high response if used well.
+ex: Small businesses use WhatsApp Business for orders.
+demo: Write three messages for a demo flow.
+pro: "As promised, here is the link."|"Reply 'reschedule' if needed."
+mist: No permission; Long text; Late hours; No opt-out handling
+best: Permission; Short; Hours; Log
+B: Do you need permission? => Yes.
+B: Should you introduce yourself? => Yes.
+B: How long should messages be? => Short.
+B: What do you do on "stop"? => Stop and record.
+B: What tools help? => Quick replies.
+I: Write a reminder message. => As in the example.
+I: When to switch to a call? => Complex topics.
+I: How do you avoid spam? => Relevance and limits.
+I: What hours? => Business hours.
+I: How do you log chats? => CRM note.
+A: Write a three-message sequence. => Send a link after the call, a reminder the day before and a thank-you with a summary and next step after the meeting.
+A: Handle a customer who prefers email. => Respect their preference, switch to email and keep WhatsApp for logistics only if they agree.
+A: Use labels to organise. => Use labels such as hot, warm and follow-up to filter chats and decide who to reply to first.
+A: Compliance review. => Confirm permission, a clear sender identity, honest content and a way to stop messages.
+A: Evaluate reply rates. => Compare reply and meeting rates with email for the same stage to learn when to use each channel.
+iv: How do you use WhatsApp to follow up?|What are its rules?
+asg: Write five WhatsApp messages for the stages of a deal.
+sol: Messages are short and permission-aware.
+====
+id: 9.10
+title: LinkedIn Outreach Messages
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: LinkedIn messages are short and personal. The first message builds a connection; a pitch comes later if at all.
+obj: Write connection notes and follow-ups; Add value; Avoid spam
+expl: **Connection note (under 300 characters):** "Hi [Name], I work with coaching centres on fee collection. Would love to connect and learn how [Centre] handles it."
+**After acceptance:** "Thanks for connecting! Quick question: how do you track late fees today? Happy to share a short checklist if useful."
+**Follow-up:** "Sharing a 2-minute video on how centres reduce reminders. If useful, I can set up a short chat."
+**Rules:** relevant, brief, no copy-paste walls, follow platform rules.
+**Measure:** acceptance and reply rates.
+why: LinkedIn opens doors to decision-makers.
+ex: B2B sellers combine LinkedIn with email.
+demo: Write the three messages for a product.
+pro: "Would love to connect."|"Happy to share a short checklist."
+mist: Pitch in the first message; Generic notes; Mass automation; Ignoring replies
+best: Personal; Brief; Value; Compliant
+B: How long should a connection note be? => Under 300 characters.
+B: Should you pitch first? => No.
+B: What do you send after acceptance? => A thank-you and question.
+B: What should you follow rules of? => Platform terms.
+B: What do you measure? => Acceptance and reply rates.
+I: Write a connection note. => As in the example.
+I: Why add value? => Builds trust.
+I: How do you personalise? => Mention their company.
+I: What if they do not reply? => Wait, try another channel.
+I: How do you log? => CRM.
+A: Plan a four-message LinkedIn sequence. => Connect, thank, value, ask.
+A: Handle a rude reply. => Stay calm, thank them, do not argue and end the conversation politely.
+A: Compare LinkedIn and email. => LinkedIn suits short, personal first touches and research, while email suits longer details and documents.
+A: Evaluate your notes. => Check that each note references something specific, avoids pitching and is under the character limit.
+A: Avoid platform penalties. => Follow platform rules on limits and automation, avoid spam and use accurate profile information.
+iv: How do you message prospects on LinkedIn?|Write a connection note.
+asg: Write a connection note, a thank-you and a value follow-up for a product.
+sol: Messages are short, personal and non-pushy.
+====
+id: 9.11
+title: Subject Lines, CTAs, Tone and Concise Writing
+level: 09-BUSINESS-EMAIL-AND-WRITING
+intro: Four writing skills decide whether messages get read and answered: subject lines, calls to action, tone and concision.
+obj: Write effective subject lines; Craft one clear CTA; Use a professional tone; Edit for concision
+expl: **Subject lines:** 3-7 words, specific, honest, personal. Good: "Late fees at Greenfield – 15 minutes?" Bad: "URGENT!!! Offer!!!"
+**CTAs:** one ask, easy, specific: "Would Thursday at 4 pm work?" not "Let me know your thoughts."
+**Tone:** polite, direct, human; match formality; avoid pressure and jargon.
+**Concision:** one idea per paragraph, 120 words for cold emails, bullets for lists, cut "just", "I hope this email finds you well".
+**Checklist:** name spelled right, facts, attachment, opt-out, proofread.
+**Before/after:** 45-word vague intro versus 24-word direct version with an ask.
+why: These skills lift reply rates without extra effort.
+ex: Teams A/B-test subject lines.
+demo: Before: "Dear Sir, I hope you are doing well. I am writing to inform you about our company which provides many services." After: "Hi Mr Rao, many schools lose hours chasing fees. BrightPay automates reminders. Could I show you a 15-minute demo on Thursday?"
+pro: "Could I show you a 15-minute demo on Thursday?"|"Here is a short checklist."
+mist: Deceptive subjects; Multiple CTAs; Heavy jargon; Long intros
+best: Specific subject; One CTA; Warm tone; Short
+B: How long should a subject be? => About 3-7 words.
+B: How many CTAs? => One.
+B: What tone? => Polite and direct.
+B: Name a bad subject. => "URGENT!!! Offer!!!"
+B: Why proofread? => Credibility.
+I: Rewrite "Hello" as a subject. => A specific one.
+I: Turn "Let me know" into a CTA. => "Would Thursday at 4 pm work?"
+I: Shorten a 100-word paragraph. => Three bullets.
+I: When to use WhatsApp rather than email? => Quick, permitted follow-ups.
+I: What is the risk of fake "Re:" subjects? => Deception.
+A: A/B test two subjects. => Split a list in two, change only the subject, send at the same time and compare reply rates after enough sends.
+A: Rewrite an angry email calmly. => State the facts neutrally, acknowledge the concern, offer a fix with a time and remove emotional language.
+A: Create a checklist for your team. => List items such as clear subject, one CTA, correct names, honest claims, opt-out and proofreading.
+A: Edit a long email by 40 percent. => Delete greetings and filler, merge repeated points, turn paragraphs into bullets and keep only the necessary facts.
+A: Choose tone for a CEO versus a clerk. => Use a formal, brief tone with outcomes for a CEO and a friendly, practical tone with steps for an operational colleague.
+iv: How do you write subject lines?|What makes an email effective?
+asg: Write ten subject lines, five CTAs and shorten three long messages.
+sol: Subjects are specific and honest; CTAs are single and concrete; edits are shorter and clear.

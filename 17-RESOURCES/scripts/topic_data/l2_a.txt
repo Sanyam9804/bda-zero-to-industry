@@ -1,0 +1,541 @@
+id: 2.01
+title: English Communication Fundamentals
+level: 02-COMMUNICATION-SKILLS
+intro: Clear English means being understood the first time. You do not need fancy words; you need short, correct, well-paced sentences that a customer can follow on a phone line.
+obj: Speak and write in short clear sentences; Control pace, pauses and pronunciation of key business words; Build a 4-week daily practice habit
+expl: **Four pillars of clear business English**
+1. Clarity: one idea per sentence, about 10-20 words. "We help coaching centres collect fees on time."
+2. Pace: about 120-140 words per minute. Slow down for names, numbers, dates and prices.
+3. Pronunciation: stress the key word, finish the ends of words (fees, dates), say numbers digit by digit for phone numbers.
+4. Politeness: could, would, may, please, thank you.
+**Typical issues for Indian learners and fixes**
+- Translating word for word: say "I have a question", not "I am having a doubt".
+- Dropping articles: "the demo", "a plan".
+- Fillers (like, actually, you know): replace with a silent pause.
+**The 4-week habit:** Week 1 - read aloud 10 minutes daily and record. Week 2 - add 5 new business words daily. Week 3 - speak for 2 minutes on a topic with no fillers. Week 4 - record a mock call and self-score.
+why: Customers judge your competence by how clearly you speak. Unclear speech makes them repeat questions, lose patience or say "send details" to end the call.
+ex: Customer-support and inside-sales teams in Indian IT and telecom firms coach new hires on short sentences, slower pace and neutral phrases before putting them on live calls.
+demo: Before: "Sir, I am telling you that we are having many offers which can benefit you in your business." After: "Sir, we have three offers. They may help your business." The second version has two sentences of 6 and 5 words and one clear action.
+pro: "Let me explain in simple words."|"Could you please repeat that? I want to be sure I understood."
+mist: Very long sentences with many "which" and "that"; Speaking fast when nervous; Using fancy words wrongly; Filling silence with "um" and "actually"
+best: Record yourself three times a week; Learn phrases, not only words; Read one business article aloud daily; Ask a friend to flag fillers
+B: What is a comfortable speaking pace for calls? => About 120-140 words per minute, slower for numbers and names.
+B: How long should a call sentence be? => Roughly 10-20 words, with one idea.
+B: Give one polite phrase for asking someone to repeat. => "Could you please repeat that?"
+B: What can replace a filler word? => A short silent pause.
+B: Why record yourself? => You hear pace, fillers and pronunciation mistakes that you do not notice while speaking.
+I: Correct "I am having a doubt." => "I have a question." (or "I have a doubt" is understood but less natural.)
+I: How do you say the number 90000 10001 on a call? => Digit by digit in groups: nine-zero-zero-zero-zero, one-zero-zero-zero-one.
+I: Why do fillers hurt credibility? => They suggest uncertainty and distract from the message.
+I: Rewrite "Kindly do the needful" more clearly. => "Please send the signed form by Friday."
+I: What is stress in a sentence and why does it matter? => Emphasising the key word, which tells the listener what matters most.
+A: Design a 4-week plan for someone who struggles with fluency. => Daily reading aloud, shadowing recorded calls, weekly self-review and one live practice partner, with measurable goals such as fillers per minute.
+A: How do you adjust English for a customer who prefers Hindi or a regional language? => Ask preference politely, switch if you can do so professionally, and keep terms and numbers clear.
+A: A customer says "I did not understand." What do you do? => Stay calm, apologise lightly, simplify, use an example, check understanding.
+A: How can you measure improvement objectively? => Words per minute, fillers per minute, customer repeat requests, and rubric scores on recordings.
+A: Rewrite a 40-word pitch into three short sentences. => Split by idea: who you help, what problem, what solution; remove duplicated words.
+iv: How would you rate your English and what are you doing to improve it?|Please explain our product in two short sentences.
+asg: Record a 2-minute talk called "My day" and a 2-minute explanation of any product. Count fillers and long sentences, then re-record and compare.
+sol: A good answer lists the number of fillers in both recordings (the second should be lower), shows rewritten long sentences, and names one daily habit to continue.
+====
+id: 2.02
+title: Professional Vocabulary
+level: 02-COMMUNICATION-SKILLS
+intro: Precise business vocabulary lets you sound credible without sounding complicated. This topic teaches 40 core words and how to use them in context.
+obj: Use 40 core business words correctly; Replace weak or slang words with professional ones; Build a personal word bank
+expl: **Groups of words**
+- Meeting words: agenda, minutes, reschedule, convenient, confirm.
+- Sales words: lead, prospect, demo, proposal, quotation, validity, objection, pipeline, target.
+- Money words: budget, invoice, margin, discount, instalment, subscription, renewal.
+- Relationship words: stakeholder, decision-maker, requirement, expectation, commitment, follow-up.
+**Replace weak words**
+| Weak | Better |
+|---|---|
+| cheap | affordable, economical |
+| problem | challenge, issue |
+| tell | share, explain |
+| ok | certainly, understood |
+| ASAP | by 5 pm today |
+**Memorise with sentences, not lists:** "The quotation is valid for 15 days." "Could we reschedule the demo to Thursday?"
+**Indian-English phrases:** "do the needful", "revert back", "prepone" are common locally; in international contexts prefer "please do this", "reply", "move earlier".
+why: Accurate words reduce misunderstanding, especially in proposals, invoices and meeting summaries.
+ex: Quotes and proposals from vendors use terms such as scope, validity and deliverables so both sides know exactly what is included.
+demo: Customer asks "What is validity?" BDA: "Validity means how long this price is guaranteed. This quotation is valid until 20 December."
+pro: "May I confirm the timeline and the key requirements?"|"Please find the proposal attached; it is valid for 15 days."
+mist: Using slang with customers; Using big words wrongly; Mixing up quote, proposal and invoice; Using the same weak word repeatedly
+best: Learn five words a day with example sentences; Revise yesterday's words first; Use new words in emails; Keep a notebook or flashcards
+B: What does "agenda" mean? => A list of topics to be covered in a meeting.
+B: What is a quotation? => A document stating the price and terms for a product or service.
+B: What does "reschedule" mean? => To move something to a new time.
+B: Give a professional word for "cheap". => Affordable or economical.
+B: What is a stakeholder? => A person with an interest in or influence on a decision.
+I: Difference between quotation and invoice. => A quotation offers a price before purchase; an invoice requests payment after or at sale.
+I: Use "milestone" in a sentence. => "The first milestone is completing data import by 15 January."
+I: What is a decision-maker? => The person with authority to approve the purchase.
+I: Replace "ASAP" in an email. => "I will send it by 5 pm today."
+I: What does "eligible" mean? => Meeting the conditions needed to qualify.
+A: Write a five-line email using agenda, confirm, convenient, proposal and validity. => Accept natural emails that use all five words correctly.
+A: Explain "scope" to a customer who is confused. => "Scope means exactly what is included in the service, such as setup and training, and what is not."
+A: How do you avoid sounding artificial when using new words? => Use words you are sure of, in short sentences, and match the customer's level.
+A: Build a 30-word bank for your target industry. => Words with meanings and example sentences.
+A: A customer uses "revert" differently. How do you respond? => Clarify politely and use plain alternatives.
+iv: What business words do you use daily?|Explain the difference between a lead and a prospect.
+asg: Create 30 flashcards (word, meaning, example sentence) from the word list and quiz a friend.
+sol: Each flashcard has a correct meaning and a sentence that fits a sales context; the friend quiz score is logged.
+====
+id: 2.03
+title: Grammar for Business Communication
+level: 02-COMMUNICATION-SKILLS
+intro: Grammar errors in emails, proposals and calls make you look careless. This topic focuses on the 10 rules that matter most for a BDA.
+obj: Use the key tenses correctly; Fix the most common errors; Form polite requests
+expl: **The 10 rules**
+1. Present simple for facts: "Our app sends reminders."
+2. Present continuous for now: "I am sending the quotation."
+3. Past simple for finished time: "I called you yesterday."
+4. Present perfect for recent results: "We have helped 200 centres."
+5. Future: "I will call at 4 pm." / "We are going to launch next month."
+6. Subject-verb agreement: "The price is...", "The features are..."
+7. Articles: a/an for one general item, the for a specific one.
+8. Prepositions: at 5 pm, on Monday, in December.
+9. Polite requests: could/would/may + please.
+10. Avoid common errors: "discuss about" (wrong) → "discuss"; "I am agree" → "I agree"; "Which time you are free?" → "What time are you free?"
+**Edit loop:** write, read aloud, cut extra words, check tense, check names and numbers.
+why: Errors in a proposal can change meaning (for example wrong dates) and reduce trust.
+ex: Banks and insurers check customer letters for correct grammar and clear tense before sending.
+demo: Before: "I have called you yesterday and discussed about our offer. Which time you are free?" After: "I called you yesterday and discussed our offer. What time are you free?"
+pro: "Could you please share your email ID?"|"I have sent the proposal; please let me know if you have any questions."
+mist: Mixing tenses; Missing articles; Using "will" for scheduled facts incorrectly; Overusing passive voice
+best: Learn patterns not rules; Keep an error log; Read emails aloud; Use a grammar checker but think for yourself
+B: Correct: "He have called." => "He has called."
+B: Past simple of "send". => Sent.
+B: Choose a/an/the: "___ offer is valid till Friday." => The offer (specific offer).
+B: Make polite: "Give me your number." => "Could you please give me your number?"
+B: Plural of "is". => Are.
+I: Use present perfect in a sentence. => "We have onboarded 50 customers this year."
+I: Fix "I am agree with you." => "I agree with you."
+I: Fix "discuss about the price". => "discuss the price."
+I: Difference between "at 5 pm" and "in the evening". => "At" for exact times; "in" for parts of the day.
+I: Rewrite in active voice: "The proposal was sent by me." => "I sent the proposal."
+A: Correct a paragraph with five errors (given by your trainer). => Accept corrections to tense, agreement, articles and prepositions.
+A: Explain when to use "will" and "going to". => "Will" for instant decisions or promises; "going to" for plans already made.
+A: Write two conditional sentences for negotiation. => "If you sign today, we will start next week." "If you commit for a year, I can include training."
+A: How do you keep a personal error log? => Record the wrong sentence, the correction, the rule and practise it weekly.
+A: How do you balance grammar perfection with speaking fluency? => Prioritise understanding on calls; edit carefully in writing.
+iv: Can you correct this sentence?|How do you check your emails before sending?
+asg: Write 10 business sentences using different tenses and polite forms; then swap with a partner for correction.
+sol: Sentences use the right tense with correct agreement; partner corrections are applied and logged in the error log.
+====
+id: 2.04
+title: Sentence Formation
+level: 02-COMMUNICATION-SKILLS
+intro: A clear sentence has a subject, a verb and one main idea. Good sentence construction is the base for clear calls, emails and proposals.
+obj: Build Subject-Verb-Object sentences; Combine and split sentences; Avoid fragments and run-ons
+expl: **Core pattern:** Subject + Verb + Object (+ detail). "We + send + reminders + to parents."
+**Combining ideas:** use and, but, because, so. "Parents forget, so we send reminders."
+**Splitting long sentences:** find each idea, give it its own sentence.
+**Fragments:** incomplete sentences such as "Because of the price." Fix: "The customer hesitated because of the price."
+**Run-ons:** two sentences joined without punctuation. Fix with a full stop or conjunction.
+**Active over passive:** "I sent the proposal" is clearer than "The proposal was sent".
+**Main point first:** "The demo is on Thursday at 4 pm. It will take 15 minutes."
+why: Short, clear sentences reduce errors and make you sound confident.
+ex: Product pages and WhatsApp catalogues use short benefit sentences so customers can scan quickly.
+demo: Long: "Our software which is cloud-based and which has many features can be used by schools which want to reduce time spent on fee collection." Split: "Our software is cloud-based. Schools use it to collect fees faster."
+pro: "We offer a free demo."|"I will send the details today."
+mist: Ending with prepositions awkwardly; Chains of "which"; Fragments in emails; Writing as you speak without editing
+best: Put the key point first; Use verbs; Cut words like "very" and "actually"; Read aloud
+B: What is the S-V-O pattern? => Subject, verb, object.
+B: What is the subject in "We offer a free demo"? => We.
+B: Give an example of a fragment. => "Because of the price."
+B: How many ideas per sentence? => One main idea.
+B: Name two words for joining ideas. => And, but, because, so.
+I: Fix the run-on: "I called you you did not answer." => "I called you, but you did not answer."
+I: Rewrite in active voice: "The call was made by me." => "I made the call."
+I: Why put the main point first? => The reader gets the key message immediately.
+I: Rewrite "It is requested that you submit the documents." => "Please submit the documents."
+I: Shorten: "At this point in time, we are in the process of reviewing." => "We are reviewing it now."
+A: Split a 45-word sentence into three sentences. => Accept three clear sentences with all ideas.
+A: Write a benefit sentence for a payroll app. => "Our app prepares payslips in minutes, so your team avoids month-end errors."
+A: Rewrite a rambling voicemail into 3 short sentences. => Name and company, reason, number and next step.
+A: Explain parallel structure in lists. => Keep items in the same grammatical form: "reduce cost, save time, improve accuracy".
+A: Edit an email to cut 30 percent of the words. => Remove filler and repeat ideas.
+iv: Please explain our product in two sentences.|How do you make your emails concise?
+asg: Rewrite five long, messy sentences from sample emails and explain each change.
+sol: Rewrites are shorter, keep the meaning, and explanations cite the rule used (split, active voice, main point first).
+====
+id: 2.05
+title: Active Listening
+level: 02-COMMUNICATION-SKILLS
+intro: Listening is the most valuable sales skill. Active listening means giving full attention, confirming what you heard and asking follow-up questions.
+obj: Use the Hear-Pause-Paraphrase-Probe loop; Notice emotions and hesitation; Take effective notes
+expl: **The loop**
+1. Hear: focus completely; no multitasking.
+2. Pause: wait one second after they finish.
+3. Paraphrase: "So you track fees on paper and parents often pay late, correct?"
+4. Probe: "Which part takes the most time?"
+**Listen for:** numbers (hours, rupees), emotion words (frustrated, worried), repeated topics, and what is not said.
+**Notes:** capture need, numbers, names, decision process and promised next step.
+**Talk ratio target:** customer speaks 60-70 percent in discovery.
+**Common blockers:** planning your answer, jumping to solutions, distractions, judging.
+why: Customers feel respected when listened to, and you learn what to offer.
+ex: Insurance advisors who ask about family situation and listen carefully recommend better plans and receive more referrals.
+demo: Customer: "We lose many leads because the website form is slow." BDA: "So the slow form is costing you leads. How many do you think you lose per week?"
+pro: "Let me make sure I understood."|"What happens when that occurs?"
+mist: Interrupting; Finishing the customer's sentences; Taking no notes; Answering a question the customer did not ask
+best: Silence after your question; Paraphrase key facts; Summarise before pitching; Review recordings for talk ratio
+B: What are the four steps of the listening loop? => Hear, pause, paraphrase, probe.
+B: Why pause before replying? => It avoids interrupting and shows respect.
+B: What is paraphrasing? => Restating what you heard in your own words.
+B: Name one listening mistake. => Interrupting.
+B: What should you note down? => Needs, numbers, names and next steps.
+I: Paraphrase: "Our team is overloaded with follow-ups." => "So follow-ups are taking too much of your team's time; is that right?"
+I: What is a good talk ratio in discovery? => Customer talks 60-70 percent.
+I: How do you detect emotion on the phone? => Tone, pace, word choice, sighs and pauses.
+I: Why summarise before pitching? => It proves you listened and aligns the pitch.
+I: How do you handle silence from the customer? => Wait a few seconds, then gently invite: "Take your time."
+A: A customer is angry and talking fast. How do you listen? => Let them finish, acknowledge feelings, take notes, then clarify facts.
+A: How do you uncover hidden needs? => Ask "why" gently twice and listen for repeated concerns.
+A: Evaluate a call recording for listening quality. => Count interruptions, paraphrases, probing questions and talk ratio.
+A: How do you listen in a group meeting? => Note each person's concern and check them by name.
+A: Design a weekly listening drill. => Shadow a recorded call, summarise it in 3 lines, compare with a partner.
+iv: How do you show that you are listening?|Tell me about a time you listened to understand a problem.
+asg: Run a 5-minute discovery role-play and include three paraphrases and two probing questions; have the partner score you.
+sol: The scored sheet shows at least three accurate paraphrases, two follow-up probes, low interruption count and a talk ratio near 30 percent for the BDA.
+====
+id: 2.06
+title: Speaking Confidently
+level: 02-COMMUNICATION-SKILLS
+intro: Confidence is mostly preparation, breath and pace. It can be trained like a physical skill.
+obj: Control pace and volume; Use pauses and tone variation; Reduce nervousness before calls
+expl: **Voice skills**
+- Breathing: slow breath from the stomach before a call.
+- Pace: slightly slower than normal conversation.
+- Pitch: end statements with a falling tone (avoid "upspeak").
+- Volume: clear, not loud.
+- Pauses: after key points and numbers.
+**Physical:** sit or stand upright; smiling changes tone; keep water nearby.
+**Preparation:** rehearse the first 20 seconds until automatic.
+**Nervousness:** it is normal; label it as energy; shake hands, breathe, then start.
+**After mistakes:** pause, correct, continue.
+why: Customers follow a confident, calm voice and trust it more.
+ex: Contact centres run voice-warm-up routines before shifts.
+demo: Practise "Good morning, this is Neha from BrightPay" in three ways: rushed, flat, warm and steady. Record and pick the best.
+pro: "I will confirm that and revert by 4 pm."|"Let me take you through it step by step."
+mist: Mumbling; Rushing; Rising tone on statements; Apologising excessively
+best: Warm-up for 2 minutes; Rehearse openings; Record calls; Stand during calls
+B: What helps reduce nervousness? => Preparation and slow breathing.
+B: What is upspeak? => Making statements sound like questions with a rising tone.
+B: Where should you pause? => After key points and numbers.
+B: Does a smile affect your voice? => Yes, it makes the tone warmer.
+B: What posture is best? => Upright.
+I: How do you recover from stumbling? => Pause, restate and continue calmly.
+I: Why rehearse the opening? => It starts the call confidently.
+I: How can you vary tone? => Emphasise key words and change pace.
+I: What is the risk of speaking too fast? => Customers miss details and perceive nervousness.
+I: How can you practise voice quality daily? => Reading aloud and recording.
+A: Create a 5-minute pre-call routine. => Breathing, opening rehearsal, goal review, water, smile.
+A: How do you sound confident when you do not know the answer? => State what you know, promise to confirm and give a time.
+A: Compare two recordings for confidence. => Pace, pauses, fillers, tone.
+A: Handle a customer who is dismissive. => Stay steady, slow down and ask a question.
+A: Set measurable goals for confidence. => Fillers per minute, words per minute, rubric score.
+iv: How do you handle nervousness on calls?|Introduce yourself confidently in 20 seconds.
+asg: Record your opening three times, change one voice element each time, and choose the best with reasons.
+sol: Notes explain the effect of pace, pitch or pauses on clarity and warmth.
+====
+id: 2.07
+title: Telephone Etiquette
+level: 02-COMMUNICATION-SKILLS
+intro: On the phone, your voice and manners are your brand. Good etiquette lowers complaints and builds trust.
+obj: Follow a professional call flow; Handle hold, transfer, wrong numbers and voicemail; Respect customer preferences and rules
+expl: **Call flow**
+1. Prepare: quiet place, notes ready.
+2. Greet: "Good morning/afternoon".
+3. Identify: name and company.
+4. Permission: "Is this a good time?"
+5. Purpose: one sentence.
+6. Listen and note.
+7. Confirm next steps.
+8. Thank and close.
+**Hold:** "May I place you on hold for a moment?" Return within 30-60 seconds; thank them.
+**Wrong number:** apologise and end politely; remove from list.
+**Voicemail:** name, company, reason, number, 20 seconds.
+**Rules (awareness):** follow your company's calling hours and consent policy; respect Do-Not-Disturb and opt-outs; never hide who you are.
+**Do not:** eat, chew, argue, interrupt, or use speaker with background noise.
+why: Etiquette affects whether the customer is willing to talk now or later.
+ex: Banks and telecom operators script greetings, ID checks and closings to ensure consistency.
+demo: "Good afternoon, Mr Kapoor. This is Neha from BrightLearn. Is this a good time for two minutes?" ... "Thank you for your time. I will send the summary on WhatsApp by 5 pm."
+pro: "Thank you for waiting."|"I apologise for the interruption; I will call again at a better time."
+mist: No permission; Background noise; Rushing; Ending abruptly
+best: Quiet space; Headset; Smile; Notes ready; Confirm next steps
+B: What should you include in a greeting? => Greeting, your name and company.
+B: Why ask permission to talk? => It respects their time.
+B: What do you say before hold? => "May I place you on hold?"
+B: What should a voicemail contain? => Name, company, reason and number.
+B: Should you eat while on a call? => No.
+I: How do you handle a wrong number? => Apologise and end politely.
+I: What if the line is bad? => Offer to call back or switch to WhatsApp or email.
+I: Why confirm next steps? => So both sides know what happens next.
+I: What do you do if a customer asks to stop calling? => Apologise, confirm, mark in CRM and stop.
+I: How quickly should you return missed calls? => Same day.
+A: Handle an angry caller using etiquette. => Let them speak, apologise, ask for details, give timelines.
+A: Create a call-quality checklist. => Greeting, permission, listening, notes, closing, tone.
+A: A customer says "Do not call me again." Compose your reply. => "Understood; I will not call again. Thank you for telling me."
+A: Adapt etiquette for senior citizens. => Slow pace, clarity, patience.
+A: How do you handle two calls at once? => Politely ask one to hold or schedule callback.
+iv: How do you answer a business call?|What would you do if you called at an inconvenient time?
+asg: Record three practice calls and score each with the etiquette checklist.
+sol: Scores note specific fixes such as greeting clarity, permission asked and confirmed next step.
+====
+id: 2.08
+title: Professional Introductions
+level: 02-COMMUNICATION-SKILLS
+intro: The first 15 seconds decide whether the listener stays engaged. A good introduction is short, relevant and respectful.
+obj: Use the greeting-name-company-reason-permission formula; Adapt for calls, emails, meetings and LinkedIn; Introduce yourself as a fresher honestly
+expl: **Formula:** Greeting + Name + Company + Reason + Permission.
+- Call: "Good morning, I am Arjun from CloudBooks. I help shops manage GST billing. May I take two minutes?"
+- Email: subject + one-line intro + purpose + CTA.
+- Meeting: "I am Meera, a business development associate at Edubridge. Today I will walk you through..."
+- LinkedIn: short, personal, no pitch.
+**Fresher version:** "I am Neha, a business development associate at BrightPay. I recently trained in sales communication, Excel and CRM." Honesty builds credibility.
+**Adapt by audience:** senior people prefer brief and outcome-led; operational staff prefer practical detail.
+why: A clear introduction earns permission to continue and sets the tone.
+ex: SaaS SDRs start with role-relevant openers and mention one line of value.
+demo: Two versions for a CEO and an operations manager. CEO: "I help growing manufacturers reduce payroll effort; 90 seconds?" Ops: "I help teams capture shift attendance accurately; do you handle that?"
+pro: "Thank you for taking my call."|"I am calling because many centres like yours face late fees."
+mist: Over-long intro; Reading a script; No reason; Skipping permission
+best: 15 seconds; One benefit line; Smile; End with a question
+B: What is the introduction formula? => Greeting, name, company, reason, permission.
+B: How long should it be? => About 15 seconds.
+B: Why include the company? => So they know who you represent.
+B: What do you do after the introduction? => Ask a relevant question.
+B: Should freshers hide inexperience? => No, be honest and focus on what you can do.
+I: Write an introduction for a payroll app call. => "Good morning, I am Riya from TeamPayroll. We help companies cut payroll errors. May I take two minutes?"
+I: Adjust for an owner vs an accountant. => Owner: outcome and control; accountant: accuracy and time.
+I: How do you introduce yourself in an email? => One line with role and reason, then the point.
+I: What is a good LinkedIn note? => Short, personal, no hard pitch.
+I: What if the person interrupts your introduction? => Pause, answer their question, return to your purpose.
+A: Create three intros for call, email and meeting. => Each follows the formula with channel-specific changes.
+A: Rewrite a 60-second intro into 15 seconds. => Keep who, what, why, permission.
+A: How do you introduce yourself after a referral? => Mention the referrer's name first, with permission.
+A: Practise intros in different tones. => Record warm, neutral and rushed and compare.
+A: How do you adapt an intro for a gatekeeper? => State name, company and purpose and ask for the right person politely.
+iv: Please introduce yourself.|How would you introduce your company in 15 seconds?
+asg: Write and record five introductions for different audiences and score clarity and length.
+sol: Each intro is under 20 seconds with all five elements and clear audience adaptation.
+====
+id: 2.09
+title: Elevator Pitch
+level: 02-COMMUNICATION-SKILLS
+intro: An elevator pitch explains who you help, the problem, your solution and proof in about 30 seconds, then invites a conversation.
+obj: Write 10-, 30- and 60-second pitches; Use real proof; Adapt for different audiences
+expl: **Formula:** Who you help + problem + solution + proof + question.
+**10-second:** "I help coaching centres collect fees on time."
+**30-second:** "I help coaching centres cut fee-chasing. Many spend hours each month on reminders. Our app sends them automatically with a payment link, and centres using it spend less time on follow-up. Do you handle fees manually today?"
+**60-second:** add one customer example and what to do next.
+**Rules:** only claims you can prove; avoid jargon; end with a question; practise until natural.
+why: You may only get a few seconds with a prospect or an interviewer.
+ex: Founders pitch in 30 seconds at investor and customer events.
+demo: Product: a WhatsApp catalogue tool. "I help small shops sell on WhatsApp. Many lose orders because they answer slowly. Our tool shares a catalogue and takes orders automatically. Do you take orders on WhatsApp today?"
+pro: "We help X do Y so that Z."|"Would that help in your situation?"
+mist: Listing features; Unverified claims; Rambling; No question
+best: Benefit first; Real proof; Short; Practise aloud
+B: What are the parts of a pitch? => Who, problem, solution, proof, question.
+B: How long is an elevator pitch? => About 30 seconds.
+B: What should it end with? => A question.
+B: Must claims be true? => Yes.
+B: Why practise? => To sound natural.
+I: Shorten a 60-second pitch to 30 seconds. => Remove features and extra detail.
+I: Tailor for an owner vs a manager. => Owner: revenue; manager: workload.
+I: Add proof ethically. => Use a verified customer result with permission.
+I: Why avoid jargon? => It confuses and loses attention.
+I: How do you recover if interrupted? => Answer, then return to the thread.
+A: Write pitches for B2B and B2C versions of one product. => Different language and examples.
+A: Test your pitch with five people and collect feedback. => Note clarity and interest.
+A: Convert your pitch to a LinkedIn message. => Short, personal, soft question.
+A: Rework a feature-heavy pitch. => Lead with problem and benefit.
+A: Role-play a pitch to a sceptic. => Use proof and ask questions.
+iv: Give me a 30-second pitch of yourself.|Pitch me anything on your desk.
+asg: Write 10-, 30- and 60-second pitches for one product and record the 30-second one.
+sol: Pitches follow the formula, increase in detail, and contain only provable claims.
+====
+id: 2.10
+title: Asking Effective Questions
+level: 02-COMMUNICATION-SKILLS
+intro: Questions steer a conversation and reveal needs. The best BDAs ask fewer, better questions and listen to the answers.
+obj: Use open, closed, probing and clarifying questions; Avoid leading and stacked questions; Sequence questions logically
+expl: **Types**
+- Open: starts with how, what, why. "How do you track enquiries?"
+- Closed: yes/no or a fact. "Do you use software today?"
+- Probing: goes deeper. "Tell me more about that."
+- Clarifying: removes doubt. "When you say soon, which month?"
+- Leading (avoid): pushes the answer. "You would agree it is costly, right?"
+**Sequence:** situation → problem → impact → goal → decision process.
+**Rules:** one question at a time; wait for the answer; follow the answer; explain why you ask sensitive questions (like budget).
+why: Good questions let customers discover and state their own needs.
+ex: Consultative sellers prepare question banks per persona.
+demo: "How do you handle follow-ups now?" - "Notebook." - "What happens when one is missed?" - "We lose the student." - "How often?" - "Weekly."
+pro: "What would success look like for you?"|"Who else will be involved in this decision?"
+mist: Stacking three questions; Leading questions; Yes/no only; Interrupting answers
+best: Prepare 8-10 questions; One at a time; Silence after asking; Note answers
+B: Give an open question example. => "How do you collect fees today?"
+B: Give a closed question example. => "Do you use software?"
+B: What is a probing question? => A question that goes deeper.
+B: What is a leading question? => A question that suggests the answer.
+B: How many questions at once? => One.
+I: Turn "Do you like it?" into an open question. => "What do you like about it?"
+I: Why explain a budget question? => It reduces defensiveness.
+I: Write a clarifying question. => "When you say soon, do you mean this month?"
+I: Why wait after asking? => It lets the customer think and answer fully.
+I: How do you sequence questions? => Situation, problem, impact, goal, decision.
+A: Write 8 questions for a school-software discovery. => Cover process, issues, impact, goals, stakeholders, timeline.
+A: Fix a stacked question. => Split into separate questions.
+A: Use questions to handle an objection. => Ask what they compare with.
+A: Evaluate a recording for question quality. => Count open vs closed and follow-ups.
+A: Questions for a gatekeeper. => "Who handles fee collection?"
+iv: What questions do you ask a new prospect?|Give me an example of a probing question.
+asg: Build a 12-question discovery guide for a product and test it in a role-play.
+sol: Guide has logical flow and mixed question types; role-play shows follow-up questions based on answers.
+====
+id: 2.11
+title: Understanding Customer Needs
+level: 02-COMMUNICATION-SKILLS
+intro: Customers rarely state their real need at the start. Your job is to uncover the problem behind the request and its impact.
+obj: Separate stated and real needs; Quantify impact; Prioritise needs and confirm understanding
+expl: **Stated vs real:** "I want a cheaper plan" (stated) may mean "I must show savings to my director" (real).
+**Needs ladder:** Situation → Pain → Impact → Desired outcome → Priority.
+**Techniques:** ask why twice; ask for examples; ask for numbers; ask which matters most.
+**Confirm:** "So the priority is reducing late fees; second is easy reporting. Is that right?"
+**Document:** write needs in the CRM with the customer's words.
+why: Solutions fit only when needs are accurate; mismatched pitches lose deals.
+ex: Education counsellors ask about career goals before recommending courses.
+demo: Customer: "We need software." BDA: "What problem are you trying to solve?" "Late fees." "How much is late each month?" "About ₹80,000." "What would on-time payments mean?" "Better cash flow."
+pro: "What is the main outcome you want?"|"If you could fix one thing first, what would it be?"
+mist: Assuming; Pitching early; Ignoring priorities; Not recording needs
+best: Ask why; Quantify; Confirm; Document
+B: What is a stated need? => What the customer says they want.
+B: What is a real need? => The underlying reason or goal.
+B: Why quantify impact? => Numbers justify value.
+B: How do you confirm understanding? => Summarise and ask if it is correct.
+B: Where do you document needs? => CRM.
+I: Give an example of stated vs real need. => "Cheaper plan" vs "prove savings".
+I: Why ask which need matters most? => To prioritise the solution.
+I: How do you uncover hidden needs? => Ask why twice and listen for emotion.
+I: What is a needs ladder? => Steps from situation to priority.
+I: How do multiple stakeholders affect needs? => Each has different needs to address.
+A: Customer says "no budget". Explore. => Ask about priorities and the cost of not solving the problem.
+A: Create a needs-analysis template. => Fields: situation, pain, impact, goal, priority, stakeholders.
+A: Distinguish must-have from nice-to-have. => Ask what happens if it is missing.
+A: How do you align needs from owner and manager? => Hold a joint call and agree priorities.
+A: Evaluate a discovery call for need clarity. => Check completeness of the ladder.
+iv: How do you find out what a customer needs?|Give an example of a hidden need.
+asg: Create and use a needs template in a role-play and write a one-paragraph need summary.
+sol: Summary states situation, pain, quantified impact, goal and priority in the customer's words.
+====
+id: 2.12
+title: Handling Objections (Communication View)
+level: 02-COMMUNICATION-SKILLS
+intro: An objection is a concern, not a rejection. This topic covers the communication habits behind good objection handling; Level 5 contains the full scripts.
+obj: Use LAAR; Match tone to the concern; Confirm resolution
+expl: **LAAR:** Listen, Acknowledge, Ask, Respond (then confirm).
+**Tone:** calm, curious, slightly slower than the customer.
+**Useful phrases:** "That is a fair point." "Help me understand." "What would make this work for you?"
+**Avoid:** "But", "No, you are wrong", "Trust me".
+**Confirm:** "Does that answer your concern?"
+**Escalate** if the concern is outside your authority.
+why: How you respond shows your integrity and skill.
+ex: Insurance advisers practise responses to price concerns in team meetings.
+demo: "Too costly." "I understand. May I ask what you are comparing it with?" "Another plan at half the price." "What does that plan not include?" ... "Let me show where we differ."
+pro: "Thank you for being open about that."|"Let me check and revert by 4 pm."
+mist: Arguing; Rushing to answer; Ignoring emotion; Over-promising
+best: Pause; Empathise; Ask; Answer briefly; Confirm
+B: What does LAAR stand for? => Listen, Acknowledge, Ask, Respond.
+B: Is an objection always a no? => No.
+B: What should be your tone? => Calm and curious.
+B: What phrase shows empathy? => "That is a fair point."
+B: Should you argue? => No.
+I: Why ask a question before answering? => To find the real concern.
+I: How do you confirm resolution? => Ask if the answer helps.
+I: What do you do when you do not know an answer? => Say so and promise a time to revert.
+I: Replace "But" in a reply. => Use "and" or a pause.
+I: What is the risk of over-promising? => Lost trust.
+A: Handle two objections in one sentence. => Address trust first then price.
+A: Respond to a repeated objection. => Try a new angle or ask what is missing.
+A: Practise three objection responses. => Record yourself responding to three objections, listen back for tone and clarity, score with the rubric and repeat until each response is calm and concise.
+A: How do you log objections? => Objection, stage, response, outcome.
+A: How do you help a team learn from objections? => Share a library of responses.
+iv: How do you handle objections?|Give an example response to price concerns.
+asg: Write and record LAAR responses to five objections.
+sol: Each response has listening, acknowledging, a question and a brief answer ending with a check.
+====
+id: 2.13
+title: Persuasive Communication
+level: 02-COMMUNICATION-SKILLS
+intro: Persuasion means helping someone reach a good decision with honest reasons. It is not pressure or trickery.
+obj: Apply six ethical persuasion principles; Structure a persuasive message; Tell persuasion from manipulation
+expl: **Principles (from Robert Cialdini's research, applied ethically)**
+- Reciprocity: give useful information first.
+- Social proof: real examples of similar customers.
+- Authority: relevant expertise or credentials, stated honestly.
+- Consistency: agree small steps, then bigger ones.
+- Liking: be sincere and find real common ground.
+- Scarcity: only if real (limited seats, true deadline).
+**Message structure:** Need → Solution → Proof → Ask.
+**Manipulation test:** would you be comfortable if the customer saw your full reasoning? If not, do not use it.
+why: Persuasion helps customers act on needs they already have.
+ex: Healthcare and insurance brands share real stories with permission.
+demo: "Centres like yours lose hours on reminders (need). Our app automates them (solution). A centre in Indore cut reminder time by half (proof, only if true). May I show you in 15 minutes? (ask)"
+pro: "Here is what a similar customer achieved."|"Would you like to see how it works?"
+mist: Fake urgency; Exaggerated claims; Hiding costs; Pushing after a clear no
+best: Use true stories; Give choices; Respect the answer; Follow up with value
+B: What is persuasion? => Influencing decisions honestly.
+B: Give an example of social proof. => A real customer story.
+B: Is fake urgency acceptable? => No.
+B: What is the message structure? => Need, solution, proof, ask.
+B: What tone should persuasion have? => Respectful.
+I: Explain reciprocity. => Giving value first makes people more open.
+I: When is scarcity ethical? => When the limit is real and disclosed.
+I: What is the manipulation test? => Would you share your reasoning openly?
+I: Why is authority risky if exaggerated? => It becomes a false claim.
+I: How do you respond to a firm no? => Accept politely and keep the door open.
+A: Write a persuasive 80-word email using need, solution, proof and ask. => Accept honest, structured emails.
+A: Your manager asks you to claim "only 2 seats left". What do you do? => Check facts; refuse to state false claims; suggest honest wording.
+A: Compare persuasion for B2B and B2C. => B2B: ROI and risk; B2C: trust and emotion.
+A: Use data in persuasion. => Quote verified numbers with sources, such as the customer's own figures or documented results, and avoid inventing or rounding upward.
+A: Evaluate an example message for ethics. => Check truth, pressure and clarity.
+iv: How do you persuade customers?|Is selling manipulative?
+asg: Write a persuasive pitch and mark which principle each line uses; check for ethics.
+sol: Pitch uses true proof and clear ask; each principle is used honestly.
+====
+id: 2.14
+title: Negotiation Basics (Communication View)
+level: 02-COMMUNICATION-SKILLS
+intro: Negotiation is a conversation to reach an agreement both sides accept. This topic covers communication behaviours; Level 5 covers pricing and tactics in depth.
+obj: Prepare limits and trades; Use calm, clear language; Summarise and confirm agreements
+expl: **Preparation:** know your ideal, target and walk-away; list what you can trade (term, payment timing, scope); understand their interests.
+**Language:** "If we..., could you...?" "What would make this work?" "Let me confirm."
+**Behaviour:** stay calm, ask questions, use silence, avoid taking things personally.
+**Close:** summarise terms, send written confirmation.
+**Ethics:** do not lie about alternatives or deadlines.
+why: Almost every deal has a negotiation moment; communication determines the outcome.
+ex: Vendors trade longer contracts for lower monthly prices.
+demo: "I cannot reduce the price, but if you commit for 12 months, I can add training. Would that help?"
+pro: "What would make this a clear yes for you?"|"Let me check what I can do."
+mist: Discounting first; Showing frustration; No written confirmation; Misleading statements
+best: Prepare; Trade; Summarise; Document
+B: What is negotiation? => Reaching an agreement.
+B: What does "trade" mean? => Give a concession in return for something.
+B: What is a walk-away point? => The limit beyond which you will not agree.
+B: Why stay calm? => It supports clear thinking.
+B: Should you confirm in writing? => Yes.
+I: What is a good question in negotiation? => "What would make this work for you?"
+I: Why is silence useful? => It invites the other side to respond.
+I: What is the difference between interests and positions? => Interests are reasons; positions are demands.
+I: What can you trade besides price? => Term, payment schedule, scope, support.
+I: How do you handle a request beyond your authority? => Say so and escalate.
+A: Prepare a negotiation sheet. => Ideal, target, walk-away, trades, questions.
+A: Respond to an aggressive demand. => Stay calm, restate interests, offer a trade.
+A: Practise a 5-minute role-play. => Include a trade and a summary.
+A: Evaluate for ethics. => Check that your claims are true, no fake deadlines or competitor quotes are used and the customer understands what was agreed.
+A: How do you keep the relationship after hard negotiation? => Thank them and keep promises.
+iv: How do you negotiate?|Tell me about a time you reached a compromise.
+asg: Prepare a negotiation plan and role-play it, then summarise the agreement in writing.
+sol: Plan shows limits and trades; role-play shows calm tone and a written summary.
